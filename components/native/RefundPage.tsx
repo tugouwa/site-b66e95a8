@@ -16,12 +16,12 @@ export default function RefundPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/refund/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
             {refundCta ? (
               <div className="hero-actions">
                 <a className="btn btn-primary" href={refundCta.href}>
@@ -85,6 +85,9 @@ export default function RefundPage({ content, config }: NativeProps) {
         {refundCta ? (
           <section className="band band-deep" aria-label={refundCta.label}>
             <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
               <a className="btn btn-primary" href={refundCta.href}>
                 {refundCta.label}
               </a>

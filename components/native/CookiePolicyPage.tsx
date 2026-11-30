@@ -14,12 +14,12 @@ export default function CookiePolicyPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/cookie-policy/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
           </div>
         </section>
 
@@ -74,6 +74,9 @@ export default function CookiePolicyPage({ content, config }: NativeProps) {
 
         <section className="band" aria-label={ui.goPractice}>
           <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
             <a className="link-quiet" href="/">
               {ui.goPractice}
             </a>

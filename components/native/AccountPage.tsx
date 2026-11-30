@@ -17,12 +17,12 @@ export default function AccountPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/account/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
             {primaryCta ? (
               <div className="hero-actions">
                 <a className="btn btn-primary" href={primaryCta.href}>
@@ -40,9 +40,6 @@ export default function AccountPage({ content, config }: NativeProps) {
               </div>
               <div className="account-signin">
                 <p className="signin-note">{ui.accountSignInPending}</p>
-                <a className="btn btn-secondary" href="/api/auth/google/start" data-shipsite-google-login>
-                  {ui.signIn}
-                </a>
               </div>
             </div>
           </div>
@@ -64,7 +61,7 @@ export default function AccountPage({ content, config }: NativeProps) {
                   {section.items.map((item) => (
                     <article className="stub-card" key={item.title}>
                       <h3>{item.title}</h3>
-                      <p>{item.body}</p>
+                      <p><InlineMd text={item.body} /></p>
                     </article>
                   ))}
                 </div>
@@ -95,6 +92,9 @@ export default function AccountPage({ content, config }: NativeProps) {
 
         <section className="band" aria-label={backCta?.label ?? ""}>
           <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
             {backCta ? (
               <a className="btn btn-primary" href={backCta.href}>
                 {backCta.label}

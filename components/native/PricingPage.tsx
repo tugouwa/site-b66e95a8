@@ -16,12 +16,12 @@ export default function PricingPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/pricing/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
             {primaryCta ? (
               <div className="hero-actions">
                 <a className="btn btn-primary" href={primaryCta.href}>
@@ -63,13 +63,15 @@ export default function PricingPage({ content, config }: NativeProps) {
           </section>
         ))}
 
-        <section className="band" aria-label={ui.salesPausedNote}>
+        <section className="band" aria-label={ui.salesPausedHeading}>
           <div className="container-page">
+            <div className="section-head">
+              <h2>{ui.salesPausedHeading}</h2>
+            </div>
             <div className="sales-note" role="note">
-              <p>{ui.salesPausedNote}</p>
-              <a className="link-quiet" href="/contact/">
-                联系我们
-              </a>
+              <p>
+                <InlineMd text={ui.salesPausedBody} />
+              </p>
             </div>
           </div>
         </section>
@@ -96,6 +98,9 @@ export default function PricingPage({ content, config }: NativeProps) {
 
         <section className="band band-deep" aria-label={primaryCta?.label ?? ""}>
           <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
             {primaryCta ? (
               <a className="btn btn-primary" href={primaryCta.href}>
                 {primaryCta.label}

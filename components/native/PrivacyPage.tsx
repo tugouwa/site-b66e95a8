@@ -15,12 +15,12 @@ export default function PrivacyPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/privacy/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
           </div>
         </section>
 

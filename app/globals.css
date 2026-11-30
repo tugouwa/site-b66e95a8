@@ -1673,3 +1673,38 @@ main :is(li, dd, dt, td, th, blockquote, figcaption) a {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* ---- 第 8 轮：表格滚动与圆角交给包裹层；推荐角标移入卡内；band-surface 色阶；页眉练习按钮 ---- */
+.table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-sm);
+  max-width: 100%;
+}
+
+.price-flag {
+  top: 14px;
+  right: 16px;
+}
+
+section.band.band-surface {
+  background: #7A1420;
+}
+
+.header-cta .btn {
+  min-height: 42px;
+  padding: 9px 20px;
+  font-size: 15px;
+}
+
+/* ---- 第 8 轮续：手机页眉收窄（只留徽标 + 短导航 + 紧凑练习按钮） ---- */
+@media (max-width: 720px) {
+  .brand-name {
+    display: none;
+  }
+
+  .header-cta .btn {
+    min-height: 40px;
+    padding: 7px 12px;
+    font-size: 13.5px;
+  }
+}

@@ -26,7 +26,7 @@ function ContactSection({ section }: { section: PageSection }) {
           {section.items.map((item) => (
             <article className="stub-card" key={item.title}>
               <h3>{item.title}</h3>
-              <p>{item.body}</p>
+              <p><InlineMd text={item.body} /></p>
             </article>
           ))}
         </div>
@@ -43,12 +43,12 @@ export default function ContactPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/contact/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
           </div>
         </section>
 
@@ -60,7 +60,7 @@ export default function ContactPage({ content, config }: NativeProps) {
             {writeWhat ? (
               <aside className="contact-aside" aria-label={writeWhat.title}>
                 <h2 className="aside-title">{writeWhat.title}</h2>
-                {writeWhat.body ? <p className="aside-note">{writeWhat.body}</p> : null}
+                {writeWhat.body ? <p className="aside-note"><InlineMd text={writeWhat.body} /></p> : null}
                 <ul className="aside-list">
                   {writeWhat.items?.map((item) => (
                     <li key={item.title}>
@@ -92,6 +92,9 @@ export default function ContactPage({ content, config }: NativeProps) {
         {backCta ? (
           <section className="band band-surface" aria-label={backCta.label}>
             <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
               <a className="btn btn-primary" href={backCta.href}>
                 {backCta.label}
               </a>

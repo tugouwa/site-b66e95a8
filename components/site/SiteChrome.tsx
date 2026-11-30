@@ -3,14 +3,18 @@
 // 文案走 lib/ui-strings.ts。登录入口指向站点自己的 /api/auth/google/start，
 // 由 Worker 在站长未配置 Google 客户端时如实说明。
 
+"use client";
+
+import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { zh } from "@/lib/ui-strings";
 
 const ui = zh;
 
-export function SiteHeader({ config, activePath }: { config: SiteConfig; activePath?: string }) {
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+  const pathname = usePathname();
   const normalize = (path: string) => (path.length > 1 ? path.replace(/\/+$/, "") || "/" : path);
-  const active = activePath ? normalize(activePath) : undefined;
+  const active = normalize(currentPath ?? pathname ?? "/");
   return (
     <header className="site-header">
       <a className="skip-link" href="#main">
@@ -39,8 +43,8 @@ export function SiteHeader({ config, activePath }: { config: SiteConfig; activeP
           ))}
         </nav>
         <div className="header-cta">
-          <a className="header-signin" href="/api/auth/google/start" data-shipsite-google-login>
-            {ui.signIn}
+          <a className="btn btn-primary" href="/#tool">
+            {ui.headerCta}
           </a>
         </div>
       </div>

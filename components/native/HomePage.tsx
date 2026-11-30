@@ -75,7 +75,7 @@ export default function HomePage({ content, config }: { content: PageContent; co
 
   return (
     <>
-      <SiteHeader config={config} activePath="/" />
+      <SiteHeader config={config} />
       <main id="main">
         {/* 首屏：题 → 票 → 导语。票占满整条容器，是这一屏唯一的主角。 */}
         <section className="hero-night">
@@ -87,7 +87,7 @@ export default function HomePage({ content, config }: { content: PageContent; co
               <PracticeTicket ui={ui} />
             </div>
             <div className="hero-follow">
-              <p className="hero-lead">{content.heroText}</p>
+              <p className="hero-lead"><InlineMd text={content.heroText} /></p>
               <div className="hero-actions">
                 {quietCta ? (
                   <a className="link-quiet" href={quietCta.href}>
@@ -126,6 +126,9 @@ export default function HomePage({ content, config }: { content: PageContent; co
         {/* 收尾：回到本页工具，动词是工具自己的 */}
         <section className="band band-deep">
           <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
             <a className="btn btn-primary" href="#tool">
               {primaryCta?.label ?? ui.backToTool}
             </a>

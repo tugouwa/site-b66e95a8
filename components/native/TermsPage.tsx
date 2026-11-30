@@ -15,12 +15,12 @@ export default function TermsPage({ content, config }: NativeProps) {
 
   return (
     <>
-      <SiteHeader config={config} activePath="/terms/" />
+      <SiteHeader config={config} />
       <main id="main">
         <section className="page-head">
           <div className="container-page">
             <h1>{content.h1}</h1>
-            <p className="page-lead">{content.heroText}</p>
+            <p className="page-lead"><InlineMd text={content.heroText} /></p>
           </div>
         </section>
 
@@ -42,6 +42,9 @@ export default function TermsPage({ content, config }: NativeProps) {
         {startCta ? (
           <section className="band band-surface" aria-label={startCta.label}>
             <div className="container-page">
+  <div className="section-head">
+    <h2>{ui.closingHeading}</h2>
+  </div>
               <a className="btn btn-primary" href={startCta.href}>
                 {startCta.label}
               </a>

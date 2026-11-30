@@ -110,7 +110,7 @@ export const zh = {
   accountLocalIntro: "练习记录存在本机浏览器，不会上传；清空浏览器数据即删除。",
   accountSignedOut: "未登录",
   accountNoSubscription: "尚未开通进阶版",
-  accountSignInPending: "登录入口尚未接入：站点还在等待站长的 Google 登录配置。",
+  accountSignInPending: "免费练习不需要账户；购买进阶版后，账户与订阅状态会出现在这里。",
   recordsUnit: "段",
   sceneWord: "场景",
 
@@ -120,9 +120,12 @@ export const zh = {
   sceneNoMatch: "没有匹配的场景——换个词试试，比如「问路」「闲聊」。",
   privacyPolicy: "隐私政策",
   faqHeading: "常见问题",
-  salesPausedNote: "购买入口暂未开放：站点还没接入支付，价格先放在这里作参考，如有需要请联系我们。",
+  salesPausedHeading: "购买入口暂未开放",
+  salesPausedBody: "站点还没接入支付，价格先放在这里作参考，如有需要请[联系我们](/contact/)。",
   accountSubLabel: "订阅状态",
   goPractice: "回到首页练习",
+  headerCta: "免费开始练习",
+  closingHeading: "回到练习，再开口说一句",
 
   // 通用
   loading: "加载中…",
