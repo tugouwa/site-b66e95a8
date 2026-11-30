@@ -1,0 +1,20 @@
+// T1 场景库测量：上线至少 6 个真实学习场景、渲染成场景选择、带搜索框；渲染与源一致。
+import fs from "node:fs";
+const BASE = (process.env.SHIPSITE_URL || "http://localhost:4173").replace(/\/$/, "");
+let ok = true;
+const src = fs.readFileSync("lib/scenes.ts", "utf8");
+const ids = [...src.matchAll(/\bid:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]);
+const labels = [...src.matchAll(/\blabel:\s*"([^"]+)"/g)].map((m) => m[1]);
+console.log(`MEASURE {"name":"scenes defined","ok":${ids.length >= 6},"value":${ids.length},"unit":"scenes","detail":"labels ${labels.length}"}`);
+if (ids.length < 6) ok = false;
+const html = await (await fetch(BASE + "/")).text();
+const opts = [...html.matchAll(/<option[^>]*value="([a-z0-9-]+)"/g)].map((m) => m[1]).filter((v) => ids.includes(v));
+console.log(`MEASURE {"name":"scenes rendered","ok":${opts.length >= 6},"value":${opts.length},"unit":"options","detail":"${opts.join(",")}"}`);
+if (opts.length < 6) ok = false;
+const missing = ids.filter((id) => !opts.includes(id));
+console.log(`MEASURE {"name":"scenes rendered match source","ok":${missing.length === 0},"value":${ids.length - missing.length},"unit":"of ${ids.length}","detail":"missing ${missing.join(",") || "none"}"}`);
+if (missing.length !== 0) ok = false;
+const search = /placeholder="[^"]*(搜|搜索)[^"]*"/.test(html);
+console.log(`MEASURE {"name":"scene search box","ok":${search},"value":${search ? 1 : 0},"unit":"present"}`);
+if (!search) ok = false;
+process.exit(ok ? 0 : 1);
