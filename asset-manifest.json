@@ -1,0 +1,32 @@
+{
+  "available": [
+    "/images/account-notes.png",
+    "/images/cafe-terrace.png",
+    "/images/contact-desk.png",
+    "/images/hero-speaking.png",
+    "/images/metro-direction.png",
+    "/images/notebook-plan.png",
+    "/images/pricing-cafe.png",
+    "/images/red-pen-notes.png",
+    "/images/vision-manifest.json",
+    "/images/entities/kadian-1.svg",
+    "/images/entities/kadian-2.svg",
+    "/images/entities/kadian-3.svg",
+    "/images/entities/tier-free.svg",
+    "/images/entities/tier-pro-monthly.svg",
+    "/images/entities/tier-pro-annual.svg",
+    "/images/entities/tier-pro-intro.svg",
+    "/images/entities/cmp-gliglish.svg",
+    "/images/entities/cmp-talkpal.svg",
+    "/images/entities/cmp-langua.svg",
+    "/images/entities/cmp-duolingo.svg",
+    "/images/entities/cmp-self.svg",
+    "/images/entities/cmp-asr.svg",
+    "/images/entities/cmp-records.svg",
+    "/images/entities/cmp-feedback.svg",
+    "/images/entities/cmp-score.svg",
+    "/images/entities/cmp-quota.svg",
+    "/images/entities/cmp-price.svg"
+  ],
+  "missing": []
+}

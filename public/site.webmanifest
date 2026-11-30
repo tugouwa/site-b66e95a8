@@ -1,0 +1,16 @@
+{
+  "name": "法语口语练习",
+  "short_name": "法语口语练习",
+  "description": "打开网页就能练法语口语：选一个场景，对着麦克风说法语，浏览器实时转写并记录进步；进阶版提供中文讲解的逐条纠错与流利度反馈。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#6e1119",
+  "theme_color": "#6e1119",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

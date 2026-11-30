@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-30T18:40:00.432Z",
+  "assets": {
+    "/images/account-notes.png": {
+      "path": "/images/account-notes.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "一只手用钢笔在点阵笔记本上书写勾选清单，页面上有打勾和未打勾的方框条目，背景是模糊的键盘与屏幕。",
+      "subjectTags": [
+        "checklist",
+        "notebook",
+        "pen",
+        "hand",
+        "planning",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "33840b86702a57eb7ba89da904315102"
+    },
+    "/images/cafe-terrace.png": {
+      "path": "/images/cafe-terrace.png",
+      "width": 729,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "巴黎街角咖啡馆外立面，藤编座椅和圆桌摆在人行道上，条纹遮阳篷下挂着一盏灯，黑色立柱上有菜单黑板文字。",
+      "subjectTags": [
+        "paris",
+        "cafe",
+        "terrace",
+        "chairs",
+        "street",
+        "awning"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "4d35fc6aa03becaf7205028b68b5ac0c"
+    },
+    "/images/contact-desk.png": {
+      "path": "/images/contact-desk.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "一人用蘸水笔在书桌信纸上书写，桌上铺满手写信件，配有木质火漆印章、墨水瓶和笔袋。",
+      "subjectTags": [
+        "letter",
+        "calligraphy",
+        "ink",
+        "desk",
+        "hands",
+        "writing"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "c37fc86b0cacb72dbd65a0a97259800b"
+    },
+    "/images/hero-speaking.png": {
+      "path": "/images/hero-speaking.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "一位长发年轻女子在室内桌前手持麦克风讲话，桌上铺蓝白格桌布，放有笔记本电脑、纸杯和文具，周围坐着其他参与者。",
+      "subjectTags": [
+        "woman",
+        "microphone",
+        "speaking",
+        "table",
+        "workshop",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "68223c027de8e85cc6fb433535032531"
+    },
+    "/images/metro-direction.png": {
+      "path": "/images/metro-direction.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "巴黎地铁站台俯视图，白色瓷砖拱顶隧道，轨道上有列车，两侧站台有候车旅客和广告牌，灯光沿站台延伸。",
+      "subjectTags": [
+        "paris",
+        "metro",
+        "station",
+        "platform",
+        "train",
+        "commuters"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 83,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "4479dd47d6bf472f1c065af77291881c"
+    },
+    "/images/notebook-plan.png": {
+      "path": "/images/notebook-plan.png",
+      "width": 730,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "桌面俯拍特写，一本黑色封皮笔记本上放着一副眼镜，旁边是粉色封面书籍和写有文字的螺旋日历本，背景是摊开的书页，浅景深。",
+      "subjectTags": [
+        "notebook",
+        "glasses",
+        "books",
+        "desk",
+        "study",
+        "planning"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "63d5ea6b0403922184c3c56d0f43c61a"
+    },
+    "/images/pricing-cafe.png": {
+      "path": "/images/pricing-cafe.png",
+      "width": 941,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "俯拍深色木桌上摊开的2021年日程本，一只手扶着本子，旁边有一杯咖啡和一部白色智能手机。",
+      "subjectTags": [
+        "planner",
+        "coffee",
+        "smartphone",
+        "desk",
+        "overhead",
+        "hands"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "b17dc9c4e9d19996d12a3560549a3e6e"
+    },
+    "/images/red-pen-notes.png": {
+      "path": "/images/red-pen-notes.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "手写英文句子的横线笔记本页面上有红笔圈划、划线和修改痕迹，一支粉色荧光笔压在纸页上方。",
+      "subjectTags": [
+        "handwriting",
+        "notebook",
+        "red-pen",
+        "editing",
+        "paper",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "heavy",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "decorative-texture"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-30T18:40:00.432Z",
+      "sourceEtag": "0378951b74a9909e8a12b706988d5a3c"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-30T18:40:00.432Z"
+  }
+}
