@@ -1748,6 +1748,16 @@ section.band.band-surface {
   font-size: 12.5px;
   color: var(--ink-faint);
 }
+/* 署名里的来源链接靠下划线区别于周围文字（axe link-in-text-block），不靠颜色对比 */
+.example-credit a {
+  color: var(--garnet-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.example-credit a:hover {
+  text-decoration-thickness: 2px;
+}
 .followup-row {
   display: flex;
   flex-wrap: wrap;
