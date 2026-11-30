@@ -2,6 +2,8 @@
 // 这里只提供「一段冻结文案该长什么样」的渲染件。
 
 import { InlineMd } from "./InlineMd";
+import type { SiteConfig } from "@/lib/site-config";
+import { uiStringsFor } from "@/lib/ui-strings";
 
 type TableLike = {
   caption?: string;
@@ -22,6 +24,20 @@ function isOwnLink(u: string) {
 function linkHref(u: string) {
   const rest = u.slice(EXAMPLE_BASE.length);
   return rest.length > 0 ? rest : "/";
+}
+
+/** 法务/文档页的「最近更新」行：日期来自 site-config 路由的 lastModified（与 sitemap lastmod 同源）。 */
+export function DocUpdated({ config, path }: { config: SiteConfig; path: string }) {
+  const norm = (p: string) => p.replace(/\/+$/, "") || "/";
+  const iso = config.routes.find((route) => norm(route.path) === norm(path))?.lastModified;
+  if (!iso) return null;
+  const [y, m, d] = iso.split("-").map(Number);
+  const ui = uiStringsFor(config.language);
+  return (
+    <p className="doc-updated">
+      {ui.lastUpdatedLabel}：<time dateTime={iso}>{`${y} 年 ${m} 月 ${d} 日`}</time>
+    </p>
+  );
 }
 
 /** 票面式表格：深面板底、行线只属于表格。外部来源链接保留外链。 */

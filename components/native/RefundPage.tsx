@@ -3,7 +3,7 @@
 
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { InlineMd } from "@/components/site/InlineMd";
-import { StepsGrid } from "@/components/site/PageBits";
+import { DocUpdated, StepsGrid } from "@/components/site/PageBits";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent } from "@/lib/content";
 import type { SiteConfig } from "@/lib/site-config";
@@ -22,6 +22,7 @@ export default function RefundPage({ content, config }: NativeProps) {
           <div className="container-page">
             <h1>{content.h1}</h1>
             <p className="page-lead"><InlineMd text={content.heroText} /></p>
+            <DocUpdated config={config} path="/refund/" />
             {refundCta ? (
               <div className="hero-actions">
                 <a className="btn btn-primary" href={refundCta.href}>

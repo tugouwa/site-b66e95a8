@@ -4,6 +4,7 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { InlineMd } from "@/components/site/InlineMd";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { DocUpdated } from "@/components/site/PageBits";
 import type { PageContent } from "@/lib/content";
 import type { SiteConfig } from "@/lib/site-config";
 
@@ -21,6 +22,7 @@ export default function PrivacyPage({ content, config }: NativeProps) {
           <div className="container-page">
             <h1>{content.h1}</h1>
             <p className="page-lead"><InlineMd text={content.heroText} /></p>
+            <DocUpdated config={config} path="/privacy/" />
           </div>
         </section>
 

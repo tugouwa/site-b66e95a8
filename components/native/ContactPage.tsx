@@ -4,6 +4,7 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { InlineMd } from "@/components/site/InlineMd";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { DocUpdated } from "@/components/site/PageBits";
 import ContactForm from "./tool/ContactForm";
 import type { PageContent, PageSection } from "@/lib/content";
 import type { SiteConfig } from "@/lib/site-config";
@@ -49,6 +50,7 @@ export default function ContactPage({ content, config }: NativeProps) {
           <div className="container-page">
             <h1>{content.h1}</h1>
             <p className="page-lead"><InlineMd text={content.heroText} /></p>
+            <DocUpdated config={config} path="/contact/" />
           </div>
         </section>
 
