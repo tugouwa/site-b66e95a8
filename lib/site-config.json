@@ -6,699 +6,335 @@
   "language": "zh",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "免注册在线开口说法语 — 法语口语练习",
-    "description": "打开网页就能练法语口语：选一个对话场景，对着麦克风开口说，浏览器立即把语音转成文字，进步记录留在本地。开通进阶版后，每段练习获得中文讲解的语法与用词纠错和流利度评分，每月 180 次。",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "首页",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "ef237c9dff032afe8419083dab9df564d4ed7a68cc565cf3ab527a0ac87815f4",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:7a49a475a89022faef5a4b5aea24a3fd4e45a656393421e71fdfe9b8be3054df",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "价格 - 法语口语练习进阶版 — 法语口语练习 价格",
-    "description": "免费练习不设门槛，进阶版每月 180 次中文讲解与流利度评分。月付 $6.90，新客首月 $1；年付 $69。可随时取消。",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "价格",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "84d685f03975cb3a6a978a5f75a5a78bab5e1e051abf69c7ee2d0f424dddb438",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:09142ed849c7ce269f892c0a17c6c78b416ef4e15189a18367deb07cf6e198ed",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/account/",
-    "contentKey": "account",
-    "title": "我的账户 - 法语口语练习",
-    "description": "法语口语练习的账户页：查看进阶版状态、每月发音反馈次数与本地保存的练习记录。购买进阶版即开通账户。",
-    "index": false,
-    "canonical": "/account/",
-    "navLabel": "我的账户",
-    "role": "detail",
-    "routeArchetype": "account",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/account/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "e76e63bd94ef28e77e1ddc5325823d1edad58b818c2971bc8beda27653881cdf",
-    "requiredStates": [
-      "unauthenticated_redirect",
-      "loading",
-      "ready",
-      "error",
-      "session_expired"
-    ],
-    "requiredActions": [
-      "load_session_identity",
-      "navigate_account_sections",
-      "logout"
-    ],
-    "copyContractRef": "copy:dc09831ca72dc12bbe0c12cb8ef7060ed2e557b9c82689225fc8d4f10e834ac0",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "联系我们 - 法语口语练习",
-    "description": "用页面上的表单给我们留言：练习结果看起来不对、缺某个情景、付费或退款问题、删除练习记录，都可以写。",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "联系",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "fac98493683806afd06c80fa159c68f1b4a6cd7caa26022535377c379ddb289b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:3ea7a57ec54091f634dc718fdb2c3e2768fe849d83289b57a7d3e550eb31fc72",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "隐私政策 - 法语口语练习",
-    "description": "免费练习在浏览器内完成，练习记录存在本地；使用进阶版讲解时，识别文本会发送到本站服务器。此页说明各环节的数据去向。",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "隐私政策",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "f16514c954b487e836e1d1183927af5597ec3713dcd88f892e5a95515f1bf559",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:fd8d56a8e62bcf9f7ea0a738e3d0021816f0ae2fc169b6be35f8d9c285427961",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "使用条款 - 法语口语练习",
-    "description": "使用本站即接受这些条款：免费练习按现状提供；进阶版按月提供 180 次讲解；本站独立运营，与其它语言学习产品无关联。",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "使用条款",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "9b776904266fa1b6ee17946b0d28d5f27ea4f13859f9152cd87dc794eef8c7ba",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:cc657fbb01fd12a496db55bb2851dc37746f011ea88857ea275617056fd96aa4",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "退款与取消 - 法语口语练习",
-    "description": "法语口语练习进阶版的退款与取消说明：如何取消续费，取消后能用多久，退款申请怎么提交。",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "退款与取消",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "de26073e94327e3444ec62deb820fd36c9463891aeab575d37a7581a209bf7d6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b36eef95c80670adecc4ef225fd2c0a1ea669da4d0b270541df69bb6c3e13c85",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  },
-  {
-    "path": "/cookie-policy/",
-    "contentKey": "cookie-policy",
-    "title": "Cookie 政策 - 法语口语练习",
-    "description": "法语口语练习的 Cookie 政策：练习记录存于浏览器本地存储，本站不投放自有追踪 Cookie，结账由支付服务方处理。",
-    "index": true,
-    "canonical": "/cookie-policy/",
-    "navLabel": "Cookie 政策",
-    "role": "legal",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookie-policy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ac1b9fd026fdaaca3fa4fd0b8bacb3dd417e1d7487ca41a6cd1eba269982e35f",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:be681094fd105bc5f564e761d46a520290ddda97ea76f68ec08505e0be50f821",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-30"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "免注册在线开口说法语 — 法语口语练习",
+      "description": "打开网页就能练法语口语：选一个对话场景，对着麦克风开口说，浏览器立即把语音转成文字，进步记录留在本地。开通进阶版后，每段练习获得中文讲解的语法与用词纠错和流利度评分，每月 180 次。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "首页",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "ef237c9dff032afe8419083dab9df564d4ed7a68cc565cf3ab527a0ac87815f4",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:7a49a475a89022faef5a4b5aea24a3fd4e45a656393421e71fdfe9b8be3054df",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "价格 - 法语口语练习进阶版 — 法语口语练习 价格",
+      "description": "免费练习不设门槛，进阶版每月 180 次中文讲解与流利度评分。月付 $6.90，新客首月 $1；年付 $69。可随时取消。",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "价格",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "84d685f03975cb3a6a978a5f75a5a78bab5e1e051abf69c7ee2d0f424dddb438",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:09142ed849c7ce269f892c0a17c6c78b416ef4e15189a18367deb07cf6e198ed",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/account/",
+      "contentKey": "account",
+      "title": "我的账户 - 法语口语练习",
+      "description": "法语口语练习的账户页：查看进阶版状态、每月发音反馈次数与本地保存的练习记录。购买进阶版即开通账户。",
+      "index": false,
+      "canonical": "/account/",
+      "navLabel": "我的账户",
+      "role": "detail",
+      "routeArchetype": "account",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/account/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "e76e63bd94ef28e77e1ddc5325823d1edad58b818c2971bc8beda27653881cdf",
+      "requiredStates": [
+        "unauthenticated_redirect",
+        "loading",
+        "ready",
+        "error",
+        "session_expired"
+      ],
+      "requiredActions": [
+        "load_session_identity",
+        "navigate_account_sections",
+        "logout"
+      ],
+      "copyContractRef": "copy:dc09831ca72dc12bbe0c12cb8ef7060ed2e557b9c82689225fc8d4f10e834ac0",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "联系我们 - 法语口语练习",
+      "description": "用页面上的表单给我们留言：练习结果看起来不对、缺某个情景、付费或退款问题、删除练习记录，都可以写。",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "联系",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fac98493683806afd06c80fa159c68f1b4a6cd7caa26022535377c379ddb289b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:3ea7a57ec54091f634dc718fdb2c3e2768fe849d83289b57a7d3e550eb31fc72",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "隐私政策 - 法语口语练习",
+      "description": "免费练习在浏览器内完成，练习记录存在本地；使用进阶版讲解时，识别文本会发送到本站服务器。此页说明各环节的数据去向。",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "隐私政策",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f16514c954b487e836e1d1183927af5597ec3713dcd88f892e5a95515f1bf559",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:fd8d56a8e62bcf9f7ea0a738e3d0021816f0ae2fc169b6be35f8d9c285427961",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "使用条款 - 法语口语练习",
+      "description": "使用本站即接受这些条款：免费练习按现状提供；进阶版按月提供 180 次讲解；本站独立运营，与其它语言学习产品无关联。",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "使用条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9b776904266fa1b6ee17946b0d28d5f27ea4f13859f9152cd87dc794eef8c7ba",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:cc657fbb01fd12a496db55bb2851dc37746f011ea88857ea275617056fd96aa4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "退款与取消 - 法语口语练习",
+      "description": "法语口语练习进阶版的退款与取消说明：如何取消续费，取消后能用多久，退款申请怎么提交。",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "退款与取消",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "de26073e94327e3444ec62deb820fd36c9463891aeab575d37a7581a209bf7d6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b36eef95c80670adecc4ef225fd2c0a1ea669da4d0b270541df69bb6c3e13c85",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/cookie-policy/",
+      "contentKey": "cookie-policy",
+      "title": "Cookie 政策 - 法语口语练习",
+      "description": "法语口语练习的 Cookie 政策：练习记录存于浏览器本地存储，本站不投放自有追踪 Cookie，结账由支付服务方处理。",
+      "index": true,
+      "canonical": "/cookie-policy/",
+      "navLabel": "Cookie 政策",
+      "role": "legal",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookie-policy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ac1b9fd026fdaaca3fa4fd0b8bacb3dd417e1d7487ca41a6cd1eba269982e35f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:be681094fd105bc5f564e761d46a520290ddda97ea76f68ec08505e0be50f821",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-30"
+    }
+  ],
   "nav": [
-  {
-    "label": "首页",
-    "href": "/"
-  },
-  {
-    "label": "价格",
-    "href": "/pricing/"
-  },
-  {
-    "label": "我的账户",
-    "href": "/account/"
-  }
-],
+    {
+      "label": "首页",
+      "href": "/"
+    },
+    {
+      "label": "价格",
+      "href": "/pricing/"
+    },
+    {
+      "label": "我的账户",
+      "href": "/account/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#6e1119",
-  "surface": "#7a1b24",
-  "text": "#f8eddd",
-  "accent": "#f2b544",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "一列工具票 + 全宽安静色带：首屏左题右票，下方每个章节占满内容宽度的一条色带",
-  "navigationModel": "顶部导航四项（首页、价格、我的账户、联系）靠左成组，右侧无主按钮；页脚按产品与帮助分组",
-  "heroComposition": "左侧标题与导语占五列，右侧练习票占七列；含羞黄按钮与白底输入让票在红地上仍是最亮对象",
-  "radiusFamily": "工具票与卡片 14px 圆角，输入与按钮 8px/全圆胶囊，内层圆角比外层小一档",
-  "buttonGeometry": "主按钮 48px 高胶囊，实心含羞黄配墨字；次按钮透明底黄描边；未就绪同形降对比",
-  "surfaceTreatment": "票卡是深酒红面板（surface），直接贴在红底上，靠亮度一步与白底输入、含羞黄按钮分层，不打阴影；只有菜单、弹层和吸附",
-  "backgroundTexture": "无纹理；深红整版留白即是地，票孔边线是唯一装饰",
-  "dataDisplay": "价格与对比用票面式表格：深酒红面板底、行间细线只属于表格；账户事实用标签左、数值右的数据行",
-  "iconLanguage": "细线图标，2px 圆头描边，与票孔圆点同语",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "录音按钮按下变停止：填充加深并微缩 2px",
-    "识别文本逐行落上票面：透明度加 8px 上移",
-    "票孔边线在页面加载时从左到右打孔一次"
-  ],
-  "typeScale": 1.4,
-  "headingWeight": 500,
-  "headingCase": "none",
-  "contentMeasure": 50,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#6e1119",
     "surface": "#7a1b24",
     "text": "#f8eddd",
     "accent": "#f2b544",
-    "secondary": "#26140f",
-    "gradient": {
-      "angle": 180,
-      "from": "#7e251e",
-      "to": "#964226"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "一列工具票 + 全宽安静色带：首屏左题右票，下方每个章节占满内容宽度的一条色带",
+    "navigationModel": "顶部导航四项（首页、价格、我的账户、联系）靠左成组，右侧无主按钮；页脚按产品与帮助分组",
+    "heroComposition": "左侧标题与导语占五列，右侧练习票占七列；含羞黄按钮与白底输入让票在红地上仍是最亮对象",
+    "radiusFamily": "工具票与卡片 14px 圆角，输入与按钮 8px/全圆胶囊，内层圆角比外层小一档",
+    "buttonGeometry": "主按钮 48px 高胶囊，实心含羞黄配墨字；次按钮透明底黄描边；未就绪同形降对比",
+    "surfaceTreatment": "票卡是深酒红面板（surface），直接贴在红底上，靠亮度一步与白底输入、含羞黄按钮分层，不打阴影；只有菜单、弹层和吸附",
+    "backgroundTexture": "无纹理；深红整版留白即是地，票孔边线是唯一装饰",
+    "dataDisplay": "价格与对比用票面式表格：深酒红面板底、行间细线只属于表格；账户事实用标签左、数值右的数据行",
+    "iconLanguage": "细线图标，2px 圆头描边，与票孔圆点同语",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "录音按钮按下变停止：填充加深并微缩 2px",
+      "识别文本逐行落上票面：透明度加 8px 上移",
+      "票孔边线在页面加载时从左到右打孔一次"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 500,
+    "headingCase": "none",
+    "contentMeasure": 50,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#6e1119",
+      "surface": "#7a1b24",
+      "text": "#f8eddd",
+      "accent": "#f2b544",
+      "secondary": "#26140f",
+      "gradient": {
+        "angle": 180,
+        "from": "#7e251e",
+        "to": "#964226"
+      },
+      "font": "'Noto Sans SC','PingFang SC',sans-serif",
+      "headingFont": "'ZCOOL XiaoWei','Noto Serif SC',serif"
     },
-    "font": "'Noto Sans SC','PingFang SC',sans-serif",
-    "headingFont": "'ZCOOL XiaoWei','Noto Serif SC',serif"
-  },
-  "variantDefaults": {
-    "hero": "标题两行以内，法语例句以 Fraunces 斜体嵌进中文句中",
-    "cards": "票根卡：卡顶一条打孔边线，卡内标题一行、正文两三行，卡间 32px"
-  },
-  "aestheticDirection": "法语夜车票",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.1
+    "variantDefaults": {
+      "hero": "标题两行以内，法语例句以 Fraunces 斜体嵌进中文句中",
+      "cards": "票根卡：卡顶一条打孔边线，卡内标题一行、正文两三行，卡间 32px"
     },
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.2,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "开口，才有下一步",
-    "lede": "选一个场景，对着麦克风说法语，浏览器当场转成文字；进阶版用中文逐条讲清错在哪。"
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "法语夜车票",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.1
       },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "左侧大标题与一句话导语，法语例句用 Fraunces 斜体点缀",
-                "source": "home-lede",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "variant": "练习票：象牙色打孔票卡，票头印场景，票身落识别文本",
-            "span": 7,
-            "children": [
-              {
-                "type": "tool",
-                "label": "练习票",
-                "capability": "kaichang-lianxi"
-              },
-              {
-                "type": "actions",
-                "variant": "票根下沿的一行：进阶版权益一句带过，主操作链接到价格页",
-                "source": "mianfei-yu-jinjie",
-                "emphasis": "quiet"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "steps",
-        "variant": "全宽安静色带，四步横排，票孔圆点作步进记号",
-        "source": "how-it-works"
-      },
-      {
-        "type": "cards",
-        "variant": "六张场景票根卡，卡顶一条打孔边线",
-        "source": "scenarios-preview"
-      },
-      {
-        "type": "cards",
-        "variant": "纠错示例按「你说/讲解指出」两栏对照排版",
-        "source": "jiaocuo-shili"
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "table",
-        "variant": "价格一览表，付费权益只在此处成表",
-        "source": "mianfei-yu-jinjie"
-      },
-      {
-        "type": "table",
-        "variant": "竞品对比表，来源链接保留",
-        "source": "duibi"
-      },
-      {
-        "type": "cards",
-        "variant": "三类人各配一张图，图片切票根形",
-        "source": "shihe-shui"
-      },
-      {
-        "type": "prose",
-        "source": "shuju"
-      },
-      {
-        "type": "steps",
-        "source": "lianxi-jihua"
-      },
-      {
-        "type": "actions",
-        "variant": "收尾动作：链接回本页工具 #tool，动词是工具自己的",
-        "source": "lianxi-jihua",
-        "label": "选一个场景，现在开口"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "hero",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 8,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "方案卡并排：月付卡大字为首月 $1、原价划线写「之后 $6.9/月」，年付卡大字为折合 $5.75/月、旁注省 17%",
-                  "source": "plans"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "variant": "两列对比表，紧跟方案卡",
-          "source": "comparison"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "prose",
-          "variant": "计费与退款一行带过并链接退款页",
-          "source": "faq"
-        },
-        {
-          "type": "media",
-          "variant": "一张安静的生活照片收尾，切窄幅",
-          "source": "plans"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "开口，才有下一步",
+      "lede": "选一个场景，对着麦克风说法语，浏览器当场转成文字；进阶版用中文逐条讲清错在哪。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/account/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "hero",
-                  "emphasis": "lead"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "dataGrid",
-                  "variant": "账户事实数据优先成行：订阅状态、本月剩余讲解次数、本地记录数，标签左、数值右",
-                  "source": "zhanghu-baohan"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "zhaohui"
-        },
-        {
-          "type": "prose",
-          "source": "shuju-guishu"
-        },
-        {
-          "type": "media",
-          "variant": "一张安静小图说明本地记录",
-          "source": "zhanghu-baohan"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "hero",
-                  "emphasis": "lead"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "可以写什么：四类事各一段",
-          "source": "xie-shen-me"
-        },
-        {
-          "type": "prose",
-          "source": "bang-bu-liao"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "shibie"
-        },
-        {
-          "type": "prose",
-          "source": "jindu"
-        },
-        {
-          "type": "prose",
-          "source": "jiangjie"
-        },
-        {
-          "type": "prose",
-          "source": "zhifu"
-        },
-        {
-          "type": "prose",
-          "source": "lianxi"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "fuwu"
-        },
-        {
-          "type": "prose",
-          "source": "shiyong-guize"
-        },
-        {
-          "type": "prose",
-          "source": "mianze"
-        },
-        {
-          "type": "prose",
-          "source": "biangeng"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "steps",
-          "source": "ruhe-quxiao"
-        },
-        {
-          "type": "cards",
-          "source": "tuikuan-shuoming"
-        },
-        {
-          "type": "prose",
-          "source": "nianfu-teding"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookie-policy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "cards",
-          "source": "women-cun-shenme"
-        },
-        {
-          "type": "prose",
-          "source": "disanfang"
-        },
-        {
-          "type": "prose",
-          "source": "shengyin-shuru"
-        },
-        {
-          "type": "prose",
-          "source": "guanli"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -793,749 +429,1136 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "hero",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "方案卡并排：月付卡大字为首月 $1、原价划线写「之后 $6.9/月」，年付卡大字为折合 $5.75/月、旁注省 17%",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "两列对比表，紧跟方案卡",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "prose",
+            "variant": "计费与退款一行带过并链接退款页",
+            "source": "faq"
+          },
+          {
+            "type": "media",
+            "variant": "一张安静的生活照片收尾，切窄幅",
+            "source": "plans"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "dataGrid",
+                    "variant": "账户事实数据优先成行：订阅状态、本月剩余讲解次数、本地记录数，标签左、数值右",
+                    "source": "zhanghu-baohan"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "zhaohui"
+          },
+          {
+            "type": "prose",
+            "source": "shuju-guishu"
+          },
+          {
+            "type": "media",
+            "variant": "一张安静小图说明本地记录",
+            "source": "zhanghu-baohan"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "emphasis": "lead"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "可以写什么：四类事各一段",
+            "source": "xie-shen-me"
+          },
+          {
+            "type": "prose",
+            "source": "bang-bu-liao"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "shibie"
+          },
+          {
+            "type": "prose",
+            "source": "jindu"
+          },
+          {
+            "type": "prose",
+            "source": "jiangjie"
+          },
+          {
+            "type": "prose",
+            "source": "zhifu"
+          },
+          {
+            "type": "prose",
+            "source": "lianxi"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "fuwu"
+          },
+          {
+            "type": "prose",
+            "source": "shiyong-guize"
+          },
+          {
+            "type": "prose",
+            "source": "mianze"
+          },
+          {
+            "type": "prose",
+            "source": "biangeng"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "steps",
+            "source": "ruhe-quxiao"
+          },
+          {
+            "type": "cards",
+            "source": "tuikuan-shuoming"
+          },
+          {
+            "type": "prose",
+            "source": "nianfu-teding"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookie-policy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "cards",
+            "source": "women-cun-shenme"
+          },
+          {
+            "type": "prose",
+            "source": "disanfang"
+          },
+          {
+            "type": "prose",
+            "source": "shengyin-shuru"
+          },
+          {
+            "type": "prose",
+            "source": "guanli"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "左侧大标题与一句话导语，法语例句用 Fraunces 斜体点缀",
+                    "source": "home-lede",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "variant": "练习票：象牙色打孔票卡，票头印场景，票身落识别文本",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "tool",
+                    "label": "练习票",
+                    "capability": "kaichang-lianxi"
+                  },
+                  {
+                    "type": "actions",
+                    "variant": "票根下沿的一行：进阶版权益一句带过，主操作链接到价格页",
+                    "source": "mianfei-yu-jinjie",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "variant": "全宽安静色带，四步横排，票孔圆点作步进记号",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "variant": "六张场景票根卡，卡顶一条打孔边线",
+            "source": "scenarios-preview"
+          },
+          {
+            "type": "cards",
+            "variant": "纠错示例按「你说/讲解指出」两栏对照排版",
+            "source": "jiaocuo-shili"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "table",
+            "variant": "价格一览表，付费权益只在此处成表",
+            "source": "mianfei-yu-jinjie"
+          },
+          {
+            "type": "table",
+            "variant": "竞品对比表，来源链接保留",
+            "source": "duibi"
+          },
+          {
+            "type": "cards",
+            "variant": "三类人各配一张图，图片切票根形",
+            "source": "shihe-shui"
+          },
+          {
+            "type": "prose",
+            "source": "shuju"
+          },
+          {
+            "type": "steps",
+            "source": "lianxi-jihua"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾动作：链接回本页工具 #tool，动词是工具自己的",
+            "source": "lianxi-jihua",
+            "label": "选一个场景，现在开口"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "contact-form",
-    "title": "联系表单",
-    "summary": "校验并统计访客留言，走站点联系通道送达站长并回执已送达状态。",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim",
-        "count"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "留言只用于回复你的问题，不做其他用途",
-    "inputs": [
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "你的邮箱",
-        "placeholder": "you@example.com",
-        "required": true
+    {
+      "id": "contact-form",
+      "title": "联系表单",
+      "summary": "校验并统计访客留言，走站点联系通道送达站长并回执已送达状态。",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "count"
+        ],
+        "sourceInput": "message"
       },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "想对我们说什么",
-        "placeholder": "写清你选的场景、说的句子和遇到的问题",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "送达状态"
-      }
-    ],
-    "states": {
-      "idle": "表单空置，按钮显示「发送留言」",
-      "working": "按钮显示「发送中…」",
-      "success": "表单下方状态行显示「已送达，一般两个工作日内回复」",
-      "error": "状态行显示具体原因（邮箱格式、内容为空或通道失败），已填内容保留",
-      "empty": "内容为空时按钮不高亮，标签提示还差什么"
-    },
-    "validation": [
-      {
-        "id": "email-format",
-        "rule": "email 符合邮箱格式",
-        "message": "请填写有效邮箱，方便我们回复"
-      },
-      {
-        "id": "message-nonempty",
-        "rule": "留言去除空白后不为空",
-        "message": "请写下你想说的事"
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 20000,
-      "notes": "留言上限约 6000 字"
-    },
-    "telemetry": [
-      "contact-submit"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "kaichang-lianxi",
-    "title": "开口练习（免费，含进阶版讲解入口）",
-    "jtbd": "访客选择一个内置练习场景，对着浏览器麦克风说法语，页面在浏览器内把语音转成识别文本并把练习记录存入本地；开通进阶版后，站点把识别文本连同场景提示交给语言模型，返回逐条中文讲解的语法与词汇纠错和流利度评分。",
-    "inputs": [
-      {
-        "id": "scene",
-        "kind": "select",
-        "label": "选择场景",
-        "required": true,
-        "options": [
-          {
-            "value": "cafe",
-            "label": "咖啡馆点单（在巴黎点一杯咖啡并问价钱）"
-          },
-          {
-            "value": "hotel",
-            "label": "酒店入住（办理入住并询问早餐时间）"
-          },
-          {
-            "value": "bakery",
-            "label": "面包店购物（买一根法棍并道别）"
-          }
-        ]
-      },
-      {
-        "id": "fallback-text",
-        "kind": "text",
-        "label": "打字回退：直接输入你说的法语",
-        "placeholder": "Bonjour, un café s'il vous plaît",
-        "typical": {
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "留言只用于回复你的问题，不做其他用途",
+      "inputs": [
+        {
+          "id": "email",
           "kind": "text",
-          "profile": "一两句法语口语，10-120 个字符"
+          "label": "你的邮箱",
+          "placeholder": "you@example.com",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "想对我们说什么",
+          "placeholder": "写清你选的场景、说的句子和遇到的问题",
+          "required": true
         }
-      }
-    ],
-    "output": {
-      "label": "识别文本与本地练习记录（进阶版另得中文讲解纠错与流利度评分）",
-      "description": "票面以收据行显示本次识别文本，写明场景与时间，并写入浏览器本地存储的练习记录列表；识别等待时票面逐段显示 聆听→转写→完成。进阶版订阅者在同一次练习上请求讲解：识别文本连同场景提示发送到本站服务器交给语言模型，逐条返回原句、错处、改法与中文讲解，末尾给流利度评分和一句说明；额度用尽或通道失败时如实提示，不装成功，且不扣次数"
-    },
-    "acceptance": [
-      {
-        "id": "typed-transcribe",
-        "given": {
-          "scene": "cafe",
-          "fallback-text": "Bonjour, un café s'il vous plaît"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Bonjour, un café s'il vous plaît"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait",
-            "ms": 400
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Bonjour"
-          }
-        ]
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "送达状态"
+        }
+      ],
+      "states": {
+        "idle": "表单空置，按钮显示「发送留言」",
+        "working": "按钮显示「发送中…」",
+        "success": "表单下方状态行显示「已送达，一般两个工作日内回复」",
+        "error": "状态行显示具体原因（邮箱格式、内容为空或通道失败），已填内容保留",
+        "empty": "内容为空时按钮不高亮，标签提示还差什么"
       },
-      {
-        "id": "mic-toggle",
-        "given": {
-          "scene": "bakery"
+      "validation": [
+        {
+          "id": "email-format",
+          "rule": "email 符合邮箱格式",
+          "message": "请填写有效邮箱，方便我们回复"
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "停止"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "[data-record]"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-record]",
-            "contains": "停止"
-          }
-        ]
+        {
+          "id": "message-nonempty",
+          "rule": "留言去除空白后不为空",
+          "message": "请写下你想说的事"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 20000,
+        "notes": "留言上限约 6000 字"
       },
-      {
-        "id": "record-saved",
-        "given": {
-          "scene": "cafe",
-          "fallback-text": "Un café, s'il vous plaît"
+      "telemetry": [
+        "contact-submit"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "kaichang-lianxi",
+      "title": "开口练习（免费，含进阶版讲解入口）",
+      "jtbd": "访客选择一个内置练习场景，对着浏览器麦克风说法语，页面在浏览器内把语音转成识别文本并把练习记录存入本地；开通进阶版后，站点把识别文本连同场景提示交给语言模型，返回逐条中文讲解的语法与词汇纠错和流利度评分。",
+      "inputs": [
+        {
+          "id": "scene",
+          "kind": "select",
+          "label": "选择场景",
+          "required": true,
+          "options": [
+            {
+              "value": "cafe",
+              "label": "咖啡馆点单（在巴黎点一杯咖啡并问价钱）"
+            },
+            {
+              "value": "hotel",
+              "label": "酒店入住（办理入住并询问早餐时间）"
+            },
+            {
+              "value": "bakery",
+              "label": "面包店购物（买一根法棍并道别）"
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Un café, s'il vous plaît"
+        {
+          "id": "fallback-text",
+          "kind": "text",
+          "label": "打字回退：直接输入你说的法语",
+          "placeholder": "Bonjour, un café s'il vous plaît",
+          "typical": {
+            "kind": "text",
+            "profile": "一两句法语口语，10-120 个字符"
           }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
+        }
+      ],
+      "output": {
+        "label": "识别文本与本地练习记录（进阶版另得中文讲解纠错与流利度评分）",
+        "description": "票面以收据行显示本次识别文本，写明场景与时间，并写入浏览器本地存储的练习记录列表；识别等待时票面逐段显示 聆听→转写→完成。进阶版订阅者在同一次练习上请求讲解：识别文本连同场景提示发送到本站服务器交给语言模型，逐条返回原句、错处、改法与中文讲解，末尾给流利度评分和一句说明；额度用尽或通道失败时如实提示，不装成功，且不扣次数"
+      },
+      "acceptance": [
+        {
+          "id": "typed-transcribe",
+          "given": {
+            "scene": "cafe",
+            "fallback-text": "Bonjour, un café s'il vous plaît"
           },
-          {
-            "do": "wait",
-            "ms": 400
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Bonjour, un café s'il vous plaît"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 400
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Bonjour"
+            }
+          ]
+        },
+        {
+          "id": "mic-toggle",
+          "given": {
+            "scene": "bakery"
           },
-          {
-            "do": "assert-text",
-            "target": "[data-record-list]",
-            "contains": "Un café, s'il vous plaît"
-          }
-        ]
-      }
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "停止"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-record]"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-record]",
+              "contains": "停止"
+            }
+          ]
+        },
+        {
+          "id": "record-saved",
+          "given": {
+            "scene": "cafe",
+            "fallback-text": "Un café, s'il vous plaît"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Un café, s'il vous plaît"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 400
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-record-list]",
+              "contains": "Un café, s'il vous plaît"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "免费路径的语音识别在访客浏览器内完成（Web Speech API，ev_067），录音与识别文本不上传本站服务器；练习记录只写入访客本地存储。进阶版讲解是服务端步骤：识别文本连同场景提示发送到本站服务器，交给站点自有语言模型账户处理，音频不存储；站点未配置模型密钥时该步如实显示待接入状态而非伪造结果"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "访客选择一个内置练习场景，对着浏览器麦克风说法语，页面在浏览器内把语音转成识别文本并把练习记录存入本地；开通进阶版后，站点把识别文本连同场景提示交给语言模型，返回逐条中文讲解的语法与词汇纠错和流利度评分。"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "免费路径的语音识别在访客浏览器内完成（Web Speech API，ev_067），录音与识别文本不上传本站服务器；练习记录只写入访客本地存储。进阶版讲解是服务端步骤：识别文本连同场景提示发送到本站服务器，交给站点自有语言模型账户处理，音频不存储；站点未配置模型密钥时该步如实显示待接入状态而非伪造结果"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["访客选择一个内置练习场景，对着浏览器麦克风说法语，页面在浏览器内把语音转成识别文本并把练习记录存入本地；开通进阶版后，站点把识别文本连同场景提示交给语言模型，返回逐条中文讲解的语法与词汇纠错和流利度评分。"],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "f2073db8325670b0bcd466ca47efd432ea7160ada7d9a0b8175a085fcaafcad4",
   "assetPlan": [
-  {
-    "path": "/images/hero-speaking.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "hero subject",
-    "source": "https://images.pexels.com/photos/17558082/pexels-photo-17558082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/young-woman-sitting-at-a-table-and-speaking-on-a-microphone-17558082/",
-    "license": "pexels-license",
-    "attribution": "Stiven Rivera via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "切票根形（两侧打孔边），放在标题下方或收尾色带，尺寸克制，绝不与工具争首屏",
-    "shape": "票根形：左右两列打孔圆点的窄幅照片"
-  },
-  {
-    "path": "/images/cafe-terrace.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/20380436/pexels-photo-20380436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/tables-with-chairs-outside-of-bistro-restaurant-20380436/",
-    "license": "pexels-license",
-    "attribution": "Karography via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "scenarios-preview",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "窄幅票根形小图，嵌在咖啡馆点单场景卡旁",
-    "shape": "票根形"
-  },
-  {
-    "path": "/images/metro-direction.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/29731398/pexels-photo-29731398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/paris-metro-station-with-passengers-and-train-29731398/",
-    "license": "pexels-license",
-    "attribution": "Artūras Kokorevas via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "shihe-shui",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "三类人卡组旁的窄幅图，压暗一档与红底协调",
-    "shape": "窄幅横图"
-  },
-  {
-    "path": "/images/notebook-plan.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/5408854/pexels-photo-5408854.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/eyeglasses-on-top-of-black-book-5408854/",
-    "license": "pexels-license",
-    "attribution": "Leeloo The First via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "lianxi-jihua",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "三周计划步骤旁的窄幅图，暖光",
-    "shape": "窄幅横图"
-  },
-  {
-    "path": "/images/red-pen-notes.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/5185084/pexels-photo-5185084.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/corrections-on-a-paragraph-written-on-a-paper-5185084/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "jiaocuo-shili",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "纠错示例两栏对照旁的小幅图，作类比性点缀",
-    "shape": "小幅横图"
-  },
-  {
-    "path": "/images/pricing-cafe.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/7691255/pexels-photo-7691255.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-planer-7691255/",
-    "license": "pexels-license",
-    "attribution": "ines bahr via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/pricing/",
-    "sectionId": "plans",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "页面收尾窄幅图，压暗与红底协调，不与价格卡争位",
-    "shape": "窄幅横图"
-  },
-  {
-    "path": "/images/account-notes.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/35719566/pexels-photo-35719566.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/writing-in-notebook-with-checklist-for-task-management-35719566/",
-    "license": "pexels-license",
-    "attribution": "Jakub Zerdzicki via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/account/",
-    "sectionId": "zhanghu-baohan",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "数据行旁的小幅图，与票面同调",
-    "shape": "小幅横图"
-  },
-  {
-    "path": "/images/contact-desk.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/7333517/pexels-photo-7333517.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-writing-on-a-paper-7333517/",
-    "license": "pexels-license",
-    "attribution": "MART PRODUCTION via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/contact/",
-    "sectionId": "xie-shen-me",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "表单下方的窄幅小图，安静不抢表单",
-    "shape": "窄幅横图"
-  },
-  {
-    "path": "/images/entities/kadian-1.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kadian-1",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kadian-2.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kadian-2",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kadian-3.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kadian-3",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tier-free.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tier-pro-monthly.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-pro-monthly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tier-pro-annual.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-pro-annual",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tier-pro-intro.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-pro-intro",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-gliglish.svg",
-    "subject": "Gliglish",
-    "purpose": "",
-    "alt": "Gliglish",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-gliglish",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-talkpal.svg",
-    "subject": "Talkpal",
-    "purpose": "",
-    "alt": "Talkpal",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-talkpal",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-langua.svg",
-    "subject": "Langua（LanguaTalk）",
-    "purpose": "",
-    "alt": "Langua（LanguaTalk）",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-langua",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-duolingo.svg",
-    "subject": "Duolingo",
-    "purpose": "",
-    "alt": "Duolingo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-duolingo",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-self.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-self",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-asr.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-asr",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-records.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-records",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-feedback.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-feedback",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-score.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-score",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-quota.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-quota",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-price.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-price",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/hero-speaking.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "hero subject",
+      "source": "https://images.pexels.com/photos/17558082/pexels-photo-17558082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/young-woman-sitting-at-a-table-and-speaking-on-a-microphone-17558082/",
+      "license": "pexels-license",
+      "attribution": "Stiven Rivera via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "切票根形（两侧打孔边），放在标题下方或收尾色带，尺寸克制，绝不与工具争首屏",
+      "shape": "票根形：左右两列打孔圆点的窄幅照片"
+    },
+    {
+      "path": "/images/cafe-terrace.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/20380436/pexels-photo-20380436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/tables-with-chairs-outside-of-bistro-restaurant-20380436/",
+      "license": "pexels-license",
+      "attribution": "Karography via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "scenarios-preview",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "窄幅票根形小图，嵌在咖啡馆点单场景卡旁",
+      "shape": "票根形"
+    },
+    {
+      "path": "/images/metro-direction.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/29731398/pexels-photo-29731398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/paris-metro-station-with-passengers-and-train-29731398/",
+      "license": "pexels-license",
+      "attribution": "Artūras Kokorevas via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "shihe-shui",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "三类人卡组旁的窄幅图，压暗一档与红底协调",
+      "shape": "窄幅横图"
+    },
+    {
+      "path": "/images/notebook-plan.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/5408854/pexels-photo-5408854.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/eyeglasses-on-top-of-black-book-5408854/",
+      "license": "pexels-license",
+      "attribution": "Leeloo The First via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "lianxi-jihua",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "三周计划步骤旁的窄幅图，暖光",
+      "shape": "窄幅横图"
+    },
+    {
+      "path": "/images/red-pen-notes.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/5185084/pexels-photo-5185084.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/corrections-on-a-paragraph-written-on-a-paper-5185084/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "jiaocuo-shili",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "纠错示例两栏对照旁的小幅图，作类比性点缀",
+      "shape": "小幅横图"
+    },
+    {
+      "path": "/images/pricing-cafe.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/7691255/pexels-photo-7691255.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-planer-7691255/",
+      "license": "pexels-license",
+      "attribution": "ines bahr via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pricing/",
+      "sectionId": "plans",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "页面收尾窄幅图，压暗与红底协调，不与价格卡争位",
+      "shape": "窄幅横图"
+    },
+    {
+      "path": "/images/account-notes.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/35719566/pexels-photo-35719566.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/writing-in-notebook-with-checklist-for-task-management-35719566/",
+      "license": "pexels-license",
+      "attribution": "Jakub Zerdzicki via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/account/",
+      "sectionId": "zhanghu-baohan",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "数据行旁的小幅图，与票面同调",
+      "shape": "小幅横图"
+    },
+    {
+      "path": "/images/contact-desk.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/7333517/pexels-photo-7333517.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-writing-on-a-paper-7333517/",
+      "license": "pexels-license",
+      "attribution": "MART PRODUCTION via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "xie-shen-me",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "表单下方的窄幅小图，安静不抢表单",
+      "shape": "窄幅横图"
+    },
+    {
+      "path": "/images/entities/kadian-1.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kadian-1",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kadian-2.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kadian-2",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kadian-3.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kadian-3",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tier-free.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tier-pro-monthly.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-pro-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tier-pro-annual.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-pro-annual",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tier-pro-intro.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-pro-intro",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-gliglish.svg",
+      "subject": "Gliglish",
+      "purpose": "",
+      "alt": "Gliglish",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-gliglish",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-talkpal.svg",
+      "subject": "Talkpal",
+      "purpose": "",
+      "alt": "Talkpal",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-talkpal",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-langua.svg",
+      "subject": "Langua（LanguaTalk）",
+      "purpose": "",
+      "alt": "Langua（LanguaTalk）",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-langua",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-duolingo.svg",
+      "subject": "Duolingo",
+      "purpose": "",
+      "alt": "Duolingo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-duolingo",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-self.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-self",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-asr.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-asr",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-records.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-records",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-feedback.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-feedback",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-score.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-score",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-quota.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-quota",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-price.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#6E1119;--surface:#FBF3E4;--text:#F8EDDD;--accent:#F2B544;--ink:#26140F;--muted:#E5C2AC;--radius:14px;--radius-sm:8px;--space-related:12px;--space-group:32px;--space-section:96px;--container:1200px;--font-head:'ZCOOL XiaoWei','Noto Serif SC',serif;--font-latin:'Fraunces',serif;--font-body:'Noto Sans SC','PingFang SC',sans-serif}html{background:var(--background)}body{margin:0;background:var(--background);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.75}h1,h2,h3{font-family:var(--font-head);font-weight:500;line-height:1.3;text-wrap:balance;letter-spacing:0;color:var(--text)}h1{font-size:clamp(34px,4.6vw,56px)}h2{font-size:clamp(26px,3vw,36px)}.lead{max-width:36em;font-size:19px;text-wrap:pretty}p,li,figcaption{text-wrap:pretty}a{color:var(--accent);text-underline-offset:3px}.container{max-width:var(--container);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)} .ticket{background:var(--surface);color:var(--ink);border-radius:var(--radius);position:relative;padding:28px clamp(20px,3vw,36px) 32px}.ticket::before{content:\"\";position:absolute;top:-9px;left:24px;right:24px;height:18px;background:radial-gradient(circle at 9px 9px,var(--background) 5px,transparent 5.5px);background-size:24px 18px;background-repeat:repeat-x}.ticket [data-tool-output]{font-family:var(--font-latin);font-size:18px;line-height:1.7} .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;border:2px solid transparent;font-size:17px;font-weight:600;cursor:pointer;transition:background-color .15s ease,color .15s ease,transform .15s ease}.btn-primary{background:var(--accent);color:var(--ink)}.btn-primary:hover{background:#E9A62E}.btn-primary:active{background:#D8951C}.btn-primary[aria-disabled=true]{background:#E7C98F;color:#8A6A3A;cursor:not-allowed}.btn-secondary{background:transparent;color:var(--accent);border-color:var(--accent)}.btn-secondary:hover{background:rgba(242,181,68,.14)}.btn:focus-visible,.ticket :focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}select,input,textarea{font-family:var(--font-body);font-size:16px;color:var(--ink);background:#fff;border:2px solid #B08A5A;border-radius:var(--radius-sm);padding:12px 14px;min-height:48px;width:100%}select:hover,input:hover,textarea:hover{border-color:var(--ink)}select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:1px}input:disabled,select:disabled{background:#EFE3CF;color:#8A7358;cursor:not-allowed}[data-record]{min-height:64px}[data-record][aria-pressed=true]{background:#D8951C} section{padding-block:var(--space-section)}section.band{background:#5C0D15}table{width:100%;border-collapse:collapse;background:var(--surface);color:var(--ink);border-radius:var(--radius-sm);overflow:hidden}th,td{padding:12px 16px;text-align:left;border-bottom:1px solid #E4D2B4}th{font-weight:700}img{max-width:100%;height:auto;border-radius:var(--radius-sm)}.perforated{border-radius:var(--radius-sm);position:relative}.perforated::after{content:\"\";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at 0 50%,var(--background) 7px,transparent 7.5px) left center/14px 14px repeat-y,radial-gradient(circle at 100% 50%,var(--background) 7px,transparent 7.5px) right center/14px 14px repeat-y}@media (max-width:900px){:root{--space-section:64px}.row{display:block}h1{font-size:32px}#tool{margin-top:24px}}@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "contact-form",
-    "kaichang-lianxi"
+    "executableCapabilityIds": [
+      "contact-form",
+      "kaichang-lianxi"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap",
+    "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400;1,9..144,600&display=swap",
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap"],
   "ogImage": "/images/hero-speaking.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "产品",
-    "links": [
-      {
-        "label": "免费开始练习",
-        "href": "/"
-      },
-      {
-        "label": "进阶版价格",
-        "href": "/pricing/"
-      },
-      {
-        "label": "我的账户",
-        "href": "/account/"
-      }
-    ]
-  },
-  {
-    "title": "帮助与条款",
-    "links": [
-      {
-        "label": "联系我们",
-        "href": "/contact/"
-      },
-      {
-        "label": "退款与取消",
-        "href": "/refund/"
-      },
-      {
-        "label": "隐私政策",
-        "href": "/privacy/"
-      },
-      {
-        "label": "使用条款",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie 政策",
-        "href": "/cookie-policy/"
-      }
-    ]
-  }
-],
+    {
+      "title": "产品",
+      "links": [
+        {
+          "label": "免费开始练习",
+          "href": "/"
+        },
+        {
+          "label": "进阶版价格",
+          "href": "/pricing/"
+        },
+        {
+          "label": "我的账户",
+          "href": "/account/"
+        }
+      ]
+    },
+    {
+      "title": "帮助与条款",
+      "links": [
+        {
+          "label": "联系我们",
+          "href": "/contact/"
+        },
+        {
+          "label": "退款与取消",
+          "href": "/refund/"
+        },
+        {
+          "label": "隐私政策",
+          "href": "/privacy/"
+        },
+        {
+          "label": "使用条款",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie 政策",
+          "href": "/cookie-policy/"
+        }
+      ]
+    }
+  ],
   "footerNote": "本站为独立网站，由站长个人运营，与页面提到的任何其它语言学习产品或考试机构无隶属关系；纠错讲解由技术手段生成，仅供参考。"
 }

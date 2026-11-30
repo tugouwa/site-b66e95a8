@@ -1,1 +1,8 @@
-{}
+{
+  "/images/hero-speaking.png": {
+    "src": "/images/derived/share/hero-speaking.2dfc4daa.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "2dfc4daaf551080911b945b57a7be4df11a564d8377aacbaa8edc24d8c47363a"
+  }
+}
