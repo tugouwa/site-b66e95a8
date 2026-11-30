@@ -1717,3 +1717,75 @@ section.band.band-surface {
   font-size: 14px;
   color: var(--muted);
 }
+
+/* ==========================================================================
+   D14 示例句入口（真实例句，Tatoeba CC BY 2.0 FR）、D10 追问行、D11 发音分项
+   ========================================================================== */
+.ticket-example {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+.example-btn {
+  min-height: 40px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--garnet-link);
+  background: transparent;
+  color: var(--garnet-link);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s var(--ease);
+}
+.example-btn:hover {
+  background: #f6e7c6;
+}
+.example-credit {
+  font-size: 12.5px;
+  color: var(--ink-faint);
+}
+.followup-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.followup-input {
+  flex: 1 1 220px;
+}
+.followup-send {
+  flex: 0 0 auto;
+}
+.followup-log {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+.fb-pron {
+  display: grid;
+  gap: 10px;
+}
+/* T5：首屏主按钮的持续动效（呼吸光环）——静态票面上主操作也保持醒目 */
+@keyframes primary-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(242, 181, 68, 0.5);
+  }
+  60% {
+    box-shadow: 0 0 0 8px rgba(242, 181, 68, 0);
+  }
+}
+.ticket .btn-primary[data-tool-primary] {
+  animation: primary-pulse 2.6s ease-in-out infinite;
+}
+.ticket .btn-primary[data-tool-primary]:hover {
+  filter: brightness(1.06);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticket .btn-primary[data-tool-primary] {
+    animation: none;
+  }
+}

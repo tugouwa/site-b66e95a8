@@ -103,15 +103,38 @@ async function bumpUsage(env, userId, month) {
 
 // ---------- POST /api/feedback/ ----------
 
-function buildFeedbackPrompt(sceneKey, text) {
+// 分级限制（D10，与定价合同「更长对话、多轮追问」一致）：
+// 免费档单次 500 字 / 追问带 2 轮历史 / 追问 300 字；进阶版 2000 字 / 16 轮 / 600 字。
+const FEEDBACK_LIMITS = {
+  free: { text: 500, history: 2, followUp: 300 },
+  advanced: { text: 2000, history: 16, followUp: 600 },
+};
+
+function limitsForTier(tier) {
+  return tier === "jinjiebie" || tier === "advanced" ? FEEDBACK_LIMITS.advanced : FEEDBACK_LIMITS.free;
+}
+
+function buildFeedbackPrompt(sceneKey, text, turns, followUp) {
   const sceneZh = SCENE_LABELS[sceneKey] ?? "日常对话";
-  return [
+  const lines = [
     `你是一位耐心的法语口语老师，学生是中文母语者。`,
     `学生在场景「${sceneZh}」里说了这句法语：「${text}」`,
-    `请检查语法、用词和搭配，只挑确实需要改的地方，输出严格的 JSON（不要 Markdown 代码块）：`,
-    `{"corrections":[{"original":"原句里需要改的片段","issue":"中文一句话说明错在哪","fix":"改成什么","explanation":"中文一两句讲解为什么"}],"fluency":{"score":0到100的整数,"note":"中文一句话点评整句的流利度与表达"}}`,
-    `没有需要改的地方时 corrections 给空数组；score 对初学者宽容一些。`,
-  ].join("\n");
+  ];
+  if (turns.length > 0) {
+    lines.push(`这是同一句话讲解的延续，前面已经说过：`);
+    for (const turn of turns) {
+      lines.push(turn.role === "assistant" ? `老师讲解：${turn.text}` : `学生：${turn.text}`);
+    }
+  }
+  if (followUp) {
+    lines.push(`学生就这句讲解追问：「${followUp}」。请先回答这个追问，再按下面的同一格式输出完整 JSON。`);
+  }
+  lines.push(
+    `请检查语法、用词和搭配，只挑确实需要改的地方，并给出发音分项讲解（只讲这句话里真实出现的音），输出严格的 JSON（不要 Markdown 代码块）：`,
+    `{"corrections":[{"original":"原句里需要改的片段","issue":"中文一句话说明错在哪","fix":"改成什么","explanation":"中文一两句讲解为什么"}],"fluency":{"score":0到100的整数,"note":"中文一句话点评整句的流利度与表达"},"pronunciation":[{"aspect":"发音要点（如联诵、r 的音、鼻化元音，中文短语）","heard":"学生这句话里的实际情况","tip":"中文一两句怎么练"}]}`,
+    `没有需要改的地方时 corrections 给空数组；pronunciation 给 2 到 4 条；score 对初学者宽容一些。`,
+  );
+  return lines.join("\n");
 }
 
 function extractLlmJson(raw) {
@@ -126,10 +149,6 @@ function extractLlmJson(raw) {
 
 async function feedbackHandler(request, env) {
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
-  // 通道未接入：诚实 503，不扣次数（契约 be-2）。
-  if (!env.LLM_API_KEY) {
-    return json({ error: "llm_not_connected", detail: "站点未配置模型密钥，讲解待接入，不扣次数。" }, 503);
-  }
   let body;
   try {
     body = await request.json();
@@ -138,18 +157,65 @@ async function feedbackHandler(request, env) {
   }
   const text = typeof body?.text === "string" ? body.text.trim() : "";
   const scene = typeof body?.scene === "string" ? body.scene.trim().slice(0, 32) : "";
-  if (!text || text.length > 500) {
-    return json({ error: "invalid_request", detail: "text 必填，1 到 500 个字符。" }, 400);
+  const followUp = typeof body?.followUp === "string" ? body.followUp.trim() : "";
+  // D10：多轮追问把已发生的对话线程随请求发送（history 数组 + followUp 字段）。
+  const turns = [];
+  if (body?.history !== undefined && body?.history !== null) {
+    if (!Array.isArray(body.history)) {
+      return json({ error: "invalid_request", detail: "history 需要是数组。" }, 400);
+    }
+    for (const item of body.history.slice(0, 40)) {
+      const role = typeof item?.role === "string" ? item.role : "";
+      const turnText = typeof item?.text === "string" ? item.text.trim() : "";
+      if ((role !== "user" && role !== "assistant") || !turnText) {
+        return json({ error: "invalid_request", detail: "history 每一项需要 role（user 或 assistant）与 text。" }, 400);
+      }
+      turns.push({ role, text: turnText.slice(0, 4000) });
+    }
   }
-  const user = await getSessionUser(request, env);
+  // 校验先行：格式不对永远是 400 的 JSON 应答（合同：验证拒绝绝不抛错）。
+  if (!text || text.length > FEEDBACK_LIMITS.advanced.text) {
+    return json({ error: "invalid_request", detail: `text 必填，1 到 ${FEEDBACK_LIMITS.advanced.text} 个字符。` }, 400);
+  }
+  if (followUp.length > FEEDBACK_LIMITS.advanced.followUp) {
+    return json({ error: "invalid_request", detail: `追问最长 ${FEEDBACK_LIMITS.advanced.followUp} 字。` }, 400);
+  }
+  // 通道未接入：诚实 503，不扣次数（契约 be-2）。
+  if (!env.LLM_API_KEY) {
+    return json({ error: "llm_not_connected", detail: "站点未配置模型密钥，讲解待接入，不扣次数。" }, 503);
+  }
+  if (!env.DB) return json({ error: "storage_unavailable", detail: "数据库未绑定，无法核对讲解额度。" }, 503);
+  let user;
+  try {
+    user = await getSessionUser(request, env);
+  } catch {
+    return json({ error: "storage_unavailable", detail: "登录状态暂时无法读取，请稍后再试。" }, 503);
+  }
   if (!user) return json({ error: "auth_required", detail: "先登录，讲解是进阶版功能。" }, 401);
-  const subRows = await env.DB
-    .prepare(`SELECT status, tier FROM subscriptions WHERE user_id = ?1 AND status = 'active' LIMIT 1`)
-    .bind(user.userId)
-    .all();
-  if (!subRows.results?.[0]) return json({ error: "subscription_required", detail: "开通进阶版后可用。" }, 403);
-  const usage = await currentMonthUsage(env, user.userId);
-  if (usage.used >= FEEDBACK_MONTHLY_QUOTA) {
+  let sub;
+  let usage;
+  try {
+    const subRows = await env.DB
+      .prepare(`SELECT status, tier FROM subscriptions WHERE user_id = ?1 AND status = 'active' LIMIT 1`)
+      .bind(user.userId)
+      .all();
+    sub = subRows.results?.[0];
+    usage = await currentMonthUsage(env, user.userId);
+  } catch {
+    return json({ error: "storage_unavailable", detail: "订阅与额度暂时无法读取，本次不扣次数，请稍后再试。" }, 503);
+  }
+  if (!sub) return json({ error: "subscription_required", detail: "开通进阶版后可用。" }, 403);
+  // 分级上限（D10）：进阶版之外一律按免费档限制。
+  const limits = limitsForTier(sub.tier);
+  if (text.length > limits.text) {
+    return json({ error: "text_too_long", detail: `当前套餐单次讲解最长 ${limits.text} 字（进阶版 ${FEEDBACK_LIMITS.advanced.text} 字）。` }, 400);
+  }
+  if (turns.length > limits.history) {
+    return json({ error: "history_too_long", detail: `当前套餐追问最多带 ${limits.history} 轮历史（进阶版 ${FEEDBACK_LIMITS.advanced.history} 轮）。` }, 400);
+  }
+  const isFollowUp = turns.length > 0 || followUp.length > 0;
+  // 追问轮次与同一句讲解同属一次 feedback_session，不单独计数、不扣次数（契约）。
+  if (!isFollowUp && usage.used >= FEEDBACK_MONTHLY_QUOTA) {
     return json({ error: "quota_exceeded", detail: `本月 ${FEEDBACK_MONTHLY_QUOTA} 次讲解已用完，下月 1 日重置。` }, 429);
   }
   let raw;
@@ -160,12 +226,17 @@ async function feedbackHandler(request, env) {
         method: "POST",
         headers: { "content-type": "application/json", "x-goog-api-key": env.LLM_API_KEY },
         body: JSON.stringify({
-          contents: [{ parts: [{ text: buildFeedbackPrompt(scene, text) }] }],
+          contents: [{ parts: [{ text: buildFeedbackPrompt(scene, text, turns, followUp) }] }],
           generationConfig: { temperature: 0.2, responseMimeType: "application/json" },
         }),
       },
     );
-    if (!res.ok) return json({ error: "llm_unavailable", detail: `讲解通道返回 ${res.status}，本次不扣次数，请稍后再试。` }, 502);
+    if (!res.ok) {
+      return json(
+        { error: "llm_unavailable", upstream_status: res.status, detail: `讲解通道返回 ${res.status}，本次不扣次数，请稍后再试。` },
+        502,
+      );
+    }
     const data = await res.json();
     raw = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   } catch {
@@ -179,8 +250,21 @@ async function feedbackHandler(request, env) {
   }
   const corrections = Array.isArray(parsed.corrections) ? parsed.corrections.slice(0, 10) : [];
   const fluency = typeof parsed.fluency === "object" && parsed.fluency !== null ? parsed.fluency : { score: null, note: "" };
-  await bumpUsage(env, user.userId, usage.month).catch(() => {});
-  return json({ corrections, fluency, quota: { used: usage.used + 1, monthly: FEEDBACK_MONTHLY_QUOTA } });
+  // D11：逐条发音分项讲解（模型没给时是空数组，前端不为它显示占位）。
+  const pronunciation = Array.isArray(parsed.pronunciation)
+    ? parsed.pronunciation.slice(0, 6).map((p) => ({
+        aspect: typeof p?.aspect === "string" ? p.aspect : "",
+        heard: typeof p?.heard === "string" ? p.heard : "",
+        tip: typeof p?.tip === "string" ? p.tip : "",
+      }))
+    : [];
+  if (!isFollowUp) await bumpUsage(env, user.userId, usage.month).catch(() => {});
+  return json({
+    corrections,
+    fluency,
+    pronunciation,
+    quota: { used: isFollowUp ? usage.used : usage.used + 1, monthly: FEEDBACK_MONTHLY_QUOTA },
+  });
 }
 
 // ---------- GET /api/pay/plan ----------

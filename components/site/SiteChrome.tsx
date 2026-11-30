@@ -90,6 +90,10 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
           <p style={{ margin: "0 0 6px" }}>{config.footerNote || ui.footerNote}</p>
           <p style={{ margin: 0 }}>
             © {year} {config.brandName}
+            {" · "}
+            <a href="https://shipsite.ai" rel="noopener noreferrer">
+              由 ShipSite 构建
+            </a>
           </p>
         </div>
       </div>

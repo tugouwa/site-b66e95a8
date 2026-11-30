@@ -85,6 +85,19 @@ export const zh = {
   correctionFix: "改法",
   correctionWhy: "为什么",
   fluencyLabel: "流利度评分",
+  feedbackRefused: "这条讲解请求没有通过：",
+
+  // D14 示例句（真实例句，Tatoeba CC BY 2.0 FR）与 D11 发音分项、D10 追问
+  exampleRun: "试一句示例",
+  exampleCredit: "例句来自 Tatoeba 第 7668724 句（作者 unetoilebrille），CC BY 2.0 FR 许可，",
+  exampleCreditSource: "tatoeba.org",
+  pronunciationLabel: "发音分项",
+  pronHeard: "你的实际情况",
+  pronTip: "怎么练",
+  followupLabel: "追问",
+  followupPlaceholder: "对这条讲解有疑问就追问，比如「为什么用 je voudrais？」",
+  followupSend: "发送追问",
+  followupTurns: "轮追问",
 
   // 本地练习记录
   recordListTitle: "本地练习记录",

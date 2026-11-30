@@ -6,6 +6,9 @@
 // data-tool-input="scene"（选择）、data-tool-input="fallback-text"（文本）；
 // [data-tool-output] = 识别文本收据；[data-record] = 麦克风开关（录音中标签含「停止」）；
 // [data-record-list] = 本地练习记录（第一条前隐藏）；
+// [data-shipsite-example] = 真实例句示例控件（D14：填入场景+文本并落票），
+//   配 [data-shipsite-example-credit] 署名（Tatoeba，CC BY 2.0 FR）；
+// [data-feedback-followup] = 多轮追问输入（D10：请求带 history/followUp）；
 // [data-shipsite-upgrade] = 进阶版讲解入口（503 时 root 出现 data-tool-blocker）。
 // 文案全部来自 ui（lib/ui-strings.ts 经 props 传入）；场景素材来自 lib/scenes.ts。
 
@@ -42,10 +45,15 @@ function getSR(): SRCtor | null {
 /* ---- 数据 ---- */
 type Line = { id: number; text: string; scene: SceneId; time: string; source: "typed" | "voice" };
 type Rec = { scene: SceneId; text: string; time: string };
+type PronunciationItem = { aspect: string; heard: string; tip: string };
 type FeedbackResult = {
   corrections: { original: string; issue: string; fix: string; explanation: string }[];
   fluency: { score: number; note: string };
+  pronunciation?: PronunciationItem[];
 };
+/* D10 多轮追问：请求随对话历史一起发送（与 backend/api.mjs 的 history/followUp 对应） */
+type FbTurn = { role: "user" | "assistant"; text: string };
+type FeedbackRequest = { scene: SceneId; text: string; history?: FbTurn[]; followUp?: string };
 type FbState =
   | { kind: "idle" }
   | { kind: "working" }
@@ -54,10 +62,15 @@ type FbState =
   | { kind: "plan" }
   | { kind: "quota" }
   | { kind: "pending"; code: string }
+  | { kind: "refused"; detail: string }
   | { kind: "fail" }
   | { kind: "done" };
 
 const RECORDS_KEY = "fkj-records-v1";
+
+/* D14 示例：真实法语例句（Tatoeba 句库 #7668724，CC BY 2.0 FR），配「咖啡馆点单」场景。 */
+const EXAMPLE_SCENE: SceneId = "cafe";
+const EXAMPLE_TEXT = "Je voudrais boire un café.";
 
 
 export default function PracticeTicket({ ui }: { ui: UiStrings }) {
@@ -79,6 +92,13 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
   const [copied, setCopied] = useState(false);
   const [speak, setSpeak] = useState<{ id: string; paused: boolean } | null>(null);
   const [armClear, setArmClear] = useState(false);
+  /* D10：讲解对话线程（user/assistant 轮次）与已追问的问题 */
+  const [fbThread, setFbThread] = useState<FbTurn[]>([]);
+  const [followUps, setFollowUps] = useState<string[]>([]);
+  const [followUpText, setFollowUpText] = useState("");
+  /* 套餐档位：免费单次讲解 500 字、进阶版 2000 字（数字与 backend/api.mjs、定价合同一致） */
+  const [plan, setPlan] = useState<"free" | "advanced">("free");
+  const followUpRef = useRef<HTMLInputElement | null>(null);
 
   const idRef = useRef(1);
   const recRef = useRef<SRInstance | null>(null);
@@ -107,6 +127,20 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
       /* ignore */
     }
   };
+
+  /* 档位：讲解的长度上限跟套餐走（未登录一律免费档） */
+  useEffect(() => {
+    let alive = true;
+    fetch("/api/pay/plan/")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { tier?: string } | null) => {
+        if (alive && d && (d.tier === "jinjiebie" || d.tier === "advanced")) setPlan("advanced");
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   /* ---- 朗读（TTS，fr-FR）---- */
   const stopSpeak = useCallback(() => {
@@ -182,15 +216,15 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
 
   /* ---- 提交（打字路径：同步落票，400ms 内可见） ---- */
   const commit = useCallback(
-    (raw: string, source: "typed" | "voice") => {
+    (raw: string, source: "typed" | "voice", sceneId: SceneId = scene) => {
       const trimmed = raw.trim();
       if (!trimmed) return;
       const now = new Date();
       const clock = now.toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" });
-      setLines((prev) => [...prev, { id: idRef.current++, text: trimmed, scene, time: clock, source }]);
+      setLines((prev) => [...prev, { id: idRef.current++, text: trimmed, scene: sceneId, time: clock, source }]);
       setRecords((prev) => {
         const next = [
-          { scene, text: trimmed, time: `${now.getMonth() + 1}月${now.getDate()}日 ${clock}` },
+          { scene: sceneId, text: trimmed, time: `${now.getMonth() + 1}月${now.getDate()}日 ${clock}` },
           ...prev,
         ].slice(0, 50);
         persist(next);
@@ -315,8 +349,64 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
   };
 
   const hasText = text.trim().length > 0;
+  /* 讲解的长度上限跟套餐走：免费 500 字、进阶版 2000 字（追问 300/600），与后端一致 */
+  const textCap = plan === "advanced" ? 2000 : 500;
+  const followUpCap = plan === "advanced" ? 600 : 300;
 
-  /* ---- 进阶版讲解（服务端步骤） ---- */
+  /* ---- 进阶版讲解（服务端步骤；D10 多轮把历史随请求发送） ---- */
+  const serializeFeedback = (r: FeedbackResult): string => {
+    const parts: string[] = [`流利度 ${r.fluency?.score ?? "?"}/100：${r.fluency?.note ?? ""}`];
+    for (const c of r.corrections ?? []) {
+      parts.push(`纠错：「${c.original}」→「${c.fix}」（${c.issue}${c.explanation ? `；${c.explanation}` : ""}）`);
+    }
+    for (const p of r.pronunciation ?? []) {
+      parts.push(`发音·${p.aspect}：${p.heard}${p.tip ? `；${p.tip}` : ""}`);
+    }
+    return parts.join(" ");
+  };
+
+  const requestFeedback = async (payload: FeedbackRequest): Promise<FeedbackResult | null> => {
+    try {
+      const res = await fetch("/api/feedback/", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      if (res.status === 503) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        const code = data.error ?? "llm_not_connected";
+        setBlocker(code);
+        setFb({ kind: "pending", code });
+        return null;
+      }
+      if (res.status === 401) {
+        setFb({ kind: "auth" });
+        return null;
+      }
+      if (res.status === 403) {
+        setFb({ kind: "plan" });
+        return null;
+      }
+      if (res.status === 429) {
+        setFb({ kind: "quota" });
+        return null;
+      }
+      if (res.status === 400) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string; detail?: string };
+        setFb({ kind: "refused", detail: data.detail ?? data.error ?? "invalid_request" });
+        return null;
+      }
+      if (!res.ok) {
+        setFb({ kind: "fail" });
+        return null;
+      }
+      return (await res.json()) as FeedbackResult;
+    } catch {
+      setFb({ kind: "fail" });
+      return null;
+    }
+  };
+
   const runFeedback = async () => {
     const latest = lines[lines.length - 1];
     if (!latest) {
@@ -324,42 +414,50 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
       return;
     }
     setFb({ kind: "working" });
-    try {
-      const res = await fetch("/api/feedback/", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ scene, text: latest.text }),
-      });
-      if (res.status === 503) {
-        const data = (await res.json().catch(() => ({}))) as { error?: string };
-        const code = data.error ?? "llm_not_connected";
-        setBlocker(code);
-        setFb({ kind: "pending", code });
-        return;
-      }
-      if (res.status === 401) {
-        setFb({ kind: "auth" });
-        return;
-      }
-      if (res.status === 403) {
-        setFb({ kind: "plan" });
-        return;
-      }
-      if (res.status === 429) {
-        setFb({ kind: "quota" });
-        return;
-      }
-      if (!res.ok) {
-        setFb({ kind: "fail" });
-        return;
-      }
-      const data = (await res.json()) as FeedbackResult;
-      setFbResult(data);
-      setFb({ kind: "done" });
-      setLlmState("ready");
-    } catch {
-      setFb({ kind: "fail" });
+    const data = await requestFeedback({ scene, text: latest.text });
+    if (!data) return;
+    setFbResult(data);
+    setFbThread([
+      { role: "user", text: latest.text },
+      { role: "assistant", text: serializeFeedback(data) },
+    ]);
+    setFollowUps([]);
+    setFollowUpText("");
+    setFb({ kind: "done" });
+    setLlmState("ready");
+  };
+
+  /* 追问：把已发生的对话线程随请求发送，讲解在同一句上继续 */
+  const sendFollowUp = async () => {
+    const latest = lines[lines.length - 1];
+    const question = followUpText.trim();
+    if (!latest || !question) {
+      followUpRef.current?.focus();
+      return;
     }
+    setFb({ kind: "working" });
+    const data = await requestFeedback({
+      scene,
+      text: latest.text,
+      history: fbThread,
+      followUp: question,
+    });
+    if (!data) return;
+    setFbResult(data);
+    setFbThread((prev) => [
+      ...prev,
+      { role: "user", text: question },
+      { role: "assistant", text: serializeFeedback(data) },
+    ]);
+    setFollowUps((prev) => [...prev, question]);
+    setFollowUpText("");
+    setFb({ kind: "done" });
+  };
+
+  /* D14 示例：真实例句一键填入场景与文本并落票 */
+  const applyExample = () => {
+    setScene(EXAMPLE_SCENE);
+    commit(EXAMPLE_TEXT, "typed", EXAMPLE_SCENE);
   };
 
   /* ---- 记录操作 ---- */
@@ -450,6 +548,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
             className="field field-area"
             data-tool-input="fallback-text"
             rows={2}
+            maxLength={textCap}
             value={text}
             placeholder={ui.typedPlaceholder}
             onChange={(e) => setText(e.target.value)}
@@ -486,6 +585,19 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
           >
             {recording ? ui.micStop : hasText ? ui.primaryTyped : ui.primaryIdle}
           </button>
+        </div>
+
+        {/* D14 示例：真实例句（Tatoeba #7668724，CC BY 2.0 FR），一键填入场景与文本并落票 */}
+        <div className="ticket-example">
+          <button type="button" className="example-btn" data-shipsite-example onClick={applyExample}>
+            {ui.exampleRun}
+          </button>
+          <span className="example-credit" data-shipsite-example-credit>
+            {ui.exampleCredit}
+            <a href="https://tatoeba.org/eng/sentences/show/7668724" rel="noopener noreferrer">
+              {ui.exampleCreditSource}
+            </a>
+          </span>
         </div>
 
         {phase ? (
@@ -715,6 +827,12 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
               {ui.feedbackFailed}
             </p>
           ) : null}
+          {fb.kind === "refused" ? (
+            <p className="status-note status-error" role="status">
+              {ui.feedbackRefused}
+              {fb.detail}
+            </p>
+          ) : null}
           {fb.kind === "done" && fbResult ? (
             <div className="fb-result rise-in">
               <div className="fb-score-row">
@@ -738,7 +856,62 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
                   </p>
                 </div>
               ))}
+              {/* D11：发音分项讲解——响应里有才渲染，没有就不显示占位 */}
+              {fbResult.pronunciation && fbResult.pronunciation.length > 0 ? (
+                <div className="fb-pron">
+                  <span className="fb-tag">{ui.pronunciationLabel}</span>
+                  {fbResult.pronunciation.map((p, i) => (
+                    <div className="fb-item" key={`pron-${i}`}>
+                      <p className="fix-line">{p.aspect}</p>
+                      {p.heard ? (
+                        <p>
+                          {ui.pronHeard}：{p.heard}
+                        </p>
+                      ) : null}
+                      {p.tip ? (
+                        <p>
+                          {ui.pronTip}：{p.tip}
+                        </p>
+                      ) : null}
+                    </div>
+                  ))}
+                </div>
+              ) : null}
             </div>
+          ) : null}
+          {fb.kind === "done" ? (
+            <div className="followup-row">
+              <input
+                ref={followUpRef}
+                type="text"
+                className="field followup-input"
+                data-feedback-followup
+                value={followUpText}
+                maxLength={followUpCap}
+                placeholder={ui.followupPlaceholder}
+                aria-label={ui.followupLabel}
+                onChange={(e) => setFollowUpText(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    sendFollowUp();
+                  }
+                }}
+              />
+              <button
+                type="button"
+                className="btn btn-secondary followup-send"
+                aria-disabled={!followUpText.trim()}
+                onClick={sendFollowUp}
+              >
+                {ui.followupSend}
+              </button>
+            </div>
+          ) : null}
+          {followUps.length > 0 ? (
+            <p className="followup-log">
+              {followUps.length} {ui.followupTurns} · {followUps[followUps.length - 1]}
+            </p>
           ) : null}
         </div>
 

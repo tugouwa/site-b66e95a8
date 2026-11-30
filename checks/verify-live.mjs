@@ -58,6 +58,8 @@ function watch(page) {
     if (m.type() !== "error") return;
     const t = m.text();
     if (/\[Report Only\]|report-only|delivered in report-only/i.test(t)) return;
+    // /api/feedback 的 503 是文件头约定内的诚实状态；浏览器也会把它记成控制台资源错误，不判坏请求。
+    if (/failed to load resource.*503|\/api\/feedback.*503|503.*\/api\/feedback/i.test(t)) return;
     consoleErrors.push(t.slice(0, 200));
   });
   page.on("pageerror", (e) => consoleErrors.push(String(e).slice(0, 200)));
