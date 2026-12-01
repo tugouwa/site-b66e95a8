@@ -245,6 +245,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-11-30"
+    },
+    {
+      "path": "/a-propos/",
+      "contentKey": "a-propos",
+      "role": "about",
+      "title": "À propos de Parler Chinois — méthode d'oral",
+      "description": "Qui sommes-nous derrière Parler Chinois : un entraînement oral au mandarin sans inscription, avec des corrections concrètes. Découvrez notre méthode puis essayez l'outil.",
+      "index": true,
+      "navLabel": "À propos",
+      "lastModified": "2026-12-01",
+      "canonical": "/a-propos/"
     }
   ],
   "nav": [
@@ -259,6 +270,10 @@
     {
       "label": "我的账户",
       "href": "/account/"
+    },
+    {
+      "label": "À propos",
+      "href": "/a-propos/"
     }
   ],
   "navGroups": [],
@@ -998,14 +1013,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1542,6 +1549,10 @@
           "href": "/contact/"
         },
         {
+          "label": "À propos",
+          "href": "/a-propos/"
+        },
+        {
           "label": "退款与取消",
           "href": "/refund/"
         },
@@ -1560,5 +1571,13 @@
       ]
     }
   ],
-  "footerNote": "本站为独立网站，由站长个人运营，与页面提到的任何其它语言学习产品或考试机构无隶属关系；纠错讲解由技术手段生成，仅供参考。"
+  "footerNote": "本站为独立网站，由站长个人运营，与页面提到的任何其它语言学习产品或考试机构无隶属关系；纠错讲解由技术手段生成，仅供参考。",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }

@@ -1,0 +1,77 @@
+{
+  "title": "À propos de Parler Chinois — méthode d'oral",
+  "description": "Qui sommes-nous derrière Parler Chinois : un entraînement oral au mandarin sans inscription, avec des corrections concrètes. Découvrez notre méthode puis essayez l'outil.",
+  "h1": "À propos de Parler Chinois",
+  "heroText": "Ce site est un outil d'entraînement oral au mandarin, directement dans votre navigateur, sans inscription. Vous parlez au micro, l'outil vous corrige. Cette page dit qui le fait et comment un exercice se déroule.",
+  "ctas": [
+    {
+      "label": "Ouvrir l'exercice",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "pour-qui",
+      "title": "Pour qui",
+      "body": "Parler Chinois est fait pour les apprenants qui veulent parler : préparer un séjour, se faire comprendre au travail, ou simplement sortir du silence après des années passées à lire et écouter sans oser ouvrir la bouche. Ce n'est pas un enseignement guidé : personne n'explique la grammaire au tableau et il n'y a rien à suivre dans un ordre imposé. Vous parlez, et chaque phrase mal dite revient corrigée."
+    },
+    {
+      "id": "methode",
+      "title": "Comment un exercice se passe",
+      "body": "Un exercice tient en quatre gestes, du premier écran jusqu'à la correction.",
+      "items": [
+        {
+          "title": "Ouvrez une page",
+          "body": "Rien à installer, aucun compte à créer : l'outil démarre dans le navigateur, sur l'écran d'accueil."
+        },
+        {
+          "title": "Choisissez une situation",
+          "body": "Une commande au restaurant, un rendez-vous chez le médecin, une brève présentation… vous parlez dans un cadre que vous reconnaîtrez."
+        },
+        {
+          "title": "Parlez au micro",
+          "body": "Le navigateur reconnaît ce que vous dites ; vous n'installez rien pour cela."
+        },
+        {
+          "title": "Recevez une correction concrète",
+          "body": "Votre phrase revient corrigée, avec l'explication de ce qui n'allait pas — pas un simple « essayez encore »."
+        }
+      ]
+    },
+    {
+      "id": "exemple",
+      "title": "Une vraie correction",
+      "body": "Plutôt qu'une promesse, voici ce que sort l'outil pour une phrase d'apprenant, mot pour mot.",
+      "items": [
+        {
+          "title": "Ce que vous dites",
+          "body": "«我吃饭在餐厅。» — littéralement « je mange au restaurant », calqué sur l'ordre du français."
+        },
+        {
+          "title": "Ce que l'outil renvoie",
+          "body": "«我在餐厅吃饭。» — en chinois, le lieu se place avant le verbe : 我 在餐厅 吃饭. La correction explique ce déplacement, et vous pouvez relire la phrase puis la refaire dire dans l'exercice."
+        }
+      ]
+    },
+    {
+      "id": "essayer",
+      "title": "Essayez, puis décidez",
+      "body": "Le meilleur moyen de juger la méthode est de recevoir une correction sur votre propre phrase. Ouvrez [l'exercice du premier écran](/) et parlez une minute. Si ensuite vous voulez pratiquer davantage chaque jour, les formules sont décrites sur la page [tarifs](/pricing/) — rien à payer pour commencer. Une question sur la méthode, ou un souci avec l'outil ? Écrivez à l'équipe depuis la page [contact](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Faut-il s'inscrire ?",
+      "answer": "Non. Vous ouvrez la page et vous parlez. Vos traces de progrès restent dans votre navigateur : rien dans l'outil n'exige un compte."
+    },
+    {
+      "question": "Que devient ma voix ?",
+      "answer": "Le micro n'enregistre pas : la reconnaissance se fait dans le navigateur et l'audio n'est pas stocké. Seul le texte reconnu sert à produire la correction, et vos historiques de pratique restent sur votre appareil."
+    },
+    {
+      "question": "Que corrige l'outil — et qu'est-ce qu'il ne fait pas ?",
+      "answer": "Il corrige ce que vous dites : ordre des mots, choix et forme des termes, avec l'explication en clair. Il ne donne pas de leçon de grammaire, ne prépare pas à un examen précis et ne délivre pas de certificat : c'est un entraînement à parler, pas un programme d'études."
+    }
+  ]
+}
