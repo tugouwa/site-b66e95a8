@@ -113,6 +113,7 @@ export const zh = {
   contactMessage: "想说的话",
   contactMessagePlaceholder: "练习结果看起来不对、缺某个情景、付费问题…",
   contactSend: "发送留言",
+  contactFormHeading: "留言给我们",
   contactSending: "发送中…",
   contactOk: "留言已收到，我们会尽快回复。",
   contactFail: "发送失败，请稍后再试，或减慢一下再点一次。",

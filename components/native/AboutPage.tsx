@@ -98,6 +98,9 @@ export default function AboutPage({ content, config }: NativeProps) {
         {primaryCta ? (
           <section className="band band-deep" aria-label={primaryCta.label}>
             <div className="container-page">
+              <div className="section-head">
+                <h2>Essayez maintenant</h2>
+              </div>
               <a className="btn btn-primary" href={primaryCta.href}>
                 {primaryCta.label}
               </a>

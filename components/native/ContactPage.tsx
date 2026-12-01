@@ -55,10 +55,14 @@ export default function ContactPage({ content, config }: NativeProps) {
         </section>
 
         <section className="band band-surface" id="contact-form">
-          <div className="container-page contact-grid">
-            <div className="contact-panel">
-              <ContactForm ui={ui} />
+          <div className="container-page">
+            <div className="section-head">
+              <h2>{ui.contactFormHeading}</h2>
             </div>
+            <div className="contact-grid">
+              <div className="contact-panel">
+                <ContactForm ui={ui} />
+              </div>
             {writeWhat ? (
               <aside className="contact-aside" aria-label={writeWhat.title}>
                 <h2 className="aside-title">{writeWhat.title}</h2>
@@ -72,6 +76,7 @@ export default function ContactPage({ content, config }: NativeProps) {
                 </ul>
               </aside>
             ) : null}
+            </div>
           </div>
         </section>
 

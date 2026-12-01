@@ -48,7 +48,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "价格 - 法语口语练习进阶版 — 法语口语练习 价格",
-      "description": "免费练习不设门槛，进阶版每月 180 次中文讲解与流利度评分。月付 $6.90，新客首月 $1；年付 $69。可随时取消。",
+      "description": "免费练习不设门槛，进阶版每月 180 次中文讲解与流利度评分。价格与权益对比写在本页，付费购买入口即将开放。",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "价格",
@@ -255,6 +255,7 @@
       "index": true,
       "navLabel": "À propos",
       "lastModified": "2026-12-01",
+      "language": "fr",
       "canonical": "/a-propos/"
     }
   ],
