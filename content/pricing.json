@@ -21,12 +21,8 @@
           "body": "$0. La reconnaissance vocale dans le navigateur, le pinyin sous chaque phrase et les fiches locales, sans inscription : ouvrez la page et parlez."
         },
         {
-          "title": "进阶版 · Premium mensuel",
-          "body": "$1 le premier mois (prix de lancement réservé aux nouveaux clients, au lieu de $6.90), puis $6.90 par mois. Jusqu'à 180 corrections par mois : chaque erreur relevée et expliquée en français, score de fluidité et analyse de prononciation."
-        },
-        {
-          "title": "进阶版 · Premium annuel",
-          "body": "$5.75 par mois, facturés $69 par an (17 % d'économie). Les mêmes 180 corrections mensuelles, pour qui pratique sur la durée."
+          "title": "进阶版 · Premium",
+          "body": "Au mois : $6.90 par mois, avec le premier mois à $1 pour les nouveaux clients. À l'année : $69 par an, facturés en une seule fois, soit $5.75 par mois (17 % d'économie). Les deux périodes donnent les mêmes 180 corrections par mois : chaque erreur relevée et expliquée en français, score de fluidité et analyse de prononciation."
         }
       ]
     },
@@ -190,13 +186,29 @@
             "@type": "Offer",
             "name": "进阶版 · Premium mensuel",
             "price": "6.90",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "6.90",
+              "priceCurrency": "USD",
+              "billingType": "RECURRING",
+              "billingDuration": 1,
+              "unitCode": "MON"
+            }
           },
           {
             "@type": "Offer",
             "name": "进阶版 · Premium annuel",
             "price": "69.00",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "69.00",
+              "priceCurrency": "USD",
+              "billingType": "RECURRING",
+              "billingDuration": 1,
+              "unitCode": "ANN"
+            }
           }
         ]
       }
