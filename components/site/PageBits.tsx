@@ -72,7 +72,7 @@ export function DataTable({ table }: { table: TableLike }) {
                         </a>
                       )
                     ) : (
-                      cell
+                      <InlineMd text={cell} />
                     )}
                   </td>
                 ))}

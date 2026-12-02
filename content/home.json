@@ -2,7 +2,7 @@
   "title": "Apprendre le chinois à l'oral, sans inscription — Parler Chinois",
   "description": "Pratiquez le chinois parlé : choisissez une situation, parlez au micro, le navigateur transcrit votre mandarin avec son pinyin et vos fiches restent chez vous. Premium : des corrections détaillées et un score de fluidité rédigés en français, 180 par mois.",
   "h1": "Apprendre le chinois à l'oral, en ouvrant la page",
-  "heroText": "Un coin d'oral ouvert dans votre navigateur : choisissez une situation de la vie quotidienne, parlez au micro, et votre phrase de mandarin revient imprimée en caractères et en pinyin. Vos fiches de pratique restent sur votre appareil. Quand vous voulez qu'on vous montre les erreurs, la version premium renvoie des corrections détaillées et un score de fluidité, rédigés en français — avec l'analyse des tons et des sons que les francophones confondent (x, q, c, zh, r, ü). La voie gratuite ne demande ni inscription ni paiement : on parle dès maintenant.",
+  "heroText": "Un coin d'oral ouvert dans votre navigateur : choisissez une situation de la vie quotidienne, parlez au micro, et votre phrase de mandarin revient imprimée en caractères et en pinyin. Quand vous voulez qu'on vous montre les erreurs, la version premium renvoie des corrections détaillées et un score de fluidité, rédigés en français — avec l'analyse des tons et des sons que les francophones confondent (x, q, c, zh, r, ü). La voie gratuite ne demande ni inscription ni paiement : on parle dès maintenant.",
   "ctas": [
     {
       "label": "Choisir une situation et parler",
@@ -321,8 +321,8 @@
           {
             "cells": [
               "Votre voix (audio)",
-              "reconnaissance dans votre navigateur, ou transcription par le backend du site",
-              "l'audio est supprimé aussitôt après transcription, rien n'est conservé"
+              "reconnue dans votre navigateur, l'audio ne quitte jamais votre appareil",
+              "rien n'est envoyé au serveur du site, rien n'est conservé"
             ]
           },
           {

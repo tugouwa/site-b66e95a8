@@ -14,7 +14,7 @@
     {
       "id": "shibie",
       "title": "Reconnaissance vocale",
-      "body": "La reconnaissance vocale se fait dans votre navigateur, ou passe par le backend du site qui supprime l'audio aussitôt après transcription : rien n'est conservé. Certains navigateurs s'appuient sur leur propre service pour reconnaître la parole ; cette étape est traitée par l'éditeur du navigateur, selon sa propre politique."
+      "body": "La reconnaissance vocale se fait dans votre navigateur : l'audio ne quitte pas votre appareil, rien n'est envoyé ni conservé par le site. Certains navigateurs s'appuient sur leur propre service pour reconnaître la parole ; cette étape est traitée par l'éditeur du navigateur, selon sa propre politique."
     },
     {
       "id": "jindu",

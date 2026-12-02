@@ -17,15 +17,15 @@
       "body": "Deux formules, une seule différence : la correction. Pour se faire une idée du marché : un cours particulier de mandarin de 50 minutes sur Preply coûte couramment $10–30 ([page des tarifs Preply](https://preply.com/en/online/chinese-tutors)) — le premium revient à $6.90 par mois, moins qu'un seul cours. Chez les applis d'oral généralistes, Gliglish Plus est affiché à €29 par mois ([tarifs de Gliglish](https://www.gliglish.com/)).",
       "items": [
         {
-          "title": "Gratuit",
+          "title": "免费版 · Gratuit",
           "body": "$0. La reconnaissance vocale dans le navigateur, le pinyin sous chaque phrase et les fiches locales, sans inscription : ouvrez la page et parlez."
         },
         {
-          "title": "Premium · mensuel",
+          "title": "进阶版 · Premium mensuel",
           "body": "$1 le premier mois (prix de lancement réservé aux nouveaux clients, au lieu de $6.90), puis $6.90 par mois. Jusqu'à 180 corrections par mois : chaque erreur relevée et expliquée en français, score de fluidité et analyse de prononciation."
         },
         {
-          "title": "Premium · annuel",
+          "title": "进阶版 · Premium annuel",
           "body": "$5.75 par mois, facturés $69 par an (17 % d'économie). Les mêmes 180 corrections mensuelles, pour qui pratique sur la durée."
         }
       ]
@@ -188,13 +188,13 @@
         "offers": [
           {
             "@type": "Offer",
-            "name": "Premium mensuel",
+            "name": "进阶版 · Premium mensuel",
             "price": "6.90",
             "priceCurrency": "USD"
           },
           {
             "@type": "Offer",
-            "name": "Premium annuel",
+            "name": "进阶版 · Premium annuel",
             "price": "69.00",
             "priceCurrency": "USD"
           }

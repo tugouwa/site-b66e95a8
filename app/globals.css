@@ -1682,8 +1682,9 @@ main :is(li, dd, dt, td, th, blockquote, figcaption) a {
 }
 
 .price-flag {
-  top: 14px;
-  right: 16px;
+  position: static;
+  display: inline-flex;
+  margin-bottom: 10px;
 }
 
 section.band.band-surface {
@@ -1706,6 +1707,26 @@ section.band.band-surface {
     min-height: 40px;
     padding: 7px 12px;
     font-size: 13.5px;
+  }
+
+  /* 手机页眉两行：徽标 + 练习按钮一行，导航换行到下面，不再把按钮挤出屏幕 */
+  .site-header-inner {
+    flex-wrap: wrap;
+    row-gap: 8px;
+    padding-block: 10px;
+  }
+
+  .site-nav {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: 0;
+    flex-wrap: wrap;
+    row-gap: 2px;
+  }
+
+  .header-cta {
+    margin-left: auto;
+    min-width: 0;
   }
 }
 

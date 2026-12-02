@@ -4,6 +4,7 @@
 
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { InlineMd } from "@/components/site/InlineMd";
+import { DocUpdated } from "@/components/site/PageBits";
 import type { PageContent, PageSection } from "@/lib/content";
 import type { SiteConfig } from "@/lib/site-config";
 
@@ -60,6 +61,7 @@ export default function AboutPage({ content, config }: NativeProps) {
                 </a>
               </div>
             ) : null}
+            <DocUpdated config={config} path="/a-propos/" />
           </div>
         </section>
 

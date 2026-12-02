@@ -28,7 +28,7 @@
     {
       "id": "shengyin-shuru",
       "title": "Où va la voix",
-      "body": "La pratique gratuite transcrit la voix dans le navigateur de votre appareil, ou passe par le backend du site qui supprime l'audio aussitôt après transcription ; la correction premium envoie le texte reconnu, avec la situation, au serveur du site, où un modèle de langage renvoie les explications en français. Le détail complet est dans la [politique de confidentialité](/privacy/)."
+      "body": "La pratique gratuite transcrit la voix dans le navigateur de votre appareil ; l'audio n'est jamais envoyé au serveur du site. La correction premium envoie le texte reconnu, avec la situation, au serveur du site, où un modèle de langage renvoie les explications en français. Le détail complet est dans la [politique de confidentialité](/privacy/)."
     },
     {
       "id": "guanli",

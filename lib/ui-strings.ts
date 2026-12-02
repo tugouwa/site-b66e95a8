@@ -52,7 +52,7 @@ export const fr = {
   micDenied: "Micro refusé. Autorisez le microphone dans les réglages du site dans votre navigateur, ou pratiquez au clavier.",
   micNoSpeech: "Rien n'a été entendu. Rapprochez-vous du micro et réessayez, ou tapez la phrase.",
   micError: "Erreur de reconnaissance. Réessayez, ou tapez la phrase.",
-  privacyLocal: "La reconnaissance vocale se fait dans votre navigateur, ou passe par notre backend qui supprime l'audio aussitôt après transcription ; vos fiches de pratique restent sur votre seul appareil. La correction premium envoie le texte reconnu à notre serveur. Voir la",
+  privacyLocal: "La reconnaissance vocale se fait dans votre navigateur ; vos fiches de pratique restent sur votre seul appareil. La correction premium envoie le texte reconnu à notre serveur. Voir la",
   lastUpdatedLabel: "Dernière mise à jour",
 
   // Aide au dialogue : pinyin / traduction / réécoute / vitesse
@@ -130,7 +130,7 @@ export const fr = {
   accountLocalIntro: "Les fiches de pratique restent stockées sur votre seul appareil ; effacer les données du navigateur les supprime.",
   accountSignedOut: "Non connecté",
   accountNoSubscription: "Premium non activé",
-  accountSignInPending: "La pratique gratuite ne demande pas de compte ; après l'achat du premium, votre compte et votre abonnement apparaîtront ici.",
+  accountSignInPending: "Votre compte et votre abonnement apparaîtront ici dès que le premium sera acheté.",
   recordsUnit: "fiches",
   sceneWord: "situation",
 

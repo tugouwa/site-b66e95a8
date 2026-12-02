@@ -3,7 +3,7 @@
 
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { InlineMd } from "@/components/site/InlineMd";
-import { DataTable } from "@/components/site/PageBits";
+import { DataTable, DocUpdated } from "@/components/site/PageBits";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent } from "@/lib/content";
 import type { SiteConfig } from "@/lib/site-config";
@@ -29,6 +29,7 @@ export default function PricingPage({ content, config }: NativeProps) {
                 </a>
               </div>
             ) : null}
+            <DocUpdated config={config} path="/pricing/" />
           </div>
         </section>
 
