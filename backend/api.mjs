@@ -1,4 +1,5 @@
-// 法语口语练习 — 站点自己的 /api 路由（由 worker.mjs 引入，资源守卫与传输规则在上面一层）。
+// Parler Chinois — 站点自己的 /api 路由（由 worker.mjs 引入，资源守卫与传输规则在上面一层）。
+// 受众：母语法语的人学中文——讲解返回法语的纠错与流利度说明。
 //
 // 路由（后端契约 .shipsite/plan/backend-contract.md）：
 //   POST /api/feedback/            进阶版中文讲解纠错（LLM 通道）
@@ -17,12 +18,12 @@ const PRO_MONTHLY_PRICE = 6.9; // 与价格页、/api/pay/plan 一致
 const PRO_ANNUAL_PRICE = 69;
 const INTRO_FIRST_MONTH_PRICE = 1;
 const SCENE_LABELS = {
-  cafe: "咖啡馆点单",
-  hotel: "酒店入住",
-  bakery: "面包店购物",
-  intro: "自我介绍",
-  directions: "问路与交通",
-  chat: "闲聊寒暄",
+  cafe: "Commander au restaurant",
+  hotel: "Hôtel et réservation",
+  market: "Faire les courses au marché",
+  intro: "Se présenter",
+  taxi: "Prendre le taxi",
+  wechat: "Messages et petites annonces",
 };
 
 function json(data, status = 200, extraHeaders = {}) {
@@ -42,7 +43,7 @@ function redirect(location) {
 }
 
 function honestPage(title, bodyHtml) {
-  const html = `<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} - 法语口语练习</title><style>body{margin:0;background:#6e1119;color:#f8eddd;font-family:'Noto Sans SC',system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px}main{max-width:34em;background:#7a1b24;border-radius:14px;padding:32px 28px}h1{font-weight:400;margin:0 0 12px;font-size:1.5rem;color:#f8eddd}p{line-height:1.7;color:#e5cfa8;margin:0 0 16px}a{color:#f2b544}</style></head><body><main><h1>${title}</h1>${bodyHtml}<p><a href="/">← 回到首页，先开口练一句</a></p></main></body></html>`;
+  const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} - Parler Chinois</title><style>body{margin:0;background:#6e1119;color:#f8eddd;font-family:system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px}main{max-width:34em;background:#7a1b24;border-radius:14px;padding:32px 28px}h1{font-weight:400;margin:0 0 12px;font-size:1.5rem;color:#f8eddd}p{line-height:1.7;color:#e5cfa8;margin:0 0 16px}a{color:#f2b544}</style></head><body><main><h1>${title}</h1>${bodyHtml}<p><a href="/">← Retour à l'accueil, dire une phrase</a></p></main></body></html>`;
   return new Response(html, { status: 200, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff" } });
 }
 
@@ -115,24 +116,24 @@ function limitsForTier(tier) {
 }
 
 function buildFeedbackPrompt(sceneKey, text, turns, followUp) {
-  const sceneZh = SCENE_LABELS[sceneKey] ?? "日常对话";
+  const sceneFr = SCENE_LABELS[sceneKey] ?? "Conversation du quotidien";
   const lines = [
-    `你是一位耐心的法语口语老师，学生是中文母语者。`,
-    `学生在场景「${sceneZh}」里说了这句法语：「${text}」`,
+    `Tu es un professeur de chinois (mandarin) patient, et ton élève est francophone.`,
+    `Dans la situation « ${sceneFr} », l'élève a dit cette phrase en chinois : « ${text} »`,
   ];
   if (turns.length > 0) {
-    lines.push(`这是同一句话讲解的延续，前面已经说过：`);
+    lines.push(`Voici la suite de la correction de cette même phrase, ce qui a déjà été dit :`);
     for (const turn of turns) {
-      lines.push(turn.role === "assistant" ? `老师讲解：${turn.text}` : `学生：${turn.text}`);
+      lines.push(turn.role === "assistant" ? `Correction : ${turn.text}` : `Élève : ${turn.text}`);
     }
   }
   if (followUp) {
-    lines.push(`学生就这句讲解追问：「${followUp}」。请先回答这个追问，再按下面的同一格式输出完整 JSON。`);
+    lines.push(`L'élève pose une relance sur cette correction : « ${followUp} ». Réponds d'abord à cette relance, puis renvoie le JSON complet dans le même format que ci-dessous.`);
   }
   lines.push(
-    `请检查语法、用词和搭配，只挑确实需要改的地方，并给出发音分项讲解（只讲这句话里真实出现的音），输出严格的 JSON（不要 Markdown 代码块）：`,
-    `{"corrections":[{"original":"原句里需要改的片段","issue":"中文一句话说明错在哪","fix":"改成什么","explanation":"中文一两句讲解为什么"}],"fluency":{"score":0到100的整数,"note":"中文一句话点评整句的流利度与表达"},"pronunciation":[{"aspect":"发音要点（如联诵、r 的音、鼻化元音，中文短语）","heard":"学生这句话里的实际情况","tip":"中文一两句怎么练"}]}`,
-    `没有需要改的地方时 corrections 给空数组；pronunciation 给 2 到 4 条；score 对初学者宽容一些。`,
+    `Vérifie la grammaire, le choix des mots et les collocations ; ne signale que ce qui doit vraiment changer. Ajoute une analyse de prononciation point par point (uniquement les sons réellement présents dans la phrase : tons, initiales aspirées, x, q, c, zh, r, ü), et renvoie strictement ce JSON (sans bloc Markdown) :`,
+    `{"corrections":[{"original":"fragment de la phrase à corriger","issue":"l'erreur en une phrase, en français","fix":"la forme correcte","explanation":"explication en français, une à deux phrases"}],"fluency":{"score":entier de 0 à 100,"note":"une phrase en français sur la fluidité et l'expression"},"pronunciation":[{"aspect":"point de prononciation (ton, initiale, finale…), court, en français","heard":"ce qu'on entend dans la phrase de l'élève","tip":"un ou deux conseils en français pour progresser"}]}`,
+    `Corrections en tableau vide quand rien ne doit changer ; pronunciation : 2 à 4 entrées ; score indulgent pour un débutant. Tout s'écrit en français.`,
   );
   return lines.join("\n");
 }
@@ -153,7 +154,7 @@ async function feedbackHandler(request, env) {
   try {
     body = await request.json();
   } catch {
-    return json({ error: "invalid_request", detail: "请求体不是 JSON。" }, 400);
+    return json({ error: "invalid_request", detail: "Le corps de la requête doit être du JSON." }, 400);
   }
   const text = typeof body?.text === "string" ? body.text.trim() : "";
   const scene = typeof body?.scene === "string" ? body.scene.trim().slice(0, 32) : "";
@@ -162,36 +163,36 @@ async function feedbackHandler(request, env) {
   const turns = [];
   if (body?.history !== undefined && body?.history !== null) {
     if (!Array.isArray(body.history)) {
-      return json({ error: "invalid_request", detail: "history 需要是数组。" }, 400);
+      return json({ error: "invalid_request", detail: "history doit être un tableau." }, 400);
     }
     for (const item of body.history.slice(0, 40)) {
       const role = typeof item?.role === "string" ? item.role : "";
       const turnText = typeof item?.text === "string" ? item.text.trim() : "";
       if ((role !== "user" && role !== "assistant") || !turnText) {
-        return json({ error: "invalid_request", detail: "history 每一项需要 role（user 或 assistant）与 text。" }, 400);
+        return json({ error: "invalid_request", detail: "Chaque élément de history exige role (user ou assistant) et text." }, 400);
       }
       turns.push({ role, text: turnText.slice(0, 4000) });
     }
   }
   // 校验先行：格式不对永远是 400 的 JSON 应答（合同：验证拒绝绝不抛错）。
   if (!text || text.length > FEEDBACK_LIMITS.advanced.text) {
-    return json({ error: "invalid_request", detail: `text 必填，1 到 ${FEEDBACK_LIMITS.advanced.text} 个字符。` }, 400);
+    return json({ error: "invalid_request", detail: `text est requis, de 1 à ${FEEDBACK_LIMITS.advanced.text} caractères.` }, 400);
   }
   if (followUp.length > FEEDBACK_LIMITS.advanced.followUp) {
-    return json({ error: "invalid_request", detail: `追问最长 ${FEEDBACK_LIMITS.advanced.followUp} 字。` }, 400);
+    return json({ error: "invalid_request", detail: `La relance fait au plus ${FEEDBACK_LIMITS.advanced.followUp} caractères.` }, 400);
   }
   // 通道未接入：诚实 503，不扣次数（契约 be-2）。
   if (!env.LLM_API_KEY) {
-    return json({ error: "llm_not_connected", detail: "站点未配置模型密钥，讲解待接入，不扣次数。" }, 503);
+    return json({ error: "llm_not_connected", detail: "Clé du modèle non configurée : la correction attend sa connexion, aucune séance décomptée." }, 503);
   }
-  if (!env.DB) return json({ error: "storage_unavailable", detail: "数据库未绑定，无法核对讲解额度。" }, 503);
+  if (!env.DB) return json({ error: "storage_unavailable", detail: "Base de données non reliée : impossible de vérifier le quota de corrections." }, 503);
   let user;
   try {
     user = await getSessionUser(request, env);
   } catch {
-    return json({ error: "storage_unavailable", detail: "登录状态暂时无法读取，请稍后再试。" }, 503);
+    return json({ error: "storage_unavailable", detail: "Connexion illisible pour l'instant, réessayez." }, 503);
   }
-  if (!user) return json({ error: "auth_required", detail: "先登录，讲解是进阶版功能。" }, 401);
+  if (!user) return json({ error: "auth_required", detail: "Connectez-vous : la correction est un avantage premium." }, 401);
   let sub;
   let usage;
   try {
@@ -202,21 +203,21 @@ async function feedbackHandler(request, env) {
     sub = subRows.results?.[0];
     usage = await currentMonthUsage(env, user.userId);
   } catch {
-    return json({ error: "storage_unavailable", detail: "订阅与额度暂时无法读取，本次不扣次数，请稍后再试。" }, 503);
+    return json({ error: "storage_unavailable", detail: "Abonnement et quota illisibles pour l'instant, sans décompte, réessayez." }, 503);
   }
-  if (!sub) return json({ error: "subscription_required", detail: "开通进阶版后可用。" }, 403);
+  if (!sub) return json({ error: "subscription_required", detail: "Activez le premium pour utiliser la correction." }, 403);
   // 分级上限（D10）：进阶版之外一律按免费档限制。
   const limits = limitsForTier(sub.tier);
   if (text.length > limits.text) {
-    return json({ error: "text_too_long", detail: `当前套餐单次讲解最长 ${limits.text} 字（进阶版 ${FEEDBACK_LIMITS.advanced.text} 字）。` }, 400);
+    return json({ error: "text_too_long", detail: `Avec votre formule, une correction porte sur ${limits.text} caractères au plus (premium : ${FEEDBACK_LIMITS.advanced.text}).` }, 400);
   }
   if (turns.length > limits.history) {
-    return json({ error: "history_too_long", detail: `当前套餐追问最多带 ${limits.history} 轮历史（进阶版 ${FEEDBACK_LIMITS.advanced.history} 轮）。` }, 400);
+    return json({ error: "history_too_long", detail: `Avec votre formule, une relance emporte ${limits.history} tours d'historique au plus (premium : ${FEEDBACK_LIMITS.advanced.history}).` }, 400);
   }
   const isFollowUp = turns.length > 0 || followUp.length > 0;
   // 追问轮次与同一句讲解同属一次 feedback_session，不单独计数、不扣次数（契约）。
   if (!isFollowUp && usage.used >= FEEDBACK_MONTHLY_QUOTA) {
-    return json({ error: "quota_exceeded", detail: `本月 ${FEEDBACK_MONTHLY_QUOTA} 次讲解已用完，下月 1 日重置。` }, 429);
+    return json({ error: "quota_exceeded", detail: `Les ${FEEDBACK_MONTHLY_QUOTA} corrections du mois sont utilisées, remise à zéro le 1er.` }, 429);
   }
   let raw;
   try {
@@ -233,20 +234,20 @@ async function feedbackHandler(request, env) {
     );
     if (!res.ok) {
       return json(
-        { error: "llm_unavailable", upstream_status: res.status, detail: `讲解通道返回 ${res.status}，本次不扣次数，请稍后再试。` },
+        { error: "llm_unavailable", upstream_status: res.status, detail: `Le canal de correction a répondu ${res.status}, sans décompte, réessayez.` },
         502,
       );
     }
     const data = await res.json();
     raw = data?.candidates?.[0]?.content?.parts?.[0]?.text;
   } catch {
-    return json({ error: "llm_unavailable", detail: "讲解通道暂时不可用，本次不扣次数，请稍后再试。" }, 502);
+    return json({ error: "llm_unavailable", detail: "Le canal de correction est indisponible, sans décompte, réessayez." }, 502);
   }
   let parsed;
   try {
     parsed = extractLlmJson(raw);
   } catch {
-    return json({ error: "llm_unavailable", detail: "讲解结果解析失败，本次不扣次数，请稍后再试。" }, 502);
+    return json({ error: "llm_unavailable", detail: "Résultat de correction illisible, sans décompte, réessayez." }, 502);
   }
   const corrections = Array.isArray(parsed.corrections) ? parsed.corrections.slice(0, 10) : [];
   const fluency = typeof parsed.fluency === "object" && parsed.fluency !== null ? parsed.fluency : { score: null, note: "" };
@@ -313,7 +314,7 @@ function rateLimited(key, max, windowMs) {
 
 async function contactHandler(request, env, url) {
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
-  if (!env.DB) return json({ error: "storage_unavailable", detail: "数据库未绑定。" }, 503);
+  if (!env.DB) return json({ error: "storage_unavailable", detail: "Base de données non reliée." }, 503);
   let body;
   try {
     body = await request.json();
@@ -323,13 +324,13 @@ async function contactHandler(request, env, url) {
   const email = typeof body?.email === "string" ? body.email.trim() : "";
   const message = typeof body?.message === "string" ? body.message.trim() : "";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message || message.length > 5000) {
-    return json({ error: "invalid_request", detail: "需要有效的 email 和不超过 5000 字的 message。" }, 400);
+    return json({ error: "invalid_request", detail: "Un email valide et un message de 5000 caractères au plus sont requis." }, 400);
   }
   const ip = request.headers.get("cf-connecting-ip") ?? "unknown";
   const visit = request.headers.get("x-shipsite-qa-visit") ?? "";
   const key = visit ? `visit:${visit}` : `ip:${ip}`;
   if (rateLimited(key, CONTACT_MAX_PER_WINDOW, CONTACT_WINDOW_MS)) {
-    return json({ error: "rate_limited", detail: "发送太频繁，一小时后再试。" }, 429);
+    return json({ error: "rate_limited", detail: "Trop d'envois, réessayez dans une heure." }, 429);
   }
   const payload = JSON.stringify({ name: typeof body?.name === "string" ? body.name.trim().slice(0, 200) : undefined, email, message });
   const path = typeof body?.path === "string" ? body.path.slice(0, 200) : url.pathname;
@@ -358,8 +359,8 @@ function base64UrlDecodeJson(part) {
 async function googleStartHandler(request, env) {
   if (!env.GOOGLE_CLIENT_ID) {
     return honestPage(
-      "登录还没有接入",
-      `<p>站长还没有配置 Google 登录，所以现在暂时无法登录账户。</p><p>不过练习不需要账户：语音识别在浏览器里完成，练习记录只存在你的设备上。开通进阶版后，这里会是登录与订阅的入口。</p>`,
+      "La connexion n'est pas encore ouverte",
+      `<p>Le propriétaire n'a pas encore configuré la connexion Google : impossible pour l'instant de se connecter à un compte.</p><p>La pratique n'a pas besoin de compte : la reconnaissance vocale se fait dans le navigateur et les fiches de pratique restent sur votre appareil. Une fois le premium ouvert, cet endroit deviendra l'entrée connexion et abonnement.</p>`,
     );
   }
   const origin = new URL(request.url).origin;
@@ -384,14 +385,14 @@ async function googleStartHandler(request, env) {
 
 async function googleCallbackHandler(request, env) {
   if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) {
-    return honestPage("登录还没有接入", `<p>站长还没有配置 Google 登录，回调无法完成。</p>`);
+    return honestPage("La connexion n'est pas encore ouverte", `<p>La connexion Google n'est pas encore configurée : le rappel ne peut pas aboutir.</p>`);
   }
   const url = new URL(request.url);
   const code = url.searchParams.get("code");
   const state = url.searchParams.get("state");
   const cookies = parseCookies(request);
   if (!code || !state || !cookies.fkj_oauth_state || state !== cookies.fkj_oauth_state) {
-    return honestPage("登录没有完成", `<p>登录请求已过期或被中断，请回到账户页重新点「登录」。</p>`);
+    return honestPage("La connexion n'a pas abouti", `<p>La demande de connexion a expiré ou a été interrompue : revenez sur la page compte et appuyez à nouveau sur « Connexion ».</p>`);
   }
   const origin = url.origin;
   let idToken;
@@ -407,23 +408,23 @@ async function googleCallbackHandler(request, env) {
         grant_type: "authorization_code",
       }),
     });
-    if (!tokenRes.ok) return honestPage("登录没有完成", `<p>Google 换取登录凭证失败（${tokenRes.status}），请稍后再试。</p>`);
+    if (!tokenRes.ok) return honestPage("La connexion n'a pas abouti", `<p>Google n'a pas validé les identifiants (${tokenRes.status}), réessayez plus tard.</p>`);
     const tokenData = await tokenRes.json();
     idToken = tokenData.id_token;
-    if (!idToken) return honestPage("登录没有完成", `<p>Google 没有返回登录凭证，请稍后再试。</p>`);
+    if (!idToken) return honestPage("La connexion n'a pas abouti", `<p>Google n'a pas renvoyé les identifiants, réessayez plus tard.</p>`);
   } catch {
-    return honestPage("登录没有完成", `<p>网络问题导致登录中断，请稍后再试。</p>`);
+    return honestPage("La connexion n'a pas abouti", `<p>Un problème de réseau a interrompu la connexion, réessayez plus tard.</p>`);
   }
   let claims;
   try {
     claims = base64UrlDecodeJson(idToken.split(".")[1]);
   } catch {
-    return honestPage("登录没有完成", `<p>登录凭证无法读取，请稍后再试。</p>`);
+    return honestPage("La connexion n'a pas abouti", `<p>Les identifiants de connexion sont illisibles, réessayez plus tard.</p>`);
   }
   const googleSub = String(claims.sub ?? "");
   const email = typeof claims.email === "string" ? claims.email : "";
   const name = typeof claims.name === "string" ? claims.name.slice(0, 200) : null;
-  if (!googleSub || !email) return honestPage("登录没有完成", `<p>Google 账号缺少邮箱信息，无法建立账户。</p>`);
+  if (!googleSub || !email) return honestPage("La connexion n'a pas abouti", `<p>Le compte Google n'expose pas d'adresse e-mail : impossible de créer le compte.</p>`);
   const userId = `user_${googleSub.slice(0, 24)}`;
   await env.DB
     .prepare(
@@ -469,7 +470,7 @@ export async function handleApiRequest(request, env, ctx) {
         return redirect("/account/");
       case "/api/pay/webhook":
         if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
-        return json({ error: "sales_paused", detail: "站点销售暂停，未接入支付平台回调。" }, 503);
+        return json({ error: "sales_paused", detail: "Ventes en pause : la plateforme de paiement n'est pas encore reliée." }, 503);
       case "/api/_site/contact":
         return await contactHandler(request, env, url);
       case "/api/_site/events":

@@ -1,19 +1,19 @@
 {
-  "title": "法语口语练习 - 免注册在线开口练法语口语",
-  "description": "打开网页就能练法语口语：选一个场景，对着麦克风说法语，浏览器实时转写并记录进步；进阶版提供中文讲解的逐条纠错与流利度反馈。",
-  "brandName": "法语口语练习",
+  "title": "Apprendre le chinois à l'oral, sans inscription — Parler Chinois",
+  "description": "Ouvrez la page et parlez chinois : choisissez une situation, parlez au micro, le navigateur transcrit votre mandarin avec le pinyin et vos fiches restent chez vous. Premium : des corrections détaillées et un score de fluidité rédigés en français, 180 par mois.",
+  "brandName": "Parler Chinois",
   "domain": "site-b66e95a8.shipsite-preview.dev",
-  "language": "zh",
+  "language": "fr",
   "locales": [],
   "routes": [
     {
       "path": "/",
       "contentKey": "home",
-      "title": "免注册在线开口说法语 — 法语口语练习",
-      "description": "打开网页就能练法语口语：选一个对话场景，对着麦克风开口说，浏览器立即把语音转成文字，进步记录留在本地。开通进阶版后，每段练习获得中文讲解的语法与用词纠错和流利度评分，每月 180 次。",
+      "title": "Pratique orale du chinois, sans inscription — Parler Chinois",
+      "description": "Choisissez une situation, parlez au micro, le navigateur transcrit votre mandarin avec le pinyin et vos fiches de pratique restent locales. Premium : corrections détaillées et score de fluidité en français, 180 par mois.",
       "index": true,
       "canonical": "/",
-      "navLabel": "首页",
+      "navLabel": "Accueil",
       "role": "home",
       "routeArchetype": "home_tool",
       "indexPolicy": "index",
@@ -47,11 +47,11 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "价格 - 法语口语练习进阶版 — 法语口语练习 价格",
-      "description": "免费练习不设门槛，进阶版每月 180 次中文讲解与流利度评分。价格与权益对比写在本页，付费购买入口即将开放。",
+      "title": "Tarifs premium — Parler Chinois",
+      "description": "La pratique orale est gratuite et sans inscription. Premium : 180 corrections détaillées et notes de fluidité en français par mois. $1 le premier mois (nouveaux clients), puis $6.90 par mois ; ou $69 par an.",
       "index": true,
       "canonical": "/pricing/",
-      "navLabel": "价格",
+      "navLabel": "Tarifs",
       "role": "pricing",
       "routeArchetype": "pricing",
       "indexPolicy": "index",
@@ -76,11 +76,11 @@
     {
       "path": "/account/",
       "contentKey": "account",
-      "title": "我的账户 - 法语口语练习",
-      "description": "法语口语练习的账户页：查看进阶版状态、每月发音反馈次数与本地保存的练习记录。购买进阶版即开通账户。",
+      "title": "Mon compte — Parler Chinois",
+      "description": "La page compte de Parler Chinois : statut premium, corrections restantes ce mois-ci et fiches de pratique gardées sur votre appareil. La pratique gratuite ne demande pas de compte.",
       "index": false,
       "canonical": "/account/",
-      "navLabel": "我的账户",
+      "navLabel": "Mon compte",
       "role": "detail",
       "routeArchetype": "account",
       "indexPolicy": "noindex",
@@ -109,11 +109,11 @@
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "联系我们 - 法语口语练习",
-      "description": "用页面上的表单给我们留言：练习结果看起来不对、缺某个情景、付费或退款问题、删除练习记录，都可以写。",
+      "title": "Contact — Parler Chinois",
+      "description": "Écrivez-nous avec le formulaire : un résultat qui semble faux, une situation manquante, une question de paiement ou de remboursement, la suppression de vos fiches.",
       "index": true,
       "canonical": "/contact/",
-      "navLabel": "联系",
+      "navLabel": "Contact",
       "role": "contact",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
@@ -137,11 +137,11 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "隐私政策 - 法语口语练习",
-      "description": "免费练习在浏览器内完成，练习记录存在本地；使用进阶版讲解时，识别文本会发送到本站服务器。此页说明各环节的数据去向。",
+      "title": "Politique de confidentialité — Parler Chinois",
+      "description": "La pratique gratuite se fait dans le navigateur et les fiches restent locales ; la correction premium envoie le texte reconnu au serveur du site. Cette page dit où va chaque donnée.",
       "index": true,
       "canonical": "/privacy/",
-      "navLabel": "隐私政策",
+      "navLabel": "Confidentialité",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "index",
@@ -165,11 +165,11 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "使用条款 - 法语口语练习",
-      "description": "使用本站即接受这些条款：免费练习按现状提供；进阶版按月提供 180 次讲解；本站独立运营，与其它语言学习产品无关联。",
+      "title": "Conditions d'utilisation — Parler Chinois",
+      "description": "En utilisant ce site vous acceptez ces conditions : la pratique gratuite est fournie en l'état ; le premium donne 180 corrections par mois ; site indépendant, sans lien avec les autres produits d'apprentissage.",
       "index": true,
       "canonical": "/terms/",
-      "navLabel": "使用条款",
+      "navLabel": "Conditions",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "index",
@@ -193,11 +193,11 @@
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "退款与取消 - 法语口语练习",
-      "description": "法语口语练习进阶版的退款与取消说明：如何取消续费，取消后能用多久，退款申请怎么提交。",
+      "title": "Remboursement et résiliation — Parler Chinois",
+      "description": "Résilier le premium de Parler Chinois : comment arrêter le renouvellement, jusqu'à quand le service reste actif, comment demander un remboursement.",
       "index": true,
       "canonical": "/refund/",
-      "navLabel": "退款与取消",
+      "navLabel": "Remboursements",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "index",
@@ -221,11 +221,11 @@
     {
       "path": "/cookie-policy/",
       "contentKey": "cookie-policy",
-      "title": "Cookie 政策 - 法语口语练习",
-      "description": "法语口语练习的 Cookie 政策：练习记录存于浏览器本地存储，本站不投放自有追踪 Cookie，结账由支付服务方处理。",
+      "title": "Politique cookies — Parler Chinois",
+      "description": "La politique cookies de Parler Chinois : les fiches restent dans le stockage local du navigateur, le site ne pose pas ses propres cookies de suivi, le paiement passe par le service de paiement.",
       "index": true,
       "canonical": "/cookie-policy/",
-      "navLabel": "Cookie 政策",
+      "navLabel": "Cookies",
       "role": "legal",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
@@ -251,7 +251,7 @@
       "contentKey": "a-propos",
       "role": "about",
       "title": "À propos de Parler Chinois — méthode d'oral",
-      "description": "Qui sommes-nous derrière Parler Chinois : un entraînement oral au mandarin sans inscription, avec des corrections concrètes. Découvrez notre méthode puis essayez l'outil.",
+      "description": "Qui sommes-nous derrière Parler Chinois : un entraînement oral au mandarin pensé pour les francophones, gratuit et sans inscription.",
       "index": true,
       "navLabel": "À propos",
       "lastModified": "2026-12-01",
@@ -261,15 +261,15 @@
   ],
   "nav": [
     {
-      "label": "首页",
+      "label": "Accueil",
       "href": "/"
     },
     {
-      "label": "价格",
+      "label": "Tarifs",
       "href": "/pricing/"
     },
     {
-      "label": "我的账户",
+      "label": "Mon compte",
       "href": "/account/"
     },
     {
@@ -287,22 +287,22 @@
     "font": "system-ui, sans-serif"
   },
   "visual": {
-    "layoutArchetype": "一列工具票 + 全宽安静色带：首屏左题右票，下方每个章节占满内容宽度的一条色带",
-    "navigationModel": "顶部导航四项（首页、价格、我的账户、联系）靠左成组，右侧无主按钮；页脚按产品与帮助分组",
-    "heroComposition": "左侧标题与导语占五列，右侧练习票占七列；含羞黄按钮与白底输入让票在红地上仍是最亮对象",
-    "radiusFamily": "工具票与卡片 14px 圆角，输入与按钮 8px/全圆胶囊，内层圆角比外层小一档",
-    "buttonGeometry": "主按钮 48px 高胶囊，实心含羞黄配墨字；次按钮透明底黄描边；未就绪同形降对比",
-    "surfaceTreatment": "票卡是深酒红面板（surface），直接贴在红底上，靠亮度一步与白底输入、含羞黄按钮分层，不打阴影；只有菜单、弹层和吸附",
-    "backgroundTexture": "无纹理；深红整版留白即是地，票孔边线是唯一装饰",
-    "dataDisplay": "价格与对比用票面式表格：深酒红面板底、行间细线只属于表格；账户事实用标签左、数值右的数据行",
-    "iconLanguage": "细线图标，2px 圆头描边，与票孔圆点同语",
+    "layoutArchetype": "Une seule colonne : en haut le titre à gauche et le ticket d exercice à droite, en dessous chaque section sur une bande pleine largeur, alternance calme des fonds",
+    "navigationModel": "Navigation en haut : quatre liens regroupés à gauche (accueil, tarifs, compte, contact), aucun bouton principal à droite ; le pied de page réunit les liens légaux et de contact en deux groupes",
+    "heroComposition": "À gauche le titre et le lead sur cinq colonnes, à droite le ticket d'exercice sur sept ; le jaune mimosa et les champs ivoire gardent le ticket comme objet le plus clair sur le fond rouge",
+    "radiusFamily": "Tickets et cartes à 14px de rayon, champs et boutons en pilule 8px ou pleine ; le rayon intérieur reste un cran sous le rayon extérieur",
+    "buttonGeometry": "Bouton principal en pilule de 48px, jaune mimosa plein sur encre ; bouton secondaire transparent au liseré jaune ; hors état prêt, même forme, contraste baissé",
+    "surfaceTreatment": "Le ticket est un panneau bordeaux profond posé sur le fond rouge, séparé par la luminosité ; champs ivoire et bouton jaune se détachent d'un cran ; pas d'ombre, hors menus et superpositions",
+    "backgroundTexture": "Aucune texture : le rouge profond pleine page est le sol, la ligne de perforation du ticket est le seul ornement",
+    "dataDisplay": "Prix et comparatifs en table façon billet : panneau bordeaux, filets fins réservés au tableau ; les faits du compte en lignes étiquette à gauche, valeur à droite",
+    "iconLanguage": "Icônes au trait fin, 2px à bouts arrondis, même langue que les points de perforation",
     "sectionSequence": [],
     "density": "comfortable",
     "motion": "subtle",
     "motionMotifs": [
-      "录音按钮按下变停止：填充加深并微缩 2px",
-      "识别文本逐行落上票面：透明度加 8px 上移",
-      "票孔边线在页面加载时从左到右打孔一次"
+      "Le bouton micro passe à « Arrêter » au clic : fond foncé et rétrécissement de 2px",
+      "Le texte reconnu se pose ligne à ligne sur le ticket : opacité montante, décalage de 8px vers le haut",
+      "La ligne de perforation se perce de gauche à droite au chargement"
     ],
     "typeScale": 1.4,
     "headingWeight": 500,
@@ -324,10 +324,10 @@
       "headingFont": "'ZCOOL XiaoWei','Noto Serif SC',serif"
     },
     "variantDefaults": {
-      "hero": "标题两行以内，法语例句以 Fraunces 斜体嵌进中文句中",
-      "cards": "票根卡：卡顶一条打孔边线，卡内标题一行、正文两三行，卡间 32px"
+      "hero": "Titre sur deux lignes au plus, la phrase chinoise en italique Fraunces au cœur du texte français",
+      "cards": "Cartes talon : ligne de perforation au-dessus, titre sur une ligne, corps de deux-trois lignes, 32px entre cartes"
     },
-    "aestheticDirection": "法语夜车票",
+    "aestheticDirection": "Billet de train de nuit",
     "customDialect": {
       "space": {
         "related": 1,
@@ -344,8 +344,8 @@
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "开口，才有下一步",
-      "lede": "选一个场景，对着麦克风说法语，浏览器当场转成文字；进阶版用中文逐条讲清错在哪。"
+      "headline": "Parlez, la phrase revient",
+      "lede": "Choisissez une situation, parlez au micro, le navigateur transcrit votre mandarin ; le premium explique chaque erreur, en français."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -366,7 +366,7 @@
               "children": [
                 {
                   "type": "hero",
-                  "variant": "左侧大标题与一句话导语，法语例句用 Fraunces 斜体点缀",
+                  "variant": "Grand titre à gauche et lead d'une phrase, la phrase chinoise en italique Fraunces",
                   "source": "home-lede",
                   "emphasis": "lead"
                 }
@@ -374,17 +374,17 @@
             },
             {
               "type": "group",
-              "variant": "练习票：象牙色打孔票卡，票头印场景，票身落识别文本",
+              "variant": "Ticket d'exercice : carte ivoire perforée, situation imprimée en tête, texte reconnu sur le corps",
               "span": 7,
               "children": [
                 {
                   "type": "tool",
-                  "label": "练习票",
+                  "label": "Ticket d'exercice",
                   "capability": "kaichang-lianxi"
                 },
                 {
                   "type": "actions",
-                  "variant": "票根下沿的一行：进阶版权益一句带过，主操作链接到价格页",
+                  "variant": "Une ligne sous le talon : l'avantage premium dit en une phrase, l'action principale mène aux tarifs",
                   "source": "mianfei-yu-jinjie",
                   "emphasis": "quiet"
                 }
@@ -394,17 +394,17 @@
         },
         {
           "type": "steps",
-          "variant": "全宽安静色带，四步横排，票孔圆点作步进记号",
+          "variant": "Bande calme pleine largeur, quatre étapes en ligne, points de perforation en jalons",
           "source": "how-it-works"
         },
         {
           "type": "cards",
-          "variant": "六张场景票根卡，卡顶一条打孔边线",
+          "variant": "Six cartes talon de situations, ligne de perforation au-dessus de chaque carte",
           "source": "scenarios-preview"
         },
         {
           "type": "cards",
-          "variant": "纠错示例按「你说/讲解指出」两栏对照排版",
+          "variant": "Exemples de correction en deux colonnes face à face : « vous dites / la correction relève »",
           "source": "jiaocuo-shili"
         },
         {
@@ -413,17 +413,17 @@
         },
         {
           "type": "table",
-          "variant": "价格一览表，付费权益只在此处成表",
+          "variant": "Tableau des prix, les avantages premium n'y sont détaillés qu'ici",
           "source": "mianfei-yu-jinjie"
         },
         {
           "type": "table",
-          "variant": "竞品对比表，来源链接保留",
+          "variant": "Tableau comparatif concurrents, liens sources conservés",
           "source": "duibi"
         },
         {
           "type": "cards",
-          "variant": "三类人各配一张图，图片切票根形",
+          "variant": "Trois portraits, un par profil, images découpées en forme de talon",
           "source": "shihe-shui"
         },
         {
@@ -436,9 +436,9 @@
         },
         {
           "type": "actions",
-          "variant": "收尾动作：链接回本页工具 #tool，动词是工具自己的",
+          "variant": "Action de clôture : un lien de retour vers l'outil de la page (#tool), avec le verbe de l'outil",
           "source": "lianxi-jihua",
-          "label": "选一个场景，现在开口"
+          "label": "Choisissez une situation, parlez maintenant"
         },
         {
           "type": "footer"
@@ -473,7 +473,7 @@
                 "children": [
                   {
                     "type": "cards",
-                    "variant": "方案卡并排：月付卡大字为首月 $1、原价划线写「之后 $6.9/月」，年付卡大字为折合 $5.75/月、旁注省 17%",
+                    "variant": "Cartes côte à côte : la carte mensuelle en grand « 1 $ le premier mois » avec l'ancien prix barré « puis 6,90 $/mois », la carte annuelle en grand « 5,75 $/mois » équivalent, note « 17 % d'économie »",
                     "source": "plans"
                   }
                 ]
@@ -482,7 +482,7 @@
           },
           {
             "type": "table",
-            "variant": "两列对比表，紧跟方案卡",
+            "variant": "Tableau comparatif à deux colonnes, juste sous les cartes",
             "source": "comparison"
           },
           {
@@ -491,12 +491,12 @@
           },
           {
             "type": "prose",
-            "variant": "计费与退款一行带过并链接退款页",
+            "variant": "Facturation et remboursement en une ligne, avec lien vers la page remboursement",
             "source": "faq"
           },
           {
             "type": "media",
-            "variant": "一张安静的生活照片收尾，切窄幅",
+            "variant": "Une photo du quotidien discrète en clôture, recadrée en bande étroite",
             "source": "plans"
           },
           {
@@ -531,7 +531,7 @@
                 "children": [
                   {
                     "type": "dataGrid",
-                    "variant": "账户事实数据优先成行：订阅状态、本月剩余讲解次数、本地记录数，标签左、数值右",
+                    "variant": "Les faits du compte d'abord, en lignes : statut de l'abonnement, corrections restantes du mois, fiches locales ; étiquette à gauche, valeur à droite",
                     "source": "zhanghu-baohan"
                   }
                 ]
@@ -548,7 +548,7 @@
           },
           {
             "type": "media",
-            "variant": "一张安静小图说明本地记录",
+            "variant": "Une petite image discrète pour illustrer les fiches locales",
             "source": "zhanghu-baohan"
           },
           {
@@ -581,7 +581,7 @@
           },
           {
             "type": "cards",
-            "variant": "可以写什么：四类事各一段",
+            "variant": "Quoi écrire : un paragraphe par type de demande",
             "source": "xie-shen-me"
           },
           {
@@ -730,7 +730,7 @@
                 "children": [
                   {
                     "type": "hero",
-                    "variant": "左侧大标题与一句话导语，法语例句用 Fraunces 斜体点缀",
+                    "variant": "Grand titre à gauche et lead d'une phrase, la phrase chinoise en italique Fraunces",
                     "source": "home-lede",
                     "emphasis": "lead"
                   }
@@ -738,17 +738,17 @@
               },
               {
                 "type": "group",
-                "variant": "练习票：象牙色打孔票卡，票头印场景，票身落识别文本",
+                "variant": "Ticket d'exercice : carte ivoire perforée, situation imprimée en tête, texte reconnu sur le corps",
                 "span": 7,
                 "children": [
                   {
                     "type": "tool",
-                    "label": "练习票",
+                    "label": "Ticket d'exercice",
                     "capability": "kaichang-lianxi"
                   },
                   {
                     "type": "actions",
-                    "variant": "票根下沿的一行：进阶版权益一句带过，主操作链接到价格页",
+                    "variant": "Une ligne sous le talon : l'avantage premium dit en une phrase, l'action principale mène aux tarifs",
                     "source": "mianfei-yu-jinjie",
                     "emphasis": "quiet"
                   }
@@ -758,17 +758,17 @@
           },
           {
             "type": "steps",
-            "variant": "全宽安静色带，四步横排，票孔圆点作步进记号",
+            "variant": "Bande calme pleine largeur, quatre étapes en ligne, points de perforation en jalons",
             "source": "how-it-works"
           },
           {
             "type": "cards",
-            "variant": "六张场景票根卡，卡顶一条打孔边线",
+            "variant": "Six cartes talon de situations, ligne de perforation au-dessus de chaque carte",
             "source": "scenarios-preview"
           },
           {
             "type": "cards",
-            "variant": "纠错示例按「你说/讲解指出」两栏对照排版",
+            "variant": "Exemples de correction en deux colonnes face à face : « vous dites / la correction relève »",
             "source": "jiaocuo-shili"
           },
           {
@@ -777,17 +777,17 @@
           },
           {
             "type": "table",
-            "variant": "价格一览表，付费权益只在此处成表",
+            "variant": "Tableau des prix, les avantages premium n'y sont détaillés qu'ici",
             "source": "mianfei-yu-jinjie"
           },
           {
             "type": "table",
-            "variant": "竞品对比表，来源链接保留",
+            "variant": "Tableau comparatif concurrents, liens sources conservés",
             "source": "duibi"
           },
           {
             "type": "cards",
-            "variant": "三类人各配一张图，图片切票根形",
+            "variant": "Trois portraits, un par profil, images découpées en forme de talon",
             "source": "shihe-shui"
           },
           {
@@ -800,9 +800,9 @@
           },
           {
             "type": "actions",
-            "variant": "收尾动作：链接回本页工具 #tool，动词是工具自己的",
+            "variant": "Action de clôture : un lien de retour vers l'outil de la page (#tool), avec le verbe de l'outil",
             "source": "lianxi-jihua",
-            "label": "选一个场景，现在开口"
+            "label": "Choisissez une situation, parlez maintenant"
           },
           {
             "type": "footer"
@@ -814,8 +814,8 @@
   "capabilities": [
     {
       "id": "contact-form",
-      "title": "联系表单",
-      "summary": "校验并统计访客留言，走站点联系通道送达站长并回执已送达状态。",
+      "title": "Formulaire de contact",
+      "summary": "Valide et compte les messages des visiteurs, les transmet au propriétaire par le canal de contact du site et rend un statut d'envoi.",
       "operation": "text-transform",
       "params": {
         "pipeline": [
@@ -826,51 +826,51 @@
       },
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "留言只用于回复你的问题，不做其他用途",
+      "privacyNote": "Le message sert uniquement à vous répondre, sans autre usage",
       "inputs": [
         {
           "id": "email",
           "kind": "text",
-          "label": "你的邮箱",
-          "placeholder": "you@example.com",
+          "label": "Votre e-mail",
+          "placeholder": "vous@exemple.fr",
           "required": true
         },
         {
           "id": "message",
           "kind": "text",
-          "label": "想对我们说什么",
-          "placeholder": "写清你选的场景、说的句子和遇到的问题",
+          "label": "Ce que vous voulez nous dire",
+          "placeholder": "Dites la situation choisie, la phrase dite et le problème rencontré",
           "required": true
         }
       ],
       "outputs": [
         {
           "kind": "text",
-          "label": "送达状态"
+          "label": "Statut d'envoi"
         }
       ],
       "states": {
-        "idle": "表单空置，按钮显示「发送留言」",
-        "working": "按钮显示「发送中…」",
-        "success": "表单下方状态行显示「已送达，一般两个工作日内回复」",
-        "error": "状态行显示具体原因（邮箱格式、内容为空或通道失败），已填内容保留",
-        "empty": "内容为空时按钮不高亮，标签提示还差什么"
+        "idle": "Formulaire vide, bouton « Envoyer le message »",
+        "working": "Le bouton affiche « Envoi… »",
+        "success": "Une ligne d'état sous le formulaire affiche « Message bien reçu, réponse sous deux jours ouvrés »",
+        "error": "La ligne d'état affiche la raison précise (format d'e-mail, contenu vide ou canal en échec), le contenu saisi est conservé",
+        "empty": "Contenu vide : le bouton reste discret, l'étiquette dit ce qui manque"
       },
       "validation": [
         {
           "id": "email-format",
-          "rule": "email 符合邮箱格式",
-          "message": "请填写有效邮箱，方便我们回复"
+          "rule": "email au format d'une adresse e-mail",
+          "message": "Indiquez une adresse e-mail valide pour que nous puissions répondre"
         },
         {
           "id": "message-nonempty",
-          "rule": "留言去除空白后不为空",
-          "message": "请写下你想说的事"
+          "rule": "message non vide une fois les espaces retirés",
+          "message": "Écrivez ce que vous voulez nous dire"
         }
       ],
       "limits": {
         "maxInputBytes": 20000,
-        "notes": "留言上限约 6000 字"
+        "notes": "Message d'environ 6000 caractères au plus"
       },
       "telemetry": [
         "contact-submit"
@@ -880,55 +880,67 @@
   "toolSpecs": [
     {
       "id": "kaichang-lianxi",
-      "title": "开口练习（免费，含进阶版讲解入口）",
-      "jtbd": "访客选择一个内置练习场景，对着浏览器麦克风说法语，页面在浏览器内把语音转成识别文本并把练习记录存入本地；开通进阶版后，站点把识别文本连同场景提示交给语言模型，返回逐条中文讲解的语法与词汇纠错和流利度评分。",
+      "title": "Pratique orale (gratuite, entrée corrections premium incluse)",
+      "jtbd": "Le visiteur choisit une situation de pratique, parle au micro du navigateur en mandarin, la page transcrit la voix en texte dans le navigateur et garde la fiche en local ; en premium, le site envoie le texte reconnu avec le cadre de la situation au modèle de langage et renvoie des corrections détaillées et un score de fluidité, rédigés en français.",
       "inputs": [
         {
           "id": "scene",
           "kind": "select",
-          "label": "选择场景",
+          "label": "Choisir une situation",
           "required": true,
           "options": [
             {
+              "value": "intro",
+              "label": "Se présenter (dire son nom et d'où l'on vient)"
+            },
+            {
               "value": "cafe",
-              "label": "咖啡馆点单（在巴黎点一杯咖啡并问价钱）"
+              "label": "Commander au restaurant (dire ce que l'on veut et demander l'addition)"
+            },
+            {
+              "value": "market",
+              "label": "Faire les courses au marché (demander le prix et payer)"
+            },
+            {
+              "value": "taxi",
+              "label": "Prendre le taxi (dire la destination et le temps)"
+            },
+            {
+              "value": "wechat",
+              "label": "Petites annonces et messages (écrire, puis lire à voix haute)"
             },
             {
               "value": "hotel",
-              "label": "酒店入住（办理入住并询问早餐时间）"
-            },
-            {
-              "value": "bakery",
-              "label": "面包店购物（买一根法棍并道别）"
+              "label": "Hôtel et réservation (arriver et demander le petit-déjeuner)"
             }
           ]
         },
         {
           "id": "fallback-text",
           "kind": "text",
-          "label": "打字回退：直接输入你说的法语",
-          "placeholder": "Bonjour, un café s'il vous plaît",
+          "label": "Clavier : tapez ce que vous venez de dire en chinois",
+          "placeholder": "你好，一杯咖啡，谢谢",
           "typical": {
             "kind": "text",
-            "profile": "一两句法语口语，10-120 个字符"
+            "profile": "Une ou deux phrases de chinois parlé, 10 à 120 caractères"
           }
         }
       ],
       "output": {
-        "label": "识别文本与本地练习记录（进阶版另得中文讲解纠错与流利度评分）",
-        "description": "票面以收据行显示本次识别文本，写明场景与时间，并写入浏览器本地存储的练习记录列表；识别等待时票面逐段显示 聆听→转写→完成。进阶版订阅者在同一次练习上请求讲解：识别文本连同场景提示发送到本站服务器交给语言模型，逐条返回原句、错处、改法与中文讲解，末尾给流利度评分和一句说明；额度用尽或通道失败时如实提示，不装成功，且不扣次数"
+        "label": "Texte reconnu et fiches de pratique locales (premium : corrections détaillées et score de fluidité en français)",
+        "description": "La fiche imprime le texte reconnu en ligne de ticket, avec la situation et l'heure, et l'ajoute aux fiches gardées dans le stockage local du navigateur ; pendant l'attente, la fiche affiche Écoute → Transcription → Terminé. L'abonné premium demande la correction sur la même phrase : le texte reconnu part avec le cadre de la situation vers le serveur du site, vers le modèle de langage, qui renvoie phrase par phrase l'erreur, le correctif et l'explication en français, puis le score de fluidité ; quota épuisé ou canal en échec, le site le dit honnêtement et ne décompte rien"
       },
       "acceptance": [
         {
           "id": "typed-transcribe",
           "given": {
             "scene": "cafe",
-            "fallback-text": "Bonjour, un café s'il vous plaît"
+            "fallback-text": "你好，一杯咖啡，谢谢"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "Bonjour, un café s'il vous plaît"
+              "value": "你好，一杯咖啡，谢谢"
             }
           ],
           "actions": [
@@ -943,19 +955,19 @@
             {
               "do": "assert-text",
               "target": "[data-tool-output]",
-              "contains": "Bonjour"
+              "contains": "你好"
             }
           ]
         },
         {
           "id": "mic-toggle",
           "given": {
-            "scene": "bakery"
+            "scene": "market"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "停止"
+              "value": "Arrêter"
             }
           ],
           "actions": [
@@ -966,7 +978,7 @@
             {
               "do": "assert-text",
               "target": "[data-record]",
-              "contains": "停止"
+              "contains": "Arrêter"
             }
           ]
         },
@@ -974,12 +986,12 @@
           "id": "record-saved",
           "given": {
             "scene": "cafe",
-            "fallback-text": "Un café, s'il vous plaît"
+            "fallback-text": "服务员，我要一杯咖啡"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "Un café, s'il vous plaît"
+              "value": "服务员，我要一杯咖啡"
             }
           ],
           "actions": [
@@ -994,21 +1006,21 @@
             {
               "do": "assert-text",
               "target": "[data-record-list]",
-              "contains": "Un café, s'il vous plaît"
+              "contains": "服务员，我要一杯咖啡"
             }
           ]
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "免费路径的语音识别在访客浏览器内完成（Web Speech API，ev_067），录音与识别文本不上传本站服务器；练习记录只写入访客本地存储。进阶版讲解是服务端步骤：识别文本连同场景提示发送到本站服务器，交给站点自有语言模型账户处理，音频不存储；站点未配置模型密钥时该步如实显示待接入状态而非伪造结果"
+      "privacyNote": "La reconnaissance vocale du parcours gratuit se fait dans le navigateur du visiteur (Web Speech API, ev_067), l'audio et le texte reconnu ne passent pas par le serveur du site ; les fiches s'écrivent seulement dans le stockage local. La correction premium est une étape serveur : le texte reconnu part avec le cadre de la situation vers le serveur du site, traité par le compte du modèle de langage du site, sans stockage de l'audio ; tant que la clé du modèle n'est pas configurée, cette étape affiche son état d'attente au lieu de simuler un résultat"
     }
   ],
   "runtimeRequirements": {
     "requiresCapability": true,
     "requiredCapabilityOperations": [],
     "toolPromises": [
-      "访客选择一个内置练习场景，对着浏览器麦克风说法语，页面在浏览器内把语音转成识别文本并把练习记录存入本地；开通进阶版后，站点把识别文本连同场景提示交给语言模型，返回逐条中文讲解的语法与词汇纠错和流利度评分。"
+      "Le visiteur choisit une situation de pratique, parle au micro du navigateur en mandarin, la page transcrit la voix en texte dans le navigateur et garde la fiche en local ; en premium, le site envoie le texte reconnu avec le cadre de la situation au modèle de langage et renvoie des corrections détaillées et un score de fluidité, rédigés en français."
     ],
     "requiresAuth": true,
     "requiresBilling": false
@@ -1037,8 +1049,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "切票根形（两侧打孔边），放在标题下方或收尾色带，尺寸克制，绝不与工具争首屏",
-      "shape": "票根形：左右两列打孔圆点的窄幅照片"
+      "treatment": "Découpée en forme de talon (perforations latérales), sous le titre ou sur la bande de clôture ; taille discrète, jamais en concurrence avec l'outil au premier écran",
+      "shape": "Forme talon : photo étroite à deux colonnes de perforations"
     },
     {
       "path": "/images/cafe-terrace.png",
@@ -1057,8 +1069,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "窄幅票根形小图，嵌在咖啡馆点单场景卡旁",
-      "shape": "票根形"
+      "treatment": "Petit visuel en forme de talon, à côté de la carte « Commander au restaurant »",
+      "shape": "Forme talon"
     },
     {
       "path": "/images/metro-direction.png",
@@ -1077,8 +1089,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "三类人卡组旁的窄幅图，压暗一档与红底协调",
-      "shape": "窄幅横图"
+      "treatment": "Image étroite à côté du groupe de profils, assombrie d'un ton pour s'accorder au fond rouge",
+      "shape": "Image horizontale étroite"
     },
     {
       "path": "/images/notebook-plan.png",
@@ -1097,8 +1109,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "三周计划步骤旁的窄幅图，暖光",
-      "shape": "窄幅横图"
+      "treatment": "Image étroite à côté des étapes du plan de trois semaines, lumière chaude",
+      "shape": "Image horizontale étroite"
     },
     {
       "path": "/images/red-pen-notes.png",
@@ -1117,8 +1129,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "纠错示例两栏对照旁的小幅图，作类比性点缀",
-      "shape": "小幅横图"
+      "treatment": "Petite image à côté du comparatif de corrections en deux colonnes, en simple clin d'œil",
+      "shape": "Petite image horizontale"
     },
     {
       "path": "/images/pricing-cafe.png",
@@ -1137,8 +1149,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "页面收尾窄幅图，压暗与红底协调，不与价格卡争位",
-      "shape": "窄幅横图"
+      "treatment": "Image étroite en clôture de page, assombrie pour s'accorder au fond rouge, sans concurrencer les cartes tarifaires",
+      "shape": "Image horizontale étroite"
     },
     {
       "path": "/images/account-notes.png",
@@ -1157,8 +1169,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "数据行旁的小幅图，与票面同调",
-      "shape": "小幅横图"
+      "treatment": "Petite image à côté des lignes de données, dans la tonalité du ticket",
+      "shape": "Petite image horizontale"
     },
     {
       "path": "/images/contact-desk.png",
@@ -1177,8 +1189,8 @@
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null,
-      "treatment": "表单下方的窄幅小图，安静不抢表单",
-      "shape": "窄幅横图"
+      "treatment": "Petite image étroite sous le formulaire, discrète",
+      "shape": "Image horizontale étroite"
     },
     {
       "path": "/images/entities/kadian-1.svg",
@@ -1526,27 +1538,27 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "产品",
+      "title": "Produit",
       "links": [
         {
-          "label": "免费开始练习",
+          "label": "Pratiquer gratuitement",
           "href": "/"
         },
         {
-          "label": "进阶版价格",
+          "label": "Tarifs premium",
           "href": "/pricing/"
         },
         {
-          "label": "我的账户",
+          "label": "Mon compte",
           "href": "/account/"
         }
       ]
     },
     {
-      "title": "帮助与条款",
+      "title": "Aide et conditions",
       "links": [
         {
-          "label": "联系我们",
+          "label": "Contact",
           "href": "/contact/"
         },
         {
@@ -1554,25 +1566,25 @@
           "href": "/a-propos/"
         },
         {
-          "label": "退款与取消",
+          "label": "Remboursement et résiliation",
           "href": "/refund/"
         },
         {
-          "label": "隐私政策",
+          "label": "Politique de confidentialité",
           "href": "/privacy/"
         },
         {
-          "label": "使用条款",
+          "label": "Conditions d'utilisation",
           "href": "/terms/"
         },
         {
-          "label": "Cookie 政策",
+          "label": "Politique cookies",
           "href": "/cookie-policy/"
         }
       ]
     }
   ],
-  "footerNote": "本站为独立网站，由站长个人运营，与页面提到的任何其它语言学习产品或考试机构无隶属关系；纠错讲解由技术手段生成，仅供参考。",
+  "footerNote": "Site indépendant, exploité à titre personnel : sans affiliation avec les produits d'apprentissage ou les organismes d'examen mentionnés sur ces pages ; les corrections sont produites par des moyens techniques et données à titre indicatif.",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [

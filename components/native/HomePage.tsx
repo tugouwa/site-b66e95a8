@@ -24,22 +24,22 @@ function SceneShots() {
       <figure>
         <img
           src="/images/cafe-terrace.png"
-          alt="巴黎街角咖啡馆的露座：条纹遮阳篷下摆着藤椅，黑板菜单写着 MENU MIDI 17€50"
+          alt="Terrasse de café en France, l'ardoise du menu du jour : la vie de tous les jours où ces phrases de chinois serviront"
           loading="lazy"
           width={729}
           height={1300}
         />
-        <figcaption>「咖啡馆点单」的场景原型：bistro 露座与当日菜单板，开口点单就发生在这样的桌子上。</figcaption>
+        <figcaption>Avant le départ : ici, on commande encore en français ; la fiche d'exercice imprime la même commande en chinois, avec pinyin et tons.</figcaption>
       </figure>
       <figure>
         <img
           src="/images/metro-direction.png"
-          alt="巴黎地铁站台：法文站名与出口（Sortie）指示牌"
+          alt="Quai de métro en France : noms de stations et indications de sortie en français"
           loading="lazy"
           width={1880}
           height={1253}
         />
-        <figcaption>「问路与交通」的场景原型：地铁里的法文指示牌，听懂一句指路的话就能上车。</figcaption>
+        <figcaption>Le trajet reste familier ; dans le taxi à Pékin, l'adresse tient dans une phrase — 请到火车站 (« jusqu'à la gare, s'il vous plaît ») — à dire avec les bons tons.</figcaption>
       </figure>
     </div>
   );

@@ -1,11 +1,11 @@
 {
-  "title": "联系我们 - 法语口语练习",
-  "description": "用页面上的表单给我们留言：练习结果看起来不对、缺某个情景、付费或退款问题、删除练习记录，都可以写。",
-  "h1": "联系我们",
-  "heroText": "这是一个独立网站，由站长个人运营。有事就写，下面的表单直接送达站长，一般两个工作日内回复。写信前想多认识我们一点？看 [À propos](/a-propos/) 页。",
+  "title": "Contact — Parler Chinois",
+  "description": "Écrivez-nous depuis le formulaire : un résultat qui semble faux, une situation manquante, une question de facturation ou de remboursement, la suppression de vos fiches.",
+  "h1": "Contact",
+  "heroText": "Ce site est indépendant, opéré à titre personnel. Écrivez quand il y a à dire : le formulaire ci-dessous arrive directement à l'équipe, avec une réponse en général sous deux jours ouvrés. Vous voulez d'abord connaître la méthode ? Passez par la page [À propos](/a-propos/).",
   "ctas": [
     {
-      "label": "回到练习",
+      "label": "Retour à la pratique",
       "href": "/",
       "primary": true
     }
@@ -13,36 +13,36 @@
   "sections": [
     {
       "id": "xie-shen-me",
-      "title": "可以写什么",
-      "body": "按你要说的事，把这几样带上，处理起来最快。",
+      "title": "Ce que vous pouvez écrire",
+      "body": "Avec ces éléments, le traitement est le plus rapide.",
       "items": [
         {
-          "title": "练习结果看起来不对",
-          "body": "写清你选的情景、你说的句子和识别文本，以及你期望的讲解。有截图更好。"
+          "title": "Un résultat qui semble faux",
+          "body": "Dites la situation choisie, la phrase dite et le texte reconnu, plus ce que vous attendiez. Une capture d'écran aide encore plus."
         },
         {
-          "title": "缺一个练习情景",
-          "body": "写出你想练的场景和常用句，比如在面包店点餐。点餐、问路这类高频场景会优先考虑加入。"
+          "title": "Une situation manquante",
+          "body": "Décrivez la situation et les phrases utiles — par exemple commander au marché de nuit. Les situations du quotidien sont ajoutées en premier."
         },
         {
-          "title": "付费、取消或退款",
-          "body": "写明你用的方案（月付或年付）和扣费时间。取消和退款规则见退款与取消页。"
+          "title": "Paiement, résiliation ou remboursement",
+          "body": "Précisez la formule (mensuelle ou annuelle) et la date du prélèvement. Les règles sont sur la page remboursement et résiliation."
         },
         {
-          "title": "删除我的练习记录",
-          "body": "练习记录默认存在你自己的浏览器里，清空浏览器数据即可删除。涉及服务器端数据的请求请注明你订阅时用的邮箱。"
+          "title": "Supprimer mes fiches",
+          "body": "Les fiches de pratique restent dans votre navigateur : effacer les données du site dans votre navigateur les supprime. Pour des données côté serveur, indiquez l'e-mail utilisé à la souscription."
         }
       ]
     },
     {
       "id": "bang-bu-liao",
-      "title": "我们帮不上什么",
-      "body": "这是语言练习工具，不是法语文书服务：不代写或翻译文件，不提供课程或证书，也不能替代真人教师判断你的口语水平。"
+      "title": "Ce que nous ne faisons pas",
+      "body": "C'est un outil d'entraînement à l'oral, pas un service de rédaction : nous n'écrivons ni ne traduisons de documents, nous ne donnons ni cours ni certificat, et nous ne remplaçons pas le jugement d'un professeur sur votre niveau."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "name": "联系我们 - 法语口语练习"
+    "name": "Contact — Parler Chinois"
   }
 }

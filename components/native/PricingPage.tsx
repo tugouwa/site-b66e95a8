@@ -47,8 +47,8 @@ export default function PricingPage({ content, config }: NativeProps) {
                 <div className="plans-grid">
                   {section.items.map((item) => (
                     <article className="price-card" key={item.title}>
-                      {item.title.includes("月付") && !item.title.includes("年付") ? (
-                        <span className="pill pill-mimosa price-flag">推荐</span>
+                      {item.title.includes("mensuel") ? (
+                        <span className="pill pill-mimosa price-flag">Recommandé</span>
                       ) : null}
                       <h3>{item.title}</h3>
                       <p>

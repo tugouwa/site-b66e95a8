@@ -1,11 +1,11 @@
 {
-  "title": "价格 - 法语口语练习进阶版 — 法语口语练习 价格",
-  "description": "免费练习不设门槛，进阶版每月 180 次中文讲解与流利度评分。月付 $6.90，新客首月 $1；年付 $69。可随时取消。",
-  "h1": "进阶版价格",
-  "heroText": "先把话说出来，再把每句话改对。免费练习在你自己的设备上完成，讲解是付费功能。下面按月或按年选，适合的学习节奏不同，方案也不同。",
+  "title": "Tarifs premium — Parler Chinois",
+  "description": "La pratique orale du chinois est gratuite et sans inscription. Premium : 180 corrections détaillées et notes de fluidité en français par mois. $1 le premier mois pour les nouveaux clients, puis $6.90 par mois ; ou $69 par an.",
+  "h1": "Tarifs du premium",
+  "heroText": "Dites d'abord la phrase, corrigez-la ensuite. La pratique reste gratuite sur votre appareil ; la correction est la seule partie payante. Au mois ou à l'année, selon votre rythme.",
   "ctas": [
     {
-      "label": "开始免费练习",
+      "label": "Commencer gratuitement",
       "href": "/",
       "primary": true
     }
@@ -13,145 +13,132 @@
   "sections": [
     {
       "id": "plans",
-      "title": "选一个方案",
-      "body": "两个方案覆盖不同的练习方式。先免费用，需要讲解时再升级。对照真人外教课的价格：Preply 上专业法语外教一对一，一节 50 分钟普遍 $30–70（[价目页](https://preply.com/en/online/french-tutors)）；进阶版一个月 $6.9，比一节外教课还低。",
+      "title": "Choisissez une formule",
+      "body": "Deux formules, une seule différence : la correction. Pour se faire une idée du marché : un cours particulier de mandarin de 50 minutes sur Preply coûte couramment $10–30 ([page des tarifs Preply](https://preply.com/en/online/chinese-tutors)) — le premium revient à $6.90 par mois, moins qu'un seul cours. Chez les applis d'oral généralistes, Gliglish Plus est affiché à €29 par mois ([tarifs de Gliglish](https://www.gliglish.com/)).",
       "items": [
         {
-          "title": "免费版",
-          "body": "$0。语音识别在浏览器内完成，说出的话变成识别文本，练习记录存在本地。无需注册。适合先开口、熟悉情景对话。"
+          "title": "Gratuit",
+          "body": "$0. La reconnaissance vocale dans le navigateur, le pinyin sous chaque phrase et les fiches locales, sans inscription : ouvrez la page et parlez."
         },
         {
-          "title": "进阶版 · 月付",
-          "body": "$1 首月（原价 $6.90/月），之后 $6.9/月。每月 180 次中文讲解：语法与词汇纠错加流利度评分。适合每天练几句、想马上知道自己哪里说错的人。"
+          "title": "Premium · mensuel",
+          "body": "$1 le premier mois (prix de lancement réservé aux nouveaux clients, au lieu de $6.90), puis $6.90 par mois. Jusqu'à 180 corrections par mois : chaque erreur relevée et expliquée en français, score de fluidité et analyse de prononciation."
         },
         {
-          "title": "进阶版 · 年付",
-          "body": "$5.75/月（省 17%），按年支付 69 美元。同样每月 180 次讲解。适合打算长期练、想按年锁定更低价的人。"
+          "title": "Premium · annuel",
+          "body": "$5.75 par mois, facturés $69 par an (17 % d'économie). Les mêmes 180 corrections mensuelles, pour qui pratique sur la durée."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "两个方案差在哪",
-      "body": "差异就这几行，按你需要的那一行选。",
+      "title": "Ce que le premium change",
+      "body": "La différence tient en ces lignes ; choisissez sur celle qui vous manque.",
       "table": {
-        "caption": "免费版与进阶版对比",
+        "caption": "Gratuit et premium, ligne par ligne",
         "columns": [
-          "项目",
-          "免费版",
-          "进阶版"
+          "Élément",
+          "Gratuit",
+          "Premium"
         ],
         "rows": [
           {
             "cells": [
-              "语音识别",
-              "浏览器内完成",
-              "浏览器内完成"
+              "Reconnaissance vocale",
+              "dans votre navigateur",
+              "dans votre navigateur"
             ],
             "status": "working",
-            "recordKey": "cmp-asr",
-            "evidenceRefs": [
-              "ev_067"
-            ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API"
+            "recordKey": "cmp-asr"
           },
           {
             "cells": [
-              "练习记录",
-              "存在你的浏览器本地",
-              "存在你的浏览器本地"
+              "Fiches de pratique",
+              "stockées chez vous, dans votre navigateur",
+              "stockées chez vous, dans votre navigateur"
             ],
             "status": "working",
-            "recordKey": "cmp-records",
-            "evidenceRefs": [
-              "ev_044"
-            ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://www.talkpal.ai/pricing/"
+            "recordKey": "cmp-records"
           },
           {
             "cells": [
-              "中文讲解",
-              "无",
-              "每次练习逐条纠错"
-            ],
-            "status": "working",
-            "recordKey": "cmp-feedback",
-            "evidenceRefs": [
-              "ev_044"
-            ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://www.talkpal.ai/pricing/"
-          },
-          {
-            "cells": [
-              "流利度评分",
-              "无",
-              "每次练习一份"
-            ],
-            "status": "working",
-            "recordKey": "cmp-score",
-            "evidenceRefs": [
-              "ev_044"
-            ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://www.talkpal.ai/pricing/"
-          },
-          {
-            "cells": [
-              "讲解次数",
+              "Corrections point par point",
               "—",
-              "每月 180 次"
+              "chaque erreur relevée et expliquée en français"
             ],
             "status": "working",
-            "recordKey": "cmp-quota",
-            "evidenceRefs": [
-              "ev_044"
-            ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://www.talkpal.ai/pricing/"
+            "recordKey": "cmp-feedback"
           },
           {
             "cells": [
-              "价格",
-              "$0",
-              "$6.9/月 或 $69/年；新客首月 $1"
+              "Score de fluidité",
+              "—",
+              "une note par correction"
             ],
             "status": "working",
-            "recordKey": "cmp-price",
-            "evidenceRefs": [
-              "ev_044"
+            "recordKey": "cmp-score"
+          },
+          {
+            "cells": [
+              "Analyse de prononciation",
+              "—",
+              "tons et sons (x, q, c, zh, r, ü), phrase par phrase"
             ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://www.talkpal.ai/pricing/"
+            "status": "working",
+            "recordKey": "cmp-pron"
+          },
+          {
+            "cells": [
+              "Relances sur une même phrase",
+              "—",
+              "posées dans la même correction, sans consommer de quota"
+            ],
+            "status": "working",
+            "recordKey": "cmp-followup"
+          },
+          {
+            "cells": [
+              "Corrections par mois",
+              "—",
+              "180"
+            ],
+            "status": "working",
+            "recordKey": "cmp-quota"
+          },
+          {
+            "cells": [
+              "Prix",
+              "$0",
+              "$6.90 par mois ou $69 par an ; $1 le premier mois pour les nouveaux clients"
+            ],
+            "status": "working",
+            "recordKey": "cmp-price"
           }
-        ],
-        "lastCheckedAt": "2026-11-30"
+        ]
       }
     },
     {
       "id": "faq",
-      "title": "计费与退款",
-      "body": "取消随时可以做，退款规则在退款与取消页写明：年付在订阅后 14 天内可申请按比例退款，月付当期一般不退，详见 [退款与取消](/refund/)。想先认识一下本站是谁、方法怎么运作？看 [À propos](/a-propos/) 页。"
+      "title": "Facturation et remboursement",
+      "body": "La résiliation se fait à tout moment. Le remboursement suit les règles de la page [remboursement et résiliation](/refund/) : l'annuel se rembourse au prorata ($5.75 par mois pour les mois entiers non utilisés) sur demande faite dans les 14 jours suivant la souscription ; le mensuel n'est pas remboursé après la première période. Pour connaître l'équipe et la méthode, la page [À propos](/a-propos/) raconte tout."
     }
   ],
   "faq": [
     {
-      "question": "如何计费？",
-      "answer": "订阅按所选周期自动续费，扣费由 Stripe 处理，续费日前不会提前收费。具体价格与周期见上方方案卡。"
+      "question": "Comment la facturation marche-t-elle ?",
+      "answer": "L'abonnement se renouvelle à la période choisie ; le paiement passe par Stripe, qui ne prélève pas avant la date de renouvellement. Prix et périodes sont affichés sur les cartes ci-dessus."
     },
     {
-      "question": "可以取消吗？",
-      "answer": "可以，随时取消，取消后当期已付的服务用到到期日为止，之后不再扣费。"
+      "question": "Puis-je annuler ?",
+      "answer": "Oui, à tout moment : le service déjà payé reste actif jusqu'à la date d'échéance, puis plus aucun prélèvement n'a lieu."
     },
     {
-      "question": "讲解次数用完了怎么办？",
-      "answer": "当月次数用完后，练习本身不受影响：你仍可以在设备上继续练习，识别文本和练习记录照常保存，讲解在下个月自动恢复，不需要额外操作。"
+      "question": "Les 180 corrections, comment ça se compte ?",
+      "answer": "Chaque phrase soumise utilise une correction du mois ; les relances sur la même phrase n'en consomment pas. Une fois le quota atteint, la pratique reste gratuite et les corrections reviennent le mois suivant."
     },
     {
-      "question": "一次练习算几次讲解？",
-      "answer": "一次练习提交一次讲解，用掉当月次数中的一次。讲解逐条列出语法与词汇问题，并给一个流利度评分，不按纠错条数另计。"
+      "question": "Le premier mois à $1, pour qui ?",
+      "answer": "Pour la première souscription d'un client : le mois d'essai à $1 s'applique une seule fois, puis l'abonnement passe au prix normal de $6.90 par mois."
     }
   ],
   "schema": {
@@ -162,52 +149,52 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "如何计费？",
+            "name": "Comment la facturation marche-t-elle ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "订阅按所选周期自动续费，扣费由 Stripe 处理，续费日前不会提前收费。"
+              "text": "L'abonnement se renouvelle à la période choisie ; le paiement passe par Stripe, qui ne prélève pas avant la date de renouvellement."
             }
           },
           {
             "@type": "Question",
-            "name": "可以取消吗？",
+            "name": "Puis-je annuler ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以，随时取消，取消后当期已付的服务用到到期日为止，之后不再扣费。"
+              "text": "Oui, à tout moment : le service déjà payé reste actif jusqu'à la date d'échéance, puis plus aucun prélèvement n'a lieu."
             }
           },
           {
             "@type": "Question",
-            "name": "讲解次数用完了怎么办？",
+            "name": "Les 180 corrections, comment ça se compte ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "当月次数用完后练习不受影响，讲解在下个月自动恢复。"
+              "text": "Chaque phrase soumise utilise une correction du mois ; les relances sur la même phrase n'en consomment pas. Une fois le quota atteint, la pratique reste gratuite et les corrections reviennent le mois suivant."
             }
           },
           {
             "@type": "Question",
-            "name": "一次练习算几次讲解？",
+            "name": "Le premier mois à $1, pour qui ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "一次练习提交一次讲解，用掉当月次数中的一次，不按纠错条数另计。"
+              "text": "Pour la première souscription d'un client : le mois d'essai à $1 s'applique une seule fois, puis l'abonnement passe au prix normal de $6.90 par mois."
             }
           }
         ]
       },
       {
         "@type": "Product",
-        "description": "每月 180 次中文讲解：语法与词汇纠错与流利度评分。月付 $6.90，新客首月 $1；年付 $69。",
-        "name": "法语口语练习 进阶版",
+        "description": "Jusqu'à 180 corrections détaillées par mois rédigées en français : grammaire et vocabulaire, score de fluidité, analyse de prononciation. $1 le premier mois pour les nouveaux clients ; ensuite $6.90 par mois, ou $69 par an.",
+        "name": "Parler Chinois — Premium",
         "offers": [
           {
             "@type": "Offer",
-            "name": "进阶版月付",
+            "name": "Premium mensuel",
             "price": "6.90",
             "priceCurrency": "USD"
           },
           {
             "@type": "Offer",
-            "name": "进阶版年付",
+            "name": "Premium annuel",
             "price": "69.00",
             "priceCurrency": "USD"
           }

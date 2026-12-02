@@ -5,8 +5,8 @@ import { run as textTransform } from "./capability-ops/text-transform";
 export const capabilityContracts: CapabilityContract[] = [
   {
     "id": "contact-form",
-    "title": "联系表单",
-    "summary": "校验并统计访客留言，走站点联系通道送达站长并回执已送达状态。",
+    "title": "Formulaire de contact",
+    "summary": "Valide et comptabilise les messages des visiteurs, les transmet par le canal de contact du site au propriétaire et accuse réception avec l'état de remise.",
     "operation": "text-transform",
     "params": {
       "pipeline": [
@@ -17,51 +17,51 @@ export const capabilityContracts: CapabilityContract[] = [
     },
     "execution": "client",
     "privacy": "in-browser",
-    "privacyNote": "留言只用于回复你的问题，不做其他用途",
+    "privacyNote": "Le message sert uniquement à répondre à votre question, à aucune autre fin",
     "inputs": [
       {
         "id": "email",
         "kind": "text",
-        "label": "你的邮箱",
-        "placeholder": "you@example.com",
+        "label": "Votre adresse e-mail",
+        "placeholder": "vous@exemple.fr",
         "required": true
       },
       {
         "id": "message",
         "kind": "text",
-        "label": "想对我们说什么",
-        "placeholder": "写清你选的场景、说的句子和遇到的问题",
+        "label": "Ce que vous voulez nous dire",
+        "placeholder": "Précisez la situation choisie, la phrase dite et le problème rencontré",
         "required": true
       }
     ],
     "outputs": [
       {
         "kind": "text",
-        "label": "送达状态"
+        "label": "État de remise"
       }
     ],
     "states": {
-      "idle": "表单空置，按钮显示「发送留言」",
-      "working": "按钮显示「发送中…」",
-      "success": "表单下方状态行显示「已送达，一般两个工作日内回复」",
-      "error": "状态行显示具体原因（邮箱格式、内容为空或通道失败），已填内容保留",
-      "empty": "内容为空时按钮不高亮，标签提示还差什么"
+      "idle": "Formulaire vide, le bouton affiche « Envoyer le message »",
+      "working": "Le bouton affiche « Envoi en cours… »",
+      "success": "La ligne d'état sous le formulaire affiche « Message bien reçu : nous répondons dès que possible »",
+      "error": "La ligne d'état affiche la raison précise (format d'e-mail, contenu vide ou canal en échec), le contenu saisi est conservé",
+      "empty": "Le contenu étant vide, le bouton n'est pas mis en avant et le label indique ce qui manque"
     },
     "validation": [
       {
         "id": "email-format",
-        "rule": "email 符合邮箱格式",
-        "message": "请填写有效邮箱，方便我们回复"
+        "rule": "email respecte le format d'une adresse e-mail",
+        "message": "Renseignez une adresse e-mail valide, pour que nous puissions vous répondre"
       },
       {
         "id": "message-nonempty",
-        "rule": "留言去除空白后不为空",
-        "message": "请写下你想说的事"
+        "rule": "le message, une fois les espaces retirés, n'est pas vide",
+        "message": "Écrivez ce que vous voulez nous dire"
       }
     ],
     "limits": {
       "maxInputBytes": 20000,
-      "notes": "留言上限约 6000 字"
+      "notes": "Message d'environ 6000 caractères au plus"
     },
     "telemetry": [
       "contact-submit"

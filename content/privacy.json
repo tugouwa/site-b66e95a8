@@ -1,11 +1,11 @@
 {
-  "title": "隐私政策 - 法语口语练习",
-  "description": "免费练习在浏览器内完成，练习记录存在本地；使用进阶版讲解时，识别文本会发送到本站服务器。此页说明各环节的数据去向。",
-  "h1": "隐私政策",
-  "heroText": "我们尽量少收数据。下面按功能说清每一步你的数据去了哪里。",
+  "title": "Politique de confidentialité — Parler Chinois",
+  "description": "La pratique gratuite se fait dans le navigateur et les fiches restent locales ; la correction premium envoie le texte reconnu au serveur du site. Cette page dit où va chaque donnée.",
+  "h1": "Politique de confidentialité",
+  "heroText": "Nous collectons le moins possible. Voici, fonction par fonction, où va chaque donnée.",
   "ctas": [
     {
-      "label": "有疑问？联系我们",
+      "label": "Une question ? Écrivez-nous",
       "href": "/contact/",
       "primary": true
     }
@@ -13,33 +13,33 @@
   "sections": [
     {
       "id": "shibie",
-      "title": "语音识别",
-      "body": "语音识别在你的浏览器内完成，或经本站后端转写后即时丢弃，不留存音频。部分浏览器会调用其自带的服务完成识别，那一步由浏览器厂商处理，遵循其自身政策。"
+      "title": "Reconnaissance vocale",
+      "body": "La reconnaissance vocale se fait dans votre navigateur, ou passe par le backend du site qui supprime l'audio aussitôt après transcription : rien n'est conservé. Certains navigateurs s'appuient sur leur propre service pour reconnaître la parole ; cette étape est traitée par l'éditeur du navigateur, selon sa propre politique."
     },
     {
       "id": "jindu",
-      "title": "练习记录与进步记录",
-      "body": "每次练习的场景、识别文本和结果保存在你自己的浏览器本地存储里，只有你能看到。清空浏览器数据即可全部删除，进步记录也随之清除。"
+      "title": "Fiches de pratique et progression",
+      "body": "La situation, le texte reconnu et le résultat de chaque pratique restent dans le stockage local de votre navigateur : vous seul les voyez. Effacer les données du navigateur les supprime, la progression avec."
     },
     {
       "id": "jiangjie",
-      "title": "进阶版讲解",
-      "body": "订阅进阶版后，每次请求讲解时，识别文本连同场景提示会发送到本站服务器，交给语言模型处理，返回逐条中文讲解和流利度评分。服务器不保存你的音频，只处理识别文本。"
+      "title": "La correction premium",
+      "body": "Une fois le premium actif, chaque demande de correction envoie le texte reconnu, avec l'indication de la situation, au serveur du site, qui le confie à un modèle de langage et renvoie les corrections détaillées en français et le score de fluidité. Le serveur ne garde pas votre audio : seul le texte reconnu est traité."
     },
     {
       "id": "zhifu",
-      "title": "支付",
-      "body": "订阅通过 Stripe 处理。本站不接触你的银行卡信息，支付数据按 Stripe 的隐私政策处理。"
+      "title": "Paiement",
+      "body": "L'abonnement passe par Stripe. Le site ne voit jamais vos données bancaires ; les données de paiement suivent la politique de confidentialité de Stripe."
     },
     {
       "id": "lianxi",
-      "title": "联系与留言",
-      "body": "你通过联系页表单发来的内容只用于回复你的问题。要删除相关数据，请在留言里注明你订阅时用的邮箱。"
+      "title": "Contact et messages",
+      "body": "Ce que vous envoyez par le formulaire de contact sert uniquement à vous répondre. Pour faire supprimer ces données, indiquez dans votre message l'e-mail utilisé à la souscription."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "name": "隐私政策 - 法语口语练习"
+    "name": "Politique de confidentialité — Parler Chinois"
   }
 }

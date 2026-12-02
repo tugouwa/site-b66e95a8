@@ -1,16 +1,16 @@
 {
-  "title": "免注册在线开口说法语 — 法语口语练习",
-  "description": "打开网页就能练法语口语：选一个对话场景，对着麦克风开口说，浏览器立即把语音转成文字，进步记录留在本地。开通进阶版后，每段练习获得中文讲解的语法与用词纠错和流利度评分，每月 180 次。",
-  "h1": "法语口语练习，打开网页就能开口",
-  "heroText": "这是一间开在浏览器里的口语角：对着麦克风说法语，你说的每一句被转成文字，练习记录留在本地，随时翻看自己说过什么、进步到哪。想要被当场指出错处，可以开通进阶版，由中文讲解逐条纠错并给出流利度评分。整条免费路径不用注册、不用付款，说起来就是现在。",
+  "title": "Apprendre le chinois à l'oral, sans inscription — Parler Chinois",
+  "description": "Pratiquez le chinois parlé : choisissez une situation, parlez au micro, le navigateur transcrit votre mandarin avec son pinyin et vos fiches restent chez vous. Premium : des corrections détaillées et un score de fluidité rédigés en français, 180 par mois.",
+  "h1": "Apprendre le chinois à l'oral, en ouvrant la page",
+  "heroText": "Un coin d'oral ouvert dans votre navigateur : choisissez une situation de la vie quotidienne, parlez au micro, et votre phrase de mandarin revient imprimée en caractères et en pinyin. Vos fiches de pratique restent sur votre appareil. Quand vous voulez qu'on vous montre les erreurs, la version premium renvoie des corrections détaillées et un score de fluidité, rédigés en français — avec l'analyse des tons et des sons que les francophones confondent (x, q, c, zh, r, ü). La voie gratuite ne demande ni inscription ni paiement : on parle dès maintenant.",
   "ctas": [
     {
-      "label": "选一个场景，现在开口",
+      "label": "Choisir une situation et parler",
       "href": "/",
       "primary": true
     },
     {
-      "label": "看进阶版价格",
+      "label": "Voir les tarifs premium",
       "href": "/pricing/",
       "primary": false
     }
@@ -18,94 +18,94 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "怎么练：四步",
-      "body": "从打开页面到说完一段，全程不用注册、不用付款、不用下载任何东西。四步如下，第一步到第三步都在这一页完成。",
+      "title": "Comment pratiquer : quatre pas",
+      "body": "De l'ouverture de la page à la phrase corrigée, sans inscription, sans paiement, sans rien installer. Les trois premiers pas tiennent sur cette page.",
       "steps": [
         {
-          "title": "1. 选一个对话场景",
-          "body": "场景给的是真实情境里要应对的话题和提示，比如点单时店员会怎么问。从提示出发造自己的句子，比对着课本背句型更接近开口说话这件事本身。"
+          "title": "1. Choisissez une situation",
+          "body": "Chaque situation donne le cadre d'une vraie conversation en chinois : commander au restaurant, prendre le taxi, demander le prix au marché. Vous savez tout de suite de quoi vous allez parler."
         },
         {
-          "title": "2. 允许麦克风",
-          "body": "第一次开始录音时，浏览器会弹出麦克风权限请求，点允许即可；这是浏览器标准流程，权限只用于把你说的话转成文字。"
+          "title": "2. Autorisez le micro",
+          "body": "Au premier démarrage, le navigateur demande l'autorisation du micro : c'est le flux standard, et l'autorisation sert seulement à transformer votre voix en texte."
         },
         {
-          "title": "3. 开口说，看识别文本",
-          "body": "说完一段，浏览器语音识别把语音转成文字显示出来。识别错了就重说一遍，新录音会重新转写；慢速、清楚的短句识别最稳。"
+          "title": "3. Parlez : la phrase revient en caractères et en pinyin",
+          "body": "La reconnaissance vocale du navigateur transcrit votre mandarin ; la phrase s'imprime sur la fiche avec son pinyin accentué (nǐ hǎo, wǒ jiào…) pour que chaque ton reste visible. Une transcription à côté ? Reparlez : elle est refaite."
         },
         {
-          "title": "4. 翻看本地进步记录",
-          "body": "每次练习的识别文本存在本地浏览器里，隔天翻出来重读、重说，错误会自己浮出来。换设备或清空浏览器数据后记录不迁移。"
+          "title": "4. Relisez vos fiches locales",
+          "body": "Chaque phrase pratiquée est enregistrée dans ce navigateur. Le lendemain, relisez et redites : c'est là que les erreurs sortent d'elles-mêmes."
         }
       ]
     },
     {
       "id": "scenarios-preview",
-      "title": "对话场景，先练哪些",
-      "body": "内置场景按真实生活里的处境搭，每个场景自带话题提示，进去就知道该说什么方向的话。下面是常用的六个。",
+      "title": "Les six situations",
+      "body": "Les situations suivent les moments où un francophone a vraiment besoin de parler chinois. Chacune ouvre sur une phrase modèle, avec son pinyin : la voici pour les six.",
       "items": [
         {
-          "title": "自我介绍",
-          "body": "名字、来处、做什么、为什么学法语。这是用得最多的开场，也最适合第一次开口：说的都是你本来就懂的内容。"
+          "title": "Se présenter",
+          "body": "你叫什么名字？ — Nǐ jiào shénme míngzi ? (« Comment tu t'appelles ? ») Le premier pas de toute conversation : dire son nom, sa nationalité, pourquoi vous apprenez le chinois."
         },
         {
-          "title": "咖啡店点单",
-          "body": "进门问一声好，报上要的东西，付钱道谢——两句就是完整一段。练数字、礼貌句式和店员的追问。"
+          "title": "Commander au restaurant",
+          "body": "我要一杯茶。 — Wǒ yào yì bēi chá. (« Je voudrais un thé. ») On y pratique le classificateur 杯 (un verre de…), les plats et la demande de l'addition."
         },
         {
-          "title": "问路与交通",
-          "body": "描述你要去的地方，听懂方向词。适合出发前把落地头几天的句子先说熟。"
+          "title": "Prendre le taxi",
+          "body": "到火车站。 — Dào huǒchēzhàn. (« À la gare. ») Dire la destination, comprendre le prix et le temps : les phrases de votre première semaine sur place."
         },
         {
-          "title": "闲聊：天气与周末",
-          "body": "同事寒暄的两大主题，考的是自然接话和不冷场，句子不用复杂。"
+          "title": "Faire les courses au marché",
+          "body": "这个多少钱？ — Zhège duōshao qián ? (« Ça coûte combien ? ») Les chiffres, le classificateur 个 et le 斤 (500 g) : vous faites vos premiers achats de vive voix."
         },
         {
-          "title": "机场与酒店",
-          "body": "值机、入住、改签要用的固定表达，配合角色提示练一问一答。"
+          "title": "Messages et petites annonces",
+          "body": "你明天有空吗？ — Nǐ míngtiān yǒu kòng ma ? (« Tu es libre demain ? ») Écrire puis lire à voix haute un court message, comme sur WeChat."
         },
         {
-          "title": "考前模拟对话（非官方）",
-          "body": "按口语考试的问答节奏出题、掐时间练。本站与任何考试主办方无关，题型仅供参考。"
+          "title": "Hôtel et réservation",
+          "body": "我预订了一个房间。 — Wǒ yùdìng le yí ge fángjiān. (« J'ai une chambre de réservée. ») Arriver, confirmer la réservation, demander l'heure du petit-déjeuner."
         }
       ]
     },
     {
       "id": "jiaocuo-shili",
-      "title": "纠错讲解长什么样",
-      "body": "进阶版把你的识别文本连同场景提示交给语言模型，返回逐条中文讲解的纠错和流利度评分。举一个真实会出现的例子。",
+      "title": "À quoi ressemble une correction",
+      "body": "La correction premium relit votre phrase de mandarin et répond en français, point par point. Voici trois cas réels de francophones.",
       "items": [
         {
-          "title": "时态错了，直接指出",
-          "body": "你说 Je suis aller à Paris。讲解会指出：aller 是不定式，这里该用复合过去时 Je suis allé à Paris，并解释为什么用 être 作助动词。"
+          "title": "Le classificateur sauté",
+          "body": "Vous dites 我要一个咖啡。La correction pointe le classificateur : le café se compte en 杯 (verre), donc 我要一杯咖啡 — et elle explique en une phrase pourquoi le mot-mesure se place entre le nombre et le nom."
         },
         {
-          "title": "用词换一个更地道的",
-          "body": "你说 C'est très bien 这句没错但太平。讲解给出更口语的替代，比如 C'est génial，并说明语域差别：前者任何场合都对，后者朋友之间更自然。"
+          "title": "Le ton qui change",
+          "body": "Vous lisez 你好 avec deux troisième tons plats à la française. La correction montre le sandhi : nǐ hǎo se prononce ní hǎo, le premier ton 3 remonte en ton 2. Vous réécoutez la phrase mot à mot, puis vous la refaites dire."
         },
         {
-          "title": "流利度评分",
-          "body": "除了逐条纠错，每次反馈带一个流利度评分和简短说明，比如句子间隔偏长、连接词重复，让你知道下一遍重点练什么。"
+          "title": "Le score de fluidité",
+          "body": "Chaque correction se termine par un score de fluidité sur 100 et une note : phrases trop espacées, connecteur répété, hésitations sur les tons — vous savez quoi retravailler à la prise suivante."
         }
       ]
     },
     {
       "id": "faq",
-      "title": "开口练习的三个方法",
-      "body": "来练的人卡住的地方大多不是语法，而是下面三件事，每一件都有对应的练法。",
+      "title": "Trois blocages fréquents, trois remèdes",
+      "body": "Ce qui coince chez ceux qui viennent parler n'est presque jamais la grammaire : ce sont les trois lignes ci-dessous.",
       "table": {
-        "caption": "开口练习常见卡点与练法",
+        "caption": "Les blocages de l'oral et leur remède",
         "columns": [
-          "卡点",
-          "为什么会卡",
-          "练法"
+          "Blocage",
+          "Pourquoi ça bloque",
+          "Le remède"
         ],
         "rows": [
           {
             "cells": [
-              "不敢开口",
-              "怕说错，越怕越不说",
-              "先说五个词以内的短句，说满十段，门槛自然下降"
+              "Ne pas oser parler",
+              "La peur de mal dire les tons fait remettre à demain",
+              "Des phrases de cinq mots au plus, dix fiches par semaine : la barrière baisse d'elle-même"
             ],
             "status": "working",
             "recordKey": "kadian-1",
@@ -113,9 +113,9 @@
           },
           {
             "cells": [
-              "词到嘴边想不起来",
-              "词只是「认识」，没到「张口就来」",
-              "同一个场景隔两天复练一遍，句子会自己变长"
+              "Le mot ne vient pas",
+              "Le mot est « reconnu » à la lecture, pas disponible à l'oral",
+              "Refaites la même situation deux jours plus tard : les phrases s'allongent seules"
             ],
             "status": "working",
             "recordKey": "kadian-2",
@@ -123,9 +123,9 @@
           },
           {
             "cells": [
-              "说完就忘、不知错在哪",
-              "说的时候顾不上听自己",
-              "翻出本地记录重读重说；进阶版由纠错讲解直接指出"
+              "Je parle sans savoir si c'est faux",
+              "En parlant, on ne s'écoute plus",
+              "Relisez la fiche locale ; en premium, la correction pointe chaque erreur"
             ],
             "status": "working",
             "recordKey": "kadian-3",
@@ -137,222 +137,213 @@
     },
     {
       "id": "mianfei-yu-jinjie",
-      "title": "免费练什么，进阶版加什么",
-      "body": "开口练习本身一直免费，从第一次打开就不用注册、不用付款。进阶版在免费之上加的是当场纠正：中文讲解的语法与用词纠错加流利度评分。",
+      "title": "Ce qui est gratuit, ce que le premium ajoute",
+      "body": "Parler reste gratuit, dès la première ouverture : sans inscription, sans paiement. Le premium ajoute au-dessus la correction au moment même où vous parlez : chaque erreur relevée et expliquée en français, avec score de fluidité et analyse de prononciation.",
       "items": [
         {
-          "title": "免费：开口与记录",
-          "body": "全部场景可选，浏览器语音识别说完即见文本，进步记录存在本地。适合先试两周，确认自己每周真的会来练。"
+          "title": "Gratuit : parler et garder",
+          "body": "Toutes les situations, la reconnaissance vocale, le pinyin sous chaque phrase et les fiches locales. Sans inscription : ouvrez la page et parlez."
         },
         {
-          "title": "进阶版：每月 180 次纠错",
-          "body": "每月 180 次中文讲解纠错和流利度评分，另含更长对话和发音分项讲解。新客首月 $1，之后恢复 $6.9/月。"
+          "title": "Premium : la correction en français",
+          "body": "Jusqu'à 180 corrections détaillées par mois, rédigées en français : grammaire, choix du mot, classificateur, plus le score de fluidité et l'analyse des tons et des sons (x, q, c, zh, r, ü). Vous pouvez relancer des questions sur la même phrase."
         }
       ],
       "table": {
-        "caption": "付费价格一览",
+        "caption": "Les tarifs en un coup d'œil",
         "columns": [
-          "档位",
-          "价格",
-          "纠错反馈次数",
-          "计费周期"
+          "Formule",
+          "Prix",
+          "Corrections",
+          "Période"
         ],
         "rows": [
           {
             "cells": [
-              "免费版",
+              "Gratuit",
               "$0",
-              "不提供纠错反馈",
-              "无"
+              "—",
+              "sans limite de durée"
             ],
             "status": "working",
             "recordKey": "tier-free",
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://site.example/pricing/"
+            "observedAt": "2026-11-30"
           },
           {
             "cells": [
-              "进阶版（月付）",
-              "$6.90/月",
-              "每月 180 次",
-              "按月"
+              "Premium mensuel",
+              "$6.90 par mois",
+              "180 par mois",
+              "au mois"
             ],
             "status": "working",
             "recordKey": "tier-pro-monthly",
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://site.example/pricing/"
+            "observedAt": "2026-11-30"
           },
           {
             "cells": [
-              "进阶版（年付）",
-              "$69/年，折 $5.75/月",
-              "每月 180 次",
-              "按年"
+              "Premium annuel",
+              "$69 par an, soit $5.75 par mois",
+              "180 par mois",
+              "à l'année"
             ],
             "status": "working",
             "recordKey": "tier-pro-annual",
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://site.example/pricing/"
+            "observedAt": "2026-11-30"
           },
           {
             "cells": [
-              "进阶版（新客首月）",
-              "$1 首月，之后 $6.9/月",
-              "每月 180 次",
-              "首月后按月"
+              "Premium, premier mois nouveau client",
+              "$1 le premier mois, puis $6.90 par mois",
+              "180 par mois",
+              "au mois"
             ],
             "status": "working",
             "recordKey": "tier-pro-intro",
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://site.example/pricing/"
+            "observedAt": "2026-11-30"
           }
-        ],
-        "lastCheckedAt": "2026-11-30"
+        ]
       }
     },
     {
       "id": "duibi",
-      "title": "和常见的口语工具比，差在哪",
-      "body": "市面上口语工具不少，取舍各不相同。下表列几家常被拿来比较的产品的公开做法（2026-11-30 从各自官网读到，本站未逐一实测），以及本站的选择。",
+      "title": "Face aux outils d'oral connus",
+      "body": "Les outils d'oral ne font pas les mêmes choix. Le tableau reprend ce que leurs sites publics affichent (lu le 2026-12-01, sans test de notre côté), et la ligne de ce site.",
       "table": {
-        "caption": "口语练习工具对比（2026-11-30 各官网公开信息）",
+        "caption": "Outils de pratique orale, d'après leurs sites publics (2026-12-01)",
         "columns": [
-          "产品",
-          "界面语言",
-          "开口练习",
-          "中文讲解纠错",
-          "需要注册才能练"
+          "Produit",
+          "Interface",
+          "Pratique orale",
+          "Corrections détaillées",
+          "Inscription pour commencer"
         ],
         "rows": [
           {
             "cells": [
               "Gliglish",
-              "英语为主",
-              "有",
-              "无（英语反馈）",
-              "免费档可用"
+              "multilingue, chinois proposé",
+              "oui",
+              "retours d'oral général",
+              "essai gratuit limité"
             ],
             "status": "unconfirmed",
             "recordKey": "cmp-gliglish",
-            "observedAt": "2026-11-30",
+            "observedAt": "2026-12-01",
             "sourceUrl": "https://www.gliglish.com/"
           },
           {
             "cells": [
               "Talkpal",
-              "英语为主，130+ 语言",
-              "有",
-              "无（非中文）",
-              "免费档每日 10 分钟"
+              "multilingue (tuteur IA)",
+              "oui",
+              "corrections de conversation",
+              "compte demandé"
             ],
             "status": "unconfirmed",
             "recordKey": "cmp-talkpal",
-            "evidenceRefs": [
-              "ev_044"
-            ],
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://www.talkpal.ai/pricing/"
-          },
-          {
-            "cells": [
-              "Langua（LanguaTalk）",
-              "英语为主",
-              "有",
-              "无（非中文）",
-              "有试用"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "cmp-langua",
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://languatalk.com/ai-language-tutor"
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://www.talkpal.ai/"
           },
           {
             "cells": [
               "Duolingo",
-              "支持中文界面",
-              "以选择和跟读为主",
-              "无逐句对话纠错",
-              "免费档可用"
+              "interface française ; le cours de chinois s'ouvre depuis l'anglais, pas depuis le français",
+              "surtout du choix et de la répétition",
+              "non, pas de correction de vos phrases libres",
+              "non"
             ],
             "status": "unconfirmed",
             "recordKey": "cmp-duolingo",
-            "observedAt": "2026-11-30",
+            "observedAt": "2026-12-01",
             "sourceUrl": "https://www.duolingo.com/"
           },
           {
             "cells": [
-              "法语口语练习（本站）",
-              "简体中文",
-              "免注册浏览器对话",
-              "有，逐条中文讲解",
-              "不需要"
+              "HelloChinese",
+              "interface en plusieurs langues, dont le français",
+              "leçons guidées avec répétition",
+              "non, exercices guidés",
+              "non (fonctions limitées)"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "cmp-hellochinese",
+            "observedAt": "2026-12-01",
+            "sourceUrl": "https://www.hellochinese.cc/"
+          },
+          {
+            "cells": [
+              "Parler Chinois (ce site)",
+              "français",
+              "conversation au micro, sans inscription",
+              "oui, corrections rédigées en français",
+              "non"
             ],
             "status": "working",
             "recordKey": "cmp-self",
-            "observedAt": "2026-11-30",
-            "sourceUrl": "https://site.example/pricing/"
+            "observedAt": "2026-12-01"
           }
         ],
-        "lastCheckedAt": "2026-11-30"
+        "lastCheckedAt": "2026-12-01"
       }
     },
     {
       "id": "shihe-shui",
-      "title": "谁适合在这里练",
-      "body": "这个站为中文母语、正在学法语、需要开口的人搭的。三类人来得最多，各自从这里拿走的东西不同。",
+      "title": "Pour qui",
+      "body": "Ce site est fait pour des francophones qui apprennent le chinois et veulent parler. Trois profils reviennent, chacun repart avec autre chose.",
       "items": [
         {
-          "title": "备考的人",
-          "body": "口语考试题型固定、时间卡死，答案要一次说满。练的时候掐表：同一道题先说三十秒版本，再练到能不断句说满一分钟，考场上就不容易被追问打断。"
+          "title": "Avant de partir",
+          "body": "Taxi, restaurant, marché, hôtel : ce sont les phrases de la première semaine réelle. Une situation par jour avant le départ, et l'atterrissage ne fait pas peur."
         },
         {
-          "title": "准备出国的人",
-          "body": "机场、餐厅、问路场景对应落地后第一周真实要说的句子。出发前每天一段，落地第一周不慌。"
+          "title": "Pour le travail",
+          "body": "Se présenter, bavarder avec un collègue chinois, écrire un court message : l'oral du quotidien, pas celui des examens."
         },
         {
-          "title": "工作要用的人",
-          "body": "自我介绍和闲聊场景覆盖面试和同事寒暄。对口语的要求是自然、不冷场，不是考满分。"
+          "title": "Après des années de silence",
+          "body": "Vous reconnaissez les caractères depuis des années sans oser ouvrir la bouche. Ici on ne fait que parler ; la correction se charge de dire ce qui cloche."
         }
       ]
     },
     {
       "id": "shuju",
-      "title": "你的数据在哪里",
-      "body": "各类数据放在哪、留多久，换设备后会怎样，一张表说清。完整说明见[隐私政策](/privacy/)与[使用条款](/terms/)。",
+      "title": "Où sont vos données",
+      "body": "Où chaque donnée se trouve et combien de temps elle reste : une ligne chacune. Le détail complet est dans la [politique de confidentialité](/privacy/) et les [conditions d'utilisation](/terms/).",
       "table": {
-        "caption": "练习数据各自放在哪、留多久",
+        "caption": "Où chaque donnée se trouve et combien de temps elle reste",
         "columns": [
-          "数据",
-          "在哪里",
-          "留多久"
+          "Donnée",
+          "Où elle se trouve",
+          "Combien de temps"
         ],
         "rows": [
           {
             "cells": [
-              "说的话（语音）",
-              "在你的浏览器内识别，或经后端转写",
-              "即时丢弃，不留存音频"
+              "Votre voix (audio)",
+              "reconnaissance dans votre navigateur, ou transcription par le backend du site",
+              "l'audio est supprimé aussitôt après transcription, rien n'est conservé"
             ]
           },
           {
             "cells": [
-              "识别出的文本",
-              "进阶版纠错时随场景提示发给语言模型",
-              "本站服务器不保存练习内容"
+              "Le texte reconnu",
+              "envoyé au modèle de langage seulement pour la correction premium",
+              "le serveur du site ne garde pas vos phrases"
             ]
           },
           {
             "cells": [
-              "进步记录",
-              "你自己浏览器的本地存储",
-              "清空浏览器数据即消失，换设备不跟随"
+              "Vos fiches de pratique",
+              "le stockage local de votre propre navigateur",
+              "effacées avec les données du navigateur ; ne suivent pas sur un autre appareil"
             ]
           },
           {
             "cells": [
-              "联系消息",
-              "本站服务器",
-              "只用于回复你，见隐私政策"
+              "Les messages de contact",
+              "le serveur du site",
+              "uniquement pour vous répondre, voir la [politique de confidentialité](/privacy/)"
             ]
           }
         ]
@@ -360,35 +351,35 @@
     },
     {
       "id": "lianxi-jihua",
-      "title": "一张三周的练习计划",
-      "body": "不用练得多，练得稳就行。按下面节奏走，三周后你应该能在一个场景里不冷场地撑满一分钟。",
+      "title": "Un plan de trois semaines",
+      "body": "Pas besoin de beaucoup, besoin de souvent. À ce rythme, dans trois semaines vous tenez une minute de conversation dans une situation, sans blanc.",
       "table": {
-        "caption": "三周开口计划",
+        "caption": "Le plan d'oral sur trois semaines",
         "columns": [
-          "周",
-          "练什么",
-          "走过这一周你会"
+          "Semaine",
+          "Ce que vous pratiquez",
+          "Ce que vous gagnez"
         ],
         "rows": [
           {
             "cells": [
-              "第一周",
-              "每天换一个场景，每次三到五句",
-              "把「打开页面就开口」变成不用下决定的事"
+              "Semaine 1",
+              "une situation par jour, trois à cinq phrases à chaque fois",
+              "« ouvrir la page et parler » devient un réflexe, plus une décision"
             ]
           },
           {
             "cells": [
-              "第二周",
-              "回到上周的场景，换不同的开头和收尾再练一遍",
-              "发现同一件事至少有三种说法，句子开始自然"
+              "Semaine 2",
+              "les mêmes situations, avec d'autres débuts et d'autres fins de phrase",
+              "trois façons de dire chaque chose, et des phrases qui sonnent naturelles"
             ]
           },
           {
             "cells": [
-              "第三周",
-              "挑最熟的场景，连续说满一分钟不冷场",
-              "开进阶版纠错讲解，改起来最有方向"
+              "Semaine 3",
+              "la situation que vous connaissez le mieux : une minute non-stop, sans blanc",
+              "le moment d'ouvrir la correction premium, pour travailler dans le bon sens"
             ]
           }
         ]
@@ -397,32 +388,32 @@
   ],
   "faq": [
     {
-      "question": "免费能用多少次？",
-      "answer": "整条免费路径没有每日次数限制，也没有试用期，从第一次打开就能一直用。唯一需要订阅的是进阶版的中文讲解纠错和流利度评分。"
+      "question": "La pratique gratuite a-t-elle une limite ?",
+      "answer": "Non : ni quota quotidien, ni période d'essai, dès la première ouverture. La seule partie payante est la correction premium, avec jusqu'à 180 corrections rédigées en français par mois."
     },
     {
-      "question": "纠错次数用完了怎么办？",
-      "answer": "本月纠错次数用完时，页面会明确提示，不会悄悄给出假结果。下月自动恢复，期间开口练习照常免费可用。"
+      "question": "Comment les corrections sont-elles rédigées ?",
+      "answer": "En français, toujours : chaque erreur est citée dans votre phrase, corrigée, puis expliquée — grammaire, choix du mot, classificateur — avec un score de fluidité et une analyse de prononciation (tons, x, q, c, zh, r, ü)."
     },
     {
-      "question": "识别不准怎么办？",
-      "answer": "浏览器语音识别对慢速、清楚的发音效果最好。识别错了就直接重说一遍，按新录音重新转文字；用耳机麦克风、安静环境说，准确率会明显提高。"
+      "question": "La reconnaissance ne comprend pas ma prononciation ?",
+      "answer": "Elle comprend mieux les phrases lentes et claires. Si la transcription se trompe, reparlez : la phrase est refaite. Avec un casque et un endroit calme, la précision monte nettement."
     },
     {
-      "question": "手机上能用吗？",
-      "answer": "能。手机和电脑的浏览器都支持录音和语音识别，页面按屏幕自适应。首次使用时浏览器会请求麦克风权限，允许一次即可开始。"
+      "question": "Est-ce que ça marche sur téléphone ?",
+      "answer": "Oui. Le micro et la reconnaissance vocale fonctionnent dans les navigateurs mobiles, et la page s'adapte à l'écran. Autorisez le micro une première fois, c'est tout."
     },
     {
-      "question": "和翻译软件有什么不同？",
-      "answer": "翻译软件替你说，这里要你自己说。你先开口造句，识别文本和纠错讲解告诉你哪里错了、怎么说更地道——出错和被纠正正是练习发生的地方。"
+      "question": "Pourquoi le pinyin s'affiche-t-il sous chaque phrase ?",
+      "answer": "Parce que l'œil francophone lit le pinyin comme du français : x, q, c, zh, r et ü ne se prononcent pas comme ils s'écrivent. Le voir sous chaque phrase remet les sons en place à chaque relecture."
     },
     {
-      "question": "为什么纠错用中文讲解？",
-      "answer": "因为看得懂才会改。英语界面的反馈很多人读一半就跳过，中文讲解把「为什么错、正确的说法是什么」一次说清，纠错才真正落到下一遍开口上。"
+      "question": "Quelle différence avec un traducteur ?",
+      "answer": "Le traducteur parle à votre place ; ici c'est vous qui parlez. La correction vous montre où votre chinois décroche et comment le refaire — c'est précisément là que la pratique se produit."
     },
     {
-      "question": "订阅后想取消或退款怎么办？",
-      "answer": "订阅按月或按年计费，可以随时取消，取消后当期剩余时间继续可用。退款条件和办理方式写在[退款与取消](/refund/)页，付款前建议先读一遍。"
+      "question": "Et pour résilier ou être remboursé ?",
+      "answer": "L'abonnement se résilie à tout moment ; les conditions de remboursement sont détaillées sur la page [remboursement et résiliation](/refund/). À lire avant de payer."
     }
   ],
   "schema": {
@@ -430,67 +421,68 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "法语口语练习",
-        "description": "免注册在线法语口语练习：浏览器场景对话、语音识别、本地进步记录，进阶版提供中文讲解纠错与流利度评分。",
-        "inLanguage": "zh-CN"
+        "name": "Parler Chinois — pratique orale du chinois",
+        "description": "Pratique orale du mandarin sans inscription : situations du quotidien, reconnaissance vocale dans le navigateur, pinyin sous chaque phrase, fiches locales ; premium avec corrections détaillées en français.",
+        "inLanguage": "fr-FR"
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "免费能用多少次？",
+            "name": "La pratique gratuite a-t-elle une limite ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "整条免费路径没有每日次数限制，也没有试用期，从第一次打开就能一直用。唯一需要订阅的是进阶版的中文讲解纠错和流利度评分。"
+              "text": "Non : ni quota quotidien, ni période d'essai, dès la première ouverture. La seule partie payante est la correction premium, avec jusqu'à 180 corrections rédigées en français par mois."
             }
           },
           {
             "@type": "Question",
-            "name": "纠错次数用完了怎么办？",
+            "name": "Comment les corrections sont-elles rédigées ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "本月纠错次数用完时，页面会明确提示，不会悄悄给出假结果。下月自动恢复，期间开口练习照常免费可用。"
+              "text": "En français : chaque erreur est citée, corrigée puis expliquée, avec un score de fluidité et une analyse de prononciation (tons, x, q, c, zh, r, ü)."
             }
           },
           {
             "@type": "Question",
-            "name": "识别不准怎么办？",
+            "name": "La reconnaissance ne comprend pas ma prononciation ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "浏览器语音识别对慢速、清楚的发音效果最好。识别错了就直接重说一遍；用耳机麦克风、安静环境说，准确率会明显提高。"
+              "text": "Elle comprend mieux les phrases lentes et claires ; si la transcription se trompe, reparlez, la phrase est refaite. Casque et calme améliorent nettement la précision."
             }
           },
           {
             "@type": "Question",
-            "name": "手机上能用吗？",
+            "name": "Est-ce que ça marche sur téléphone ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "能。手机和电脑的浏览器都支持录音和语音识别。首次使用时浏览器会请求麦克风权限，允许一次即可开始。"
+              "text": "Oui : micro et reconnaissance vocale fonctionnent dans les navigateurs mobiles, la page s'adapte à l'écran."
             }
           },
           {
             "@type": "Question",
-            "name": "和翻译软件有什么不同？",
+            "name": "Pourquoi le pinyin s'affiche-t-il sous chaque phrase ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "翻译软件替你说，这里要你自己说。你先开口造句，识别文本和纠错讲解告诉你哪里错了、怎么说更地道。"
+              "text": "Parce que le pinyin ne se lit pas comme du français (x, q, c, zh, r, ü) : le voir sous chaque phrase remet les sons en place."
             }
           },
           {
             "@type": "Question",
-            "name": "为什么纠错用中文讲解？",
+            "name": "Quelle différence avec un traducteur ?",
+            "answer": "",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "因为看得懂才会改。中文讲解把「为什么错、正确的说法是什么」一次说清，纠错才真正落到下一遍开口上。"
+              "text": "Le traducteur parle à votre place ; ici vous parlez, et la correction vous montre où votre chinois décroche."
             }
           },
           {
             "@type": "Question",
-            "name": "订阅后想取消或退款怎么办？",
+            "name": "Et pour résilier ou être remboursé ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "订阅按月或按年计费，可以随时取消，取消后当期剩余时间继续可用。退款条件和办理方式见退款与取消页。"
+              "text": "L'abonnement se résilie à tout moment ; les conditions de remboursement sont détaillées sur la page remboursement et résiliation."
             }
           }
         ]

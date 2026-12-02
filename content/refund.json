@@ -1,16 +1,16 @@
 {
-  "title": "退款与取消 - 法语口语练习",
-  "description": "法语口语练习进阶版的退款与取消说明：如何取消续费，取消后能用多久，退款申请怎么提交。",
-  "h1": "退款与取消",
-  "heroText": "进阶版可以随时取消，取消后不再扣下一期费用，已付的当期继续用到结束。退款申请通过联系页表单提交，写明订单信息即可。",
+  "title": "Remboursement et résiliation — Parler Chinois",
+  "description": "Le remboursement et la résiliation du premium Parler Chinois : comment arrêter le renouvellement, ce qui reste actif, et comment demander un remboursement.",
+  "h1": "Remboursement et résiliation",
+  "heroText": "Le premium se résilie à tout moment : plus aucun prélèvement après la période en cours, qui reste active jusqu'à son terme. La demande de remboursement passe par le formulaire de la page contact, avec les informations de commande.",
   "ctas": [
     {
-      "label": "申请退款",
+      "label": "Demander un remboursement",
       "href": "/contact/",
       "primary": true
     },
     {
-      "label": "查看价格",
+      "label": "Voir les tarifs",
       "href": "/pricing/",
       "primary": false
     }
@@ -18,69 +18,69 @@
   "sections": [
     {
       "id": "ruhe-quxiao",
-      "title": "如何取消",
-      "body": "取消的是续费，不是删除记录。",
+      "title": "Comment résilier",
+      "body": "On résilie le renouvellement, on ne supprime rien.",
       "steps": [
         {
-          "title": "打开账户页",
-          "body": "登录后进入[我的账户](/account/)，订阅状态一栏显示当前套餐和下次扣费日期。"
+          "title": "Ouvrez la page compte",
+          "body": "Après connexion, la rubrique abonnement de [Mon compte](/account/) montre la formule en cours et la prochaine date de prélèvement."
         },
         {
-          "title": "取消续订",
-          "body": "按页面提示取消续订，立即生效；下个月不再扣 $6.90。"
+          "title": "Arrêtez le renouvellement",
+          "body": "Suivez l'indication de la page : c'est immédiat, et le mois suivant n'est pas prélevé ($6.90)."
         },
         {
-          "title": "用完已付期",
-          "body": "取消后本月剩余的发音反馈次数照常可用，直到计费周期结束。"
+          "title": "Terminez la période payée",
+          "body": "Après résiliation, les corrections restantes du mois restent utilisables jusqu'à la fin de la période en cours."
         }
       ]
     },
     {
       "id": "tuikuan-shuoming",
-      "title": "退款说明",
-      "body": "新客首月 $1、之后 $6.90/月的月付套餐和 $69/年的年付套餐都按下面的方式申请退款。",
+      "title": "Le remboursement",
+      "body": "La formule mensuelle ($1 le premier mois pour les nouveaux clients, puis $6.90 par mois) et la formule annuelle ($69 par an) suivent les règles ci-dessous.",
       "items": [
         {
-          "title": "提交渠道",
-          "body": "退款只通过[联系我们](/contact/)页面的表单受理，写明购买日期、扣费金额和原因。"
+          "title": "Le canal",
+          "body": "Les demandes passent uniquement par le formulaire de la page [contact](/contact/) : date d'achat, montant prélevé, motif."
         },
         {
-          "title": "处理范围",
-          "body": "按实际扣费处理：首月 $1 的首期、$6.90 的续费月或 $69 的年费，分别对应各自的订单，不重复计算。"
+          "title": "Le périmètre",
+          "body": "Chaque prélèvement est traité comme sa propre commande : le premier mois à $1, le renouvellement mensuel à $6.90 ou l'année à $69 — sans double comptage."
         },
         {
-          "title": "退款去向",
-          "body": "退款原路退回你的付款账户，由收款时的支付服务方完成，到账时间以银行和卡组织为准。"
+          "title": "La destination",
+          "body": "Le remboursement repart par le moyen de paiement d'origine, via le service de paiement qui a encaissé ; le délai d'arrivée dépend de la banque."
         }
       ]
     },
     {
       "id": "nianfu-teding",
-      "title": "年付的特殊情况",
-      "body": "年付一次收 $69，对应 12 个月、每月 180 次发音反馈。中途取消时，本年度剩余月份的月均费用按每月 $5.75（$69 除以 12）计算，未使用月份的差额按这个单价退还。"
+      "title": "Le cas de l'annuel",
+      "body": "L'annuel est facturé $69 pour 12 mois (180 corrections par mois). Dans les 14 jours suivant la souscription, vous pouvez demander un remboursement au prorata : les mois entiers non utilisés sont remboursés sur la base de $5.75 par mois ($69 ÷ 12). Passé ce délai de 14 jours, l'abonnement reste actif jusqu'à son échéance, sans remboursement au prorata. Le mensuel ($1 le premier mois, puis $6.90 par mois) n'est pas remboursé après sa première période."
     }
   ],
   "faq": [
     {
-      "question": "取消后会立刻失去进阶版吗？",
-      "answer": "不会。取消只是停止下一期扣费，当期剩余天数和剩余的发音反馈次数照常可用，到期末才回到免费练习。"
+      "question": "La résiliation coupe-t-elle le premium tout de suite ?",
+      "answer": "Non. Résilier arrête le prochain prélèvement : les jours restants et les corrections restantes du mois restent actifs jusqu'à la fin de la période, puis la pratique revient au gratuit."
     },
     {
-      "question": "首月 $1 用了几天能退吗？",
-      "answer": "首月按 $1 收取，金额本身很低；如果你认为体验不符预期，仍可通过联系页表单说明情况，我们按订单实际扣费处理。"
+      "question": "Le premier mois à $1 est-il remboursable ?",
+      "answer": "Le premier mois coûte $1 ; si l'expérience ne correspond pas à l'attente, écrivez par le formulaire de contact en décrivant la situation — chaque prélèvement est traité selon la commande réelle."
     },
     {
-      "question": "年付中途取消怎么算？",
-      "answer": "未使用的整月按每月 $5.75 的单价退还差额，已使用的月份不退。取消后当年剩余时间仍可正常练习到退款处理完成。"
+      "question": "Comment se compte le remboursement de l'annuel ?",
+      "answer": "Sur demande faite dans les 14 jours suivant la souscription, les mois entiers non utilisés sont remboursés à $5.75 par mois ; les mois utilisés ne le sont pas. Passé ce délai, l'abonnement court jusqu'à l'échéance."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "退款与取消",
+    "name": "Remboursement et résiliation",
     "publisher": {
       "@type": "Organization",
-      "name": "法语口语练习"
+      "name": "Parler Chinois"
     }
   }
 }

@@ -15,7 +15,7 @@ export async function GET(): Promise<Response> {
   const routes = siteConfig.routes.filter((route) => route.index !== false);
   const pages = await Promise.all(routes.map(async (route) => {
     const content = await loadPageContent(route.contentKey, route);
-    const lines: string[] = [`# ${inline(content.h1 || content.title || route.title)}`, "", `Source: ${absoluteSiteUrl(route.path)}`, ""];
+    const lines: string[] = [`# ${inline(content.h1 || content.title || route.title)}`, "", `Source : ${absoluteSiteUrl(route.path)}`, ""];
     if (inline(content.heroText)) lines.push(inline(content.heroText), "");
     for (const section of content.sections ?? []) {
       if (inline(section.title)) lines.push(`## ${inline(section.title)}`, "");
@@ -25,7 +25,7 @@ export async function GET(): Promise<Response> {
       if ((section.items ?? []).length || (section.steps ?? []).length) lines.push("");
     }
     if ((content.faq ?? []).length) {
-      lines.push(siteConfig.language?.toLowerCase().startsWith("zh") ? "## 常见问题" : "## FAQ", "");
+      lines.push("## Questions fréquentes", "");
       for (const entry of content.faq ?? []) lines.push(`### ${inline(entry.question)}`, "", inline(entry.answer), "");
     }
     return lines.join("\n");

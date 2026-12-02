@@ -14,7 +14,7 @@ if (opts.length < 6) ok = false;
 const missing = ids.filter((id) => !opts.includes(id));
 console.log(`MEASURE {"name":"scenes rendered match source","ok":${missing.length === 0},"value":${ids.length - missing.length},"unit":"of ${ids.length}","detail":"missing ${missing.join(",") || "none"}"}`);
 if (missing.length !== 0) ok = false;
-const search = /placeholder="[^"]*(搜|搜索)[^"]*"/.test(html);
+const search = /placeholder="[^"]*(Rechercher|rechercher)[^"]*"/.test(html);
 console.log(`MEASURE {"name":"scene search box","ok":${search},"value":${search ? 1 : 0},"unit":"present"}`);
 if (!search) ok = false;
 process.exit(ok ? 0 : 1);

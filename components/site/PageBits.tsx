@@ -33,9 +33,10 @@ export function DocUpdated({ config, path }: { config: SiteConfig; path: string 
   if (!iso) return null;
   const [y, m, d] = iso.split("-").map(Number);
   const ui = uiStringsFor(config.language);
+  const mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   return (
     <p className="doc-updated">
-      {ui.lastUpdatedLabel}：<time dateTime={iso}>{`${y} 年 ${m} 月 ${d} 日`}</time>
+      {ui.lastUpdatedLabel} : <time dateTime={iso}>{`${d} ${mois[m - 1]} ${y}`}</time>
     </p>
   );
 }
@@ -83,7 +84,7 @@ export function DataTable({ table }: { table: TableLike }) {
       {/* 核对日期只放在带外部来源的对照表旁；自家价格表不挂日期 */}
       {table.lastCheckedAt && hasExternal ? (
         <p className="table-checked">
-          核对于 <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>
+          Vérifié le <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>
         </p>
       ) : null}
     </div>

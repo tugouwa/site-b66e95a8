@@ -22,4 +22,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-01 · 新页要算「已有内链」，链接必须写在页面自己的 content/*.json 文案里（markdown 链接即可）；写在页面组件 TSX 里渲染出的 <a> 或导航里的链接都不算数。 — why: /a-propos/ 上线时链接已写在 ContactPage/PricingPage 组件里并渲染进 HTML，build check 仍报 add_page_link_missing；把同一句挪进 content/contact.json（heroText）与 content/pricing.json（计费与退款 body）后即通过。别再走组件文件的弯路。 (from run_811d3efc-102)
 - 2026-11-30 · checks/verify-live.mjs 的 console error 监听必须豁免 /api/feedback 的 503（设计内「讲解通道待接入」状态）：资源状态豁免之外，脚本还用 consoleErrors.length 判失败，会把这条诚实状态记成坏请求导致检查自败。 — why: QA 发现该脚本在自己声明的 by-design 状态上 FAILED（chromium/webkit 只有 503 console error）；已加一条 console 消息豁免。别删这条豁免，也别把 503 改成静默——待接入语义是产品决定的。 (from run_9391b6b8-8a3)

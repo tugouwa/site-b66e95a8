@@ -1,16 +1,16 @@
 {
-  "title": "我的账户 - 法语口语练习",
-  "description": "法语口语练习的账户页：查看进阶版状态、每月发音反馈次数与本地保存的练习记录。购买进阶版即开通账户。",
-  "h1": "我的账户",
-  "heroText": "这一页集中展示你的账户状态：进阶版是否开通、本月发音反馈还剩多少次，以及存在这台设备浏览器里的练习记录。免费练习不需要登录；购买进阶版时会自动创建账户并用它登录。",
+  "title": "Mon compte — Parler Chinois",
+  "description": "La page compte de Parler Chinois : statut du premium, compteur de corrections du mois et fiches de pratique gardées sur cet appareil. Le premium s'active par l'achat.",
+  "h1": "Mon compte",
+  "heroText": "Cette page rassemble votre statut : le premium est-il actif, combien de corrections il vous reste ce mois, et les fiches de pratique gardées dans le navigateur de cet appareil. La pratique gratuite ne demande pas de connexion ; l'achat du premium crée le compte et vous y connecte.",
   "ctas": [
     {
-      "label": "购买进阶版",
+      "label": "Voir les tarifs du premium",
       "href": "/pricing/",
       "primary": true
     },
     {
-      "label": "回到练习",
+      "label": "Retour à la pratique",
       "href": "/",
       "primary": false
     }
@@ -18,55 +18,55 @@
   "sections": [
     {
       "id": "zhanghu-baohan",
-      "title": "账户里有什么",
-      "body": "开通进阶版后，这一页按条列出你的权益和使用情况，全部在一屏内看完整。",
+      "title": "Ce que montre le compte",
+      "body": "Une fois le premium actif, cette page liste vos avantages et votre usage, tout tient sur un écran.",
       "items": [
         {
-          "title": "练习报告",
-          "body": "每次进阶版练习后，逐条纠错和流利度评分会汇总成练习报告，你在这里回看，判断自己的口语水平变化。"
+          "title": "Rapports de pratique",
+          "body": "Après chaque pratique premium, les corrections point par point et le score de fluidité s'assemblent en un rapport ; vous le relisez ici pour voir où va votre chinois."
         },
         {
-          "title": "发音反馈次数",
-          "body": "进阶版每月包含 180 次发音反馈；每次反馈都会把你说的内容发送到站点服务器处理，本页显示本月已用和剩余次数，月底重置。"
+          "title": "Compteur de corrections",
+          "body": "Le premium comprend 180 corrections par mois ; chaque correction envoie le texte reconnu au serveur du site. La page montre les corrections utilisées et restantes, remises à zéro chaque mois."
         },
         {
-          "title": "本地练习记录",
-          "body": "免费练习在你自己的设备上完成，转写结果存在这台设备的浏览器里；换设备不会跟着走。"
+          "title": "Fiches locales",
+          "body": "La pratique gratuite se passe sur votre appareil : les transcriptions restent dans le navigateur de cette machine et ne suivent pas sur un autre."
         },
         {
-          "title": "订阅状态",
-          "body": "显示进阶版的当前套餐和下一次扣费日期，取消后仍可用到已付期结束。"
+          "title": "Statut de l'abonnement",
+          "body": "Il montre la formule en cours et la prochaine date de prélèvement ; après résiliation, le service reste actif jusqu'à la fin de la période payée."
         }
       ]
     },
     {
       "id": "zhaohui",
-      "title": "找不到账户怎么办",
-      "body": "登录用的是你购买时留下的邮箱。收不到登录邮件时，检查垃圾邮件文件夹；仍登不上，通过[联系我们](/contact/)页面留言，写明购买时间。"
+      "title": "Vous ne retrouvez pas votre compte ?",
+      "body": "La connexion passe par l'e-mail laissé à l'achat. Si l'e-mail de connexion n'arrive pas, regardez les indésirables ; si ça bloque encore, écrivez depuis la page [contact](/contact/) en datant votre achat."
     },
     {
       "id": "shuju-guishu",
-      "title": "数据在哪",
-      "body": "免费练习在你的设备上完成，记录只留在浏览器里；发音反馈要把你说的话交给站点服务器处理后返回中文讲解，这一点在[隐私政策](/privacy/)里有完整说明。"
+      "title": "Où sont les données",
+      "body": "La pratique gratuite ne demande ni compte ni paiement ; la correction premium envoie le texte reconnu au serveur du site, qui renvoie les explications en français. Le détail est dans la [politique de confidentialité](/privacy/)."
     }
   ],
   "faq": [
     {
-      "question": "发音反馈会纠正我的发音规则吗？",
-      "answer": "发音反馈针对你说的句子做语法与词汇纠错，并给流利度评分；它不会单独讲解法语的发音规则或给出发音口型指导。想练发音，免费练习的语音转写结果能让你对照文本看出哪些词没有被正确识别。"
+      "question": "La correction corrige-t-elle aussi ma prononciation ?",
+      "answer": "La correction porte sur la phrase dite : grammaire, choix des mots, score de fluidité, plus une analyse de prononciation (tons et sons) avec des conseils pour progresser. Elle ne remplace pas un cours de phonétique complet."
     },
     {
-      "question": "练习报告会保存多久？",
-      "answer": "练习报告随你的账户保存，取消订阅后，已生成的报告在本计费周期结束前仍可查看。免费练习没有练习报告，只有存在本地浏览器里的转写记录。"
+      "question": "Combien de temps les rapports sont-ils gardés ?",
+      "answer": "Les rapports suivent votre compte ; après résiliation, ceux déjà générés restent consultables jusqu'à la fin de la période en cours. La pratique gratuite n'a pas de rapport, seulement les transcriptions gardées dans le navigateur."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "我的账户",
+    "name": "Mon compte",
     "publisher": {
       "@type": "Organization",
-      "name": "法语口语练习"
+      "name": "Parler Chinois"
     }
   }
 }

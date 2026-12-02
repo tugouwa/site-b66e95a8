@@ -7,9 +7,9 @@
 
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
-import { zh } from "@/lib/ui-strings";
+import { fr } from "@/lib/ui-strings";
 
-const ui = zh;
+const ui = fr;
 
 export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const pathname = usePathname();
@@ -26,7 +26,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
             <img className="brand-logo" src={config.brandLogo} alt="" width={30} height={30} />
           ) : (
             <span className="brand-stub" aria-hidden="true">
-              法
+              中
             </span>
           )}
           <span className="brand-name">{config.brandName}</span>
@@ -64,7 +64,7 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
                 <img className="brand-logo" src={config.brandLogo} alt="" width={30} height={30} />
               ) : (
                 <span className="brand-stub" aria-hidden="true">
-                  法
+                  中
                 </span>
               )}
               <span className="brand-name">{config.brandName}</span>
@@ -92,7 +92,7 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
             © {year} {config.brandName}
             {" · "}
             <a href="https://shipsite.ai" rel="noopener noreferrer">
-              由 ShipSite 构建
+              Site réalisé avec ShipSite
             </a>
           </p>
         </div>

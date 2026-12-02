@@ -1,58 +1,58 @@
 {
-  "title": "Cookie 政策 - 法语口语练习",
-  "description": "法语口语练习的 Cookie 政策：练习记录存于浏览器本地存储，本站不投放自有追踪 Cookie，结账由支付服务方处理。",
-  "h1": "Cookie 政策",
-  "heroText": "本站尽量少用 Cookie。练习记录保存在你浏览器的本地存储里，不经过第三方分析服务；支付环节的 Cookie 由支付服务方设置，用于完成收款。",
+  "title": "Politique relative aux cookies — Parler Chinois",
+  "description": "Les cookies de Parler Chinois : les fiches de pratique restent dans le stockage local du navigateur, le site ne pose aucun cookie de suivi, le paiement passe par le service de paiement.",
+  "h1": "Politique relative aux cookies",
+  "heroText": "Le site utilise le moins de cookies possible. Les fiches de pratique restent dans le stockage local de votre navigateur, sans passer par un service d'analyse tiers ; les cookies du paiement sont posés par le service de paiement, pour encaisser.",
   "ctas": [],
   "sections": [
     {
       "id": "women-cun-shenme",
-      "title": "我们在你浏览器里存什么",
-      "body": "只有练习需要的数据，存两项。",
+      "title": "Ce que le site garde dans votre navigateur",
+      "body": "Seulement ce que la pratique demande, deux choses.",
       "items": [
         {
-          "title": "本地练习记录",
-          "body": "每次免费练习的语音转文字结果保存在浏览器的本地存储，只有这台设备的浏览器能读到；清空浏览器数据即删除。"
+          "title": "Les fiches locales",
+          "body": "Le résultat de chaque pratique gratuite (voix convertie en texte) reste dans le stockage local du navigateur : seul le navigateur de cet appareil peut le lire, et effacer les données du site le supprime."
         },
         {
-          "title": "登录状态",
-          "body": "购买进阶版后登录账户时，浏览器保存登录凭证，用于在[我的账户](/account/)识别你；退出登录即清除。"
+          "title": "L'état de connexion",
+          "body": "Après achat du premium et connexion, le navigateur garde le jeton de session pour vous reconnaître sur [Mon compte](/account/) ; la déconnexion l'efface."
         }
       ]
     },
     {
       "id": "disanfang",
-      "title": "第三方",
-      "body": "站点自身不投放广告或统计追踪 Cookie。付款时，支付服务方（Stripe）可能在结账页面设置完成交易所需的 Cookie，这类数据归其隐私政策约束，与本站分开。"
+      "title": "Les tiers",
+      "body": "Le site ne pose aucun cookie publicitaire ni de suivi. Au moment de payer, le service de paiement (Stripe) peut poser sur sa page de paiement les cookies nécessaires à la transaction ; ces données relèvent de sa politique de confidentialité, distincte de celle du site."
     },
     {
       "id": "shengyin-shuru",
-      "title": "语音输入去哪了",
-      "body": "免费练习在你设备浏览器内完成转写；进阶版的发音反馈需要把你说的内容连同场景提示交给站点服务器，由语言模型返回中文讲解。完整说明见[隐私政策](/privacy/)。"
+      "title": "Où va la voix",
+      "body": "La pratique gratuite transcrit la voix dans le navigateur de votre appareil, ou passe par le backend du site qui supprime l'audio aussitôt après transcription ; la correction premium envoie le texte reconnu, avec la situation, au serveur du site, où un modèle de langage renvoie les explications en français. Le détail complet est dans la [politique de confidentialité](/privacy/)."
     },
     {
       "id": "guanli",
-      "title": "如何清除",
-      "body": "在浏览器设置里清除站点数据即可删除全部本地记录和登录状态；练习记录清了就找不回，建议先查看练习报告再清。"
+      "title": "Comment tout effacer",
+      "body": "Effacez les données du site dans les réglages de votre navigateur : fiches locales et état de connexion partent ensemble. Les fiches effacées ne se récupèrent pas ; relisez vos rapports avant, si vous avez un compte premium."
     }
   ],
   "faq": [
     {
-      "question": "拒绝 Cookie 还能练习吗？",
-      "answer": "能。免费练习不需要 Cookie，只要浏览器允许本地存储即可保存练习记录；即使全部拒绝，回到首页仍可对着麦克风说法语，只是记录不会留下。"
+      "question": "Peut-on pratiquer en refusant les cookies ?",
+      "answer": "Oui. La pratique gratuite ne demande aucun cookie : tant que le navigateur autorise le stockage local, les fiches se gardent. Tout refusé, la page d'accueil reste praticable au micro — seules les fiches ne restent pas."
     },
     {
-      "question": "你们会追踪我在站内的行为吗？",
-      "answer": "本站不设置自有追踪 Cookie，也不接第三方统计服务。页面只保存上面列出的练习记录和登录状态两项数据。"
+      "question": "Suivez-vous ce que je fais sur le site ?",
+      "answer": "Non. Le site ne pose aucun cookie de suivi et ne branche aucun service de statistiques tiers ; seules les deux données listées ci-dessus sont gardées."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie 政策",
+    "name": "Politique relative aux cookies",
     "publisher": {
       "@type": "Organization",
-      "name": "法语口语练习"
+      "name": "Parler Chinois"
     }
   }
 }

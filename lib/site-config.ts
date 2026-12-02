@@ -350,7 +350,7 @@ export function hreflangAlternates(path: string): HreflangAlternate[] {
 
 // A locale chosen for one market names its own og:locale (pt_BR for Brazil) in
 // lib/site-config.json; this map is the fallback, unchanged for primary pages.
-const OG_LOCALE_BY_LANGUAGE: Record<string, string> = { en: "en_US", zh: "zh_CN", es: "es_ES", ja: "ja_JP", de: "de_DE", pt: "pt_PT" };
+const OG_LOCALE_BY_LANGUAGE: Record<string, string> = { en: "en_US", zh: "zh_CN", fr: "fr_FR", es: "es_ES", ja: "ja_JP", de: "de_DE", pt: "pt_PT" };
 
 /** og:locale for a language code; an explicit contract override wins. */
 export function ogLocaleFor(code: string, override?: string): string {
@@ -359,7 +359,7 @@ export function ogLocaleFor(code: string, override?: string): string {
   return OG_LOCALE_BY_LANGUAGE[language] ?? `${language}_${language.toUpperCase()}`;
 }
 
-const LANGUAGE_LABELS: Record<string, string> = { en: "English", zh: "中文", es: "Español", ja: "日本語", de: "Deutsch", pt: "Português" };
+const LANGUAGE_LABELS: Record<string, string> = { en: "English", zh: "中文", fr: "Français", es: "Español", ja: "日本語", de: "Deutsch", pt: "Português" };
 
 /** Self-named label for the primary language (locales carry their own). */
 export function languageLabel(code: string): string {

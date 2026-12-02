@@ -1,16 +1,18 @@
 "use client";
 
-// 开口练习票（kaichang-lianxi）——整站的工具本体。
+// 票面开口练习（kaichang-lianxi）——整站的工具本体。
+// 受众：母语法语的人学中文（界面法语、语料中文）。
 // 契约：root data-capability="kaichang-lianxi" data-operation="tool-spec"，
 // data-state = idle | working | success | error；
 // data-tool-input="scene"（选择）、data-tool-input="fallback-text"（文本）；
-// [data-tool-output] = 识别文本收据；[data-record] = 麦克风开关（录音中标签含「停止」）；
+// [data-tool-output] = 识别文本收据；[data-record] = 麦克风开关（录音中标签含「Arrêter」）；
 // [data-record-list] = 本地练习记录（第一条前隐藏）；
 // [data-shipsite-example] = 真实例句示例控件（D14：填入场景+文本并落票），
 //   配 [data-shipsite-example-credit] 署名（Tatoeba，CC BY 2.0 FR）；
 // [data-feedback-followup] = 多轮追问输入（D10：请求带 history/followUp）；
 // [data-shipsite-upgrade] = 进阶版讲解入口（503 时 root 出现 data-tool-blocker）。
 // 文案全部来自 ui（lib/ui-strings.ts 经 props 传入）；场景素材来自 lib/scenes.ts。
+// 识别与朗读语言：zh-CN（普通话）。
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { UiStrings } from "@/lib/ui-strings";
@@ -68,9 +70,9 @@ type FbState =
 
 const RECORDS_KEY = "fkj-records-v1";
 
-/* D14 示例：真实法语例句（Tatoeba 句库 #7668724，CC BY 2.0 FR），配「咖啡馆点单」场景。 */
-const EXAMPLE_SCENE: SceneId = "cafe";
-const EXAMPLE_TEXT = "Je voudrais boire un café.";
+/* D14 示例：真实中文例句（Tatoeba 句库 #1850476，作者 egg0073，CC BY 2.0 FR），配「Se présenter」场景。 */
+const EXAMPLE_SCENE: SceneId = "intro";
+const EXAMPLE_TEXT = "我叫Tom。";
 
 
 export default function PracticeTicket({ ui }: { ui: UiStrings }) {
@@ -87,7 +89,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
   const [fbResult, setFbResult] = useState<FeedbackResult | null>(null);
   const [blocker, setBlocker] = useState<string | null>(null);
   const [llmState, setLlmState] = useState<"idle" | "ready">("idle");
-  const [showZh, setShowZh] = useState(false);
+  const [showFr, setShowFr] = useState(false);
   const [rate, setRate] = useState("0.95");
   const [copied, setCopied] = useState(false);
   const [speak, setSpeak] = useState<{ id: string; paused: boolean } | null>(null);
@@ -162,7 +164,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
       synth.cancel();
       const utterances = words.map((word, i) => {
         const u = new SpeechSynthesisUtterance(word);
-        u.lang = "fr-FR";
+        u.lang = "zh-CN";
         u.rate = speed;
         if (i === words.length - 1) {
           u.onend = () => setSpeak(null);
@@ -191,7 +193,10 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
   };
 
   const playWords = (id: string, content: string) => {
-    const words = content.split(/\s+/).filter(Boolean);
+    /* 中文没有空格：逐字朗读当「mot à mot」；带空格的拉丁文本仍按词切。 */
+    const words = /\s/.test(content.trim())
+      ? content.split(/\s+/).filter(Boolean)
+      : Array.from(content.replace(/[。，！？、,.!?；;：:]/g, "")).filter(Boolean);
     if (!words.length) return;
     playSpeech(`${id}-words`, words, 0.55);
   };
@@ -220,11 +225,11 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
       const trimmed = raw.trim();
       if (!trimmed) return;
       const now = new Date();
-      const clock = now.toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" });
+      const clock = now.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
       setLines((prev) => [...prev, { id: idRef.current++, text: trimmed, scene: sceneId, time: clock, source }]);
       setRecords((prev) => {
         const next = [
-          { scene: sceneId, text: trimmed, time: `${now.getMonth() + 1}月${now.getDate()}日 ${clock}` },
+          { scene: sceneId, text: trimmed, time: `${now.getDate()}/${now.getMonth() + 1} ${clock}` },
           ...prev,
         ].slice(0, 50);
         persist(next);
@@ -286,7 +291,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
       try {
         const rec = new SR();
         recRef.current = rec;
-        rec.lang = "fr-FR";
+        rec.lang = "zh-CN";
         rec.continuous = false;
         rec.interimResults = true;
         rec.onresult = (e) => {
@@ -355,12 +360,12 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
 
   /* ---- 进阶版讲解（服务端步骤；D10 多轮把历史随请求发送） ---- */
   const serializeFeedback = (r: FeedbackResult): string => {
-    const parts: string[] = [`流利度 ${r.fluency?.score ?? "?"}/100：${r.fluency?.note ?? ""}`];
+    const parts: string[] = [`Fluidité ${r.fluency?.score ?? "?"}/100 : ${r.fluency?.note ?? ""}`];
     for (const c of r.corrections ?? []) {
-      parts.push(`纠错：「${c.original}」→「${c.fix}」（${c.issue}${c.explanation ? `；${c.explanation}` : ""}）`);
+      parts.push(`Correction : « ${c.original} » → « ${c.fix} » (${c.issue}${c.explanation ? ` ; ${c.explanation}` : ""})`);
     }
     for (const p of r.pronunciation ?? []) {
-      parts.push(`发音·${p.aspect}：${p.heard}${p.tip ? `；${p.tip}` : ""}`);
+      parts.push(`Prononciation · ${p.aspect} : ${p.heard}${p.tip ? ` ; ${p.tip}` : ""}`);
     }
     return parts.join(" ");
   };
@@ -523,7 +528,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
           value={scene}
           onChange={(e) => {
             setScene(e.target.value as SceneId);
-            setShowZh(false);
+            setShowFr(false);
             stopSpeak();
           }}
         >
@@ -587,7 +592,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
           </button>
         </div>
 
-        {/* D14 示例：真实例句（Tatoeba #7668724，CC BY 2.0 FR），一键填入场景与文本并落票 */}
+        {/* D14 示例：真实例句（Tatoeba #1850476，CC BY 2.0 FR），一键填入场景与文本并落票 */}
         <div className="ticket-example">
           <button type="button" className="example-btn" data-shipsite-example onClick={applyExample}>
             {ui.exampleRun}
@@ -728,7 +733,8 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
               {ui.replyLabel}
             </span>
             <p className="french-line">{current.reply}</p>
-            {showZh ? <p className="zh-line">{current.replyZh}</p> : null}
+            <p className="pinyin-line" lang="zh-Latn">{current.replyPinyin}</p>
+            {showFr ? <p className="zh-line">{current.replyFr}</p> : null}
             <div className="line-actions">
               <button
                 type="button"
@@ -744,10 +750,10 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
               <button
                 type="button"
                 className="speak-btn"
-                aria-pressed={showZh}
-                onClick={() => setShowZh((v) => !v)}
+                aria-pressed={showFr}
+                onClick={() => setShowFr((v) => !v)}
               >
-                {showZh ? ui.translateHide : ui.translateShow}
+                {showFr ? ui.translateHide : ui.translateShow}
               </button>
               <label style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: "0.85rem" }}>
                 {ui.speedLabel}
@@ -917,8 +923,7 @@ export default function PracticeTicket({ ui }: { ui: UiStrings }) {
 
         <p className="ticket-privacy">
           {ui.privacyLocal}
-          <a href="/privacy/">{ui.privacyPolicy}</a>
-          。
+          <a href="/privacy/">{ui.privacyPolicy}</a>.
         </p>
     </>
   );
