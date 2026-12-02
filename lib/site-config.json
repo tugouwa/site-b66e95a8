@@ -933,6 +933,7 @@
       "acceptance": [
         {
           "id": "typed-transcribe",
+          "expectedState": "success",
           "given": {
             "scene": "cafe",
             "fallback-text": "你好，一杯咖啡，谢谢"
@@ -961,6 +962,7 @@
         },
         {
           "id": "mic-toggle",
+          "expectedState": "success",
           "given": {
             "scene": "market"
           },
@@ -984,6 +986,7 @@
         },
         {
           "id": "record-saved",
+          "expectedState": "success",
           "given": {
             "scene": "cafe",
             "fallback-text": "服务员，我要一杯咖啡"
